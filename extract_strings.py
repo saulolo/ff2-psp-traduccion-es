@@ -20,6 +20,16 @@ SEED = {
     0x280C84: "Alma del Renacer",
 }
 
+# Rangos con texto del juego; fuera de ellos (créditos, rutas, otros idiomas, cabeceras) se ignora
+GAME_RANGES = [(0x280BB8, 0x28EDB0), (0x2CFB54, 0x2D4400)]
+IGNORE_TEXTS = {"SSZL", "NOT USED", "EMPTY"}
+
+
+def kind(off, text, in_triple):
+    if text in IGNORE_TEXTS or not any(a <= off < b for a, b in GAME_RANGES):
+        return "ignorar"
+    return "trio" if in_triple else "simple"
+
 
 def extract():
     data = load_boot(BOOT_PATH)
@@ -40,7 +50,7 @@ def extract():
         key = f"0x{off:06X}"
         entries.append({
             "off": key,
-            "tipo": "trio" if off in en_in_triples else "simple",
+            "tipo": kind(off, s.decode("ascii"), off in en_in_triples),
             "en": s.decode("ascii"),
             "es": previous.get(key) or SEED.get(off, ""),
         })

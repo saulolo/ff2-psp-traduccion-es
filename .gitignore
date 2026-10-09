@@ -7,3 +7,7 @@ ff2_extracted/
 *.iso
 
 __pycache__/
+
+# Salidas generadas a partir de los datos del juego
+ff2_data_mod.bin
+mod_files/

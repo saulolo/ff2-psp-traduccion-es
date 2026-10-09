@@ -2,6 +2,8 @@ import json
 import struct
 import unicodedata
 
+import font
+
 from psp_elf import file_to_ram, load_boot, ram_to_file, read_cstr, section
 from text_catalog import code_refs, data_refs, has_interior_target, triples
 
@@ -12,28 +14,22 @@ JSON_PATH = "textos_es.json"
 # Cola sin usar de .rodata.sceNid
 CAVE = (0x27D024, 0x27D60C)
 
-# El motor lee Shift-JIS: bytes >= 0x80 rompen el texto. Hasta tener glifos propios en la
-# fuente, los caracteres especiales se mapean aquí; lo que no esté se degrada a ASCII sin acento.
-CHARMAP = {
-    "¿": "",
-    "¡": "",
-}
-
-
+# El motor lee Shift-JIS: bytes >= 0x80 son caracteres de 2 bytes. Las letras españolas van como
+# SJIS 0x829F.. (glifos dibujados por font.py en los huecos de hiragana); lo demás se degrada a ASCII.
 def encode(text, warnings):
-    out = []
+    out = bytearray()
     for ch in text:
-        if ch in CHARMAP:
-            out.append(CHARMAP[ch])
+        if ch in font.SPANISH:
+            out += font.sjis_of(ch).to_bytes(2, "big")
         elif ord(ch) < 0x80:
-            out.append(ch)
+            out.append(ord(ch))
         else:
             base = unicodedata.normalize("NFD", ch)[0]
             if ord(base) >= 0x80:
                 raise ValueError(f"Carácter no soportado {ch!r} en {text!r}")
-            out.append(base)
+            out.append(ord(base))
             warnings.add(ch)
-    return "".join(out).encode("ascii")
+    return bytes(out)
 
 
 class FreeSpace:
