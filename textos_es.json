@@ -1,0 +1,8234 @@
+[
+ {
+  "off": "0x280BB8",
+  "tipo": "simple",
+  "en": "PRESS START BUTTON",
+  "es": ""
+ },
+ {
+  "off": "0x280BCC",
+  "tipo": "simple",
+  "en": "PUSH START BUTTON",
+  "es": ""
+ },
+ {
+  "off": "0x280BE0",
+  "tipo": "simple",
+  "en": "PUSH START BUTTON",
+  "es": ""
+ },
+ {
+  "off": "0x280C00",
+  "tipo": "simple",
+  "en": "New Game",
+  "es": "Nueva Partida"
+ },
+ {
+  "off": "0x280C0C",
+  "tipo": "simple",
+  "en": "New Game",
+  "es": "Nueva Partida"
+ },
+ {
+  "off": "0x280C18",
+  "tipo": "simple",
+  "en": "New Game",
+  "es": "Nueva Partida"
+ },
+ {
+  "off": "0x280C30",
+  "tipo": "simple",
+  "en": "Load Game",
+  "es": "Cargar Partida"
+ },
+ {
+  "off": "0x280C3C",
+  "tipo": "simple",
+  "en": "Load Game",
+  "es": "Cargar Partida"
+ },
+ {
+  "off": "0x280C48",
+  "tipo": "simple",
+  "en": "Load Game",
+  "es": "Cargar Partida"
+ },
+ {
+  "off": "0x280C60",
+  "tipo": "simple",
+  "en": "Soul of Rebirth",
+  "es": "Alma del Renacer"
+ },
+ {
+  "off": "0x280C70",
+  "tipo": "simple",
+  "en": "Soul of Re-birth",
+  "es": "Alma del Renacer"
+ },
+ {
+  "off": "0x280C84",
+  "tipo": "simple",
+  "en": "Soul of Re-birth",
+  "es": "Alma del Renacer"
+ },
+ {
+  "off": "0x280CA4",
+  "tipo": "simple",
+  "en": "Extra",
+  "es": ""
+ },
+ {
+  "off": "0x280CAC",
+  "tipo": "simple",
+  "en": "Extra",
+  "es": ""
+ },
+ {
+  "off": "0x280CB4",
+  "tipo": "simple",
+  "en": "Extra",
+  "es": ""
+ },
+ {
+  "off": "0x280CC8",
+  "tipo": "trio",
+  "en": "Art Gallery",
+  "es": ""
+ },
+ {
+  "off": "0x280CF8",
+  "tipo": "trio",
+  "en": "Bestiary",
+  "es": ""
+ },
+ {
+  "off": "0x280D38",
+  "tipo": "trio",
+  "en": "Music Player",
+  "es": ""
+ },
+ {
+  "off": "0x280D84",
+  "tipo": "trio",
+  "en": "Items found:",
+  "es": ""
+ },
+ {
+  "off": "0x280DE0",
+  "tipo": "trio",
+  "en": "Take All",
+  "es": ""
+ },
+ {
+  "off": "0x280E20",
+  "tipo": "trio",
+  "en": "Done",
+  "es": ""
+ },
+ {
+  "off": "0x280E54",
+  "tipo": "trio",
+  "en": "You cannot carry any more of this.",
+  "es": ""
+ },
+ {
+  "off": "0x280ECC",
+  "tipo": "trio",
+  "en": "Attack",
+  "es": ""
+ },
+ {
+  "off": "0x280EF8",
+  "tipo": "trio",
+  "en": "Defense",
+  "es": ""
+ },
+ {
+  "off": "0x280F24",
+  "tipo": "trio",
+  "en": "There are still items\nremaining. Are you sure\nyou want to leave them?",
+  "es": ""
+ },
+ {
+  "off": "0x280FD0",
+  "tipo": "trio",
+  "en": "Yes  No",
+  "es": ""
+ },
+ {
+  "off": "0x281004",
+  "tipo": "trio",
+  "en": "Armor",
+  "es": ""
+ },
+ {
+  "off": "0x281030",
+  "tipo": "trio",
+  "en": "Weapons",
+  "es": ""
+ },
+ {
+  "off": "0x281054",
+  "tipo": "trio",
+  "en": "Items",
+  "es": ""
+ },
+ {
+  "off": "0x281080",
+  "tipo": "trio",
+  "en": "Magic",
+  "es": ""
+ },
+ {
+  "off": "0x2810AC",
+  "tipo": "trio",
+  "en": "What can I do for you?",
+  "es": ""
+ },
+ {
+  "off": "0x281128",
+  "tipo": "trio",
+  "en": "What would you like?",
+  "es": ""
+ },
+ {
+  "off": "0x281184",
+  "tipo": "trio",
+  "en": "What would you like to sell?",
+  "es": ""
+ },
+ {
+  "off": "0x2811E8",
+  "tipo": "trio",
+  "en": "Buy   Sell   Exit",
+  "es": ""
+ },
+ {
+  "off": "0x281240",
+  "tipo": "trio",
+  "en": "Buy",
+  "es": ""
+ },
+ {
+  "off": "0x281260",
+  "tipo": "trio",
+  "en": "Sell",
+  "es": ""
+ },
+ {
+  "off": "0x281284",
+  "tipo": "trio",
+  "en": "Exit",
+  "es": ""
+ },
+ {
+  "off": "0x2812B0",
+  "tipo": "trio",
+  "en": "Stock  Equipped",
+  "es": ""
+ },
+ {
+  "off": "0x281314",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x281344",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x281384",
+  "tipo": "trio",
+  "en": "Gil",
+  "es": ""
+ },
+ {
+  "off": "0x2813BC",
+  "tipo": "trio",
+  "en": "You don't have enough gil.",
+  "es": ""
+ },
+ {
+  "off": "0x281424",
+  "tipo": "trio",
+  "en": "Anything else?",
+  "es": ""
+ },
+ {
+  "off": "0x281468",
+  "tipo": "trio",
+  "en": "That cannot be sold.",
+  "es": ""
+ },
+ {
+  "off": "0x2814BC",
+  "tipo": "trio",
+  "en": "Thank you.",
+  "es": ""
+ },
+ {
+  "off": "0x281504",
+  "tipo": "trio",
+  "en": "I'm sorry, but it doesn't look like you\ncan carry any more.",
+  "es": ""
+ },
+ {
+  "off": "0x2815CC",
+  "tipo": "trio",
+  "en": "Anything you'd like to sell me?",
+  "es": ""
+ },
+ {
+  "off": "0x281660",
+  "tipo": "trio",
+  "en": "Stock",
+  "es": ""
+ },
+ {
+  "off": "0x281694",
+  "tipo": "trio",
+  "en": "Equipped",
+  "es": ""
+ },
+ {
+  "off": "0x2816CC",
+  "tipo": "trio",
+  "en": "Where to?",
+  "es": ""
+ },
+ {
+  "off": "0x28170C",
+  "tipo": "trio",
+  "en": "There are no key terms to learn.",
+  "es": ""
+ },
+ {
+  "off": "0x281780",
+  "tipo": "trio",
+  "en": "Start game?",
+  "es": ""
+ },
+ {
+  "off": "0x2817D0",
+  "tipo": "trio",
+  "en": "Yes",
+  "es": ""
+ },
+ {
+  "off": "0x2817F0",
+  "tipo": "trio",
+  "en": "No",
+  "es": ""
+ },
+ {
+  "off": "0x281810",
+  "tipo": "trio",
+  "en": " Confirm",
+  "es": " Confirmar"
+ },
+ {
+  "off": "0x281840",
+  "tipo": "trio",
+  "en": " Exit",
+  "es": ""
+ },
+ {
+  "off": "0x281874",
+  "tipo": "trio",
+  "en": "Total Misses:",
+  "es": ""
+ },
+ {
+  "off": "0x2818B0",
+  "tipo": "trio",
+  "en": " Give Up",
+  "es": ""
+ },
+ {
+  "off": "0x28193C",
+  "tipo": "trio",
+  "en": "Prizes:",
+  "es": ""
+ },
+ {
+  "off": "0x281970",
+  "tipo": "trio",
+  "en": " gil",
+  "es": ""
+ },
+ {
+  "off": "0x2819EC",
+  "tipo": "trio",
+  "en": "Best Times",
+  "es": ""
+ },
+ {
+  "off": "0x281A24",
+  "tipo": "trio",
+  "en": " Next",
+  "es": ""
+ },
+ {
+  "off": "0x281A80",
+  "tipo": "trio",
+  "en": "New Game",
+  "es": ""
+ },
+ {
+  "off": "0x281AB8",
+  "tipo": "trio",
+  "en": "Assign names to\nthe characters.",
+  "es": ""
+ },
+ {
+  "off": "0x281B14",
+  "tipo": "trio",
+  "en": " Done",
+  "es": ""
+ },
+ {
+  "off": "0x281B50",
+  "tipo": "trio",
+  "en": "Names not yet assigned.",
+  "es": ""
+ },
+ {
+  "off": "0x281BAC",
+  "tipo": "trio",
+  "en": "Multiple characters\nhave the same name.\n\nAssign different\nnames to continue.",
+  "es": ""
+ },
+ {
+  "off": "0x281C80",
+  "tipo": "trio",
+  "en": "Start game with\nthese names?",
+  "es": ""
+ },
+ {
+  "off": "0x281CE4",
+  "tipo": "trio",
+  "en": " Back",
+  "es": " Atrás"
+ },
+ {
+  "off": "0x281D10",
+  "tipo": "trio",
+  "en": " Delete",
+  "es": ""
+ },
+ {
+  "off": "0x281D34",
+  "tipo": "trio",
+  "en": "Controls",
+  "es": ""
+ },
+ {
+  "off": "0x281D74",
+  "tipo": "trio",
+  "en": "Confirm Button",
+  "es": ""
+ },
+ {
+  "off": "0x281DB0",
+  "tipo": "trio",
+  "en": " button confirms.",
+  "es": ""
+ },
+ {
+  "off": "0x281E10",
+  "tipo": "trio",
+  "en": "Menu Button",
+  "es": ""
+ },
+ {
+  "off": "0x281E50",
+  "tipo": "trio",
+  "en": " button opens the menu.",
+  "es": ""
+ },
+ {
+  "off": "0x281EB4",
+  "tipo": "trio",
+  "en": "Bestiary",
+  "es": ""
+ },
+ {
+  "off": "0x281EF4",
+  "tipo": "trio",
+  "en": " button opens the Bestiary.",
+  "es": ""
+ },
+ {
+  "off": "0x281F5C",
+  "tipo": "trio",
+  "en": "Movement",
+  "es": ""
+ },
+ {
+  "off": "0x281F94",
+  "tipo": "trio",
+  "en": "Move using the analog stick.",
+  "es": ""
+ },
+ {
+  "off": "0x282080",
+  "tipo": "trio",
+  "en": "Move using the directional buttons.",
+  "es": ""
+ },
+ {
+  "off": "0x2820F0",
+  "tipo": "trio",
+  "en": "Switch Maps",
+  "es": ""
+ },
+ {
+  "off": "0x282128",
+  "tipo": "trio",
+  "en": "Current Position",
+  "es": ""
+ },
+ {
+  "off": "0x282168",
+  "tipo": "trio",
+  "en": "Ship",
+  "es": ""
+ },
+ {
+  "off": "0x28218C",
+  "tipo": "trio",
+  "en": "Ferry",
+  "es": ""
+ },
+ {
+  "off": "0x2821B8",
+  "tipo": "trio",
+  "en": "Airship",
+  "es": ""
+ },
+ {
+  "off": "0x2821E4",
+  "tipo": "trio",
+  "en": "Dreadnought",
+  "es": ""
+ },
+ {
+  "off": "0x28221C",
+  "tipo": "trio",
+  "en": "Altair",
+  "es": ""
+ },
+ {
+  "off": "0x282250",
+  "tipo": "trio",
+  "en": "Gatrea",
+  "es": ""
+ },
+ {
+  "off": "0x282284",
+  "tipo": "trio",
+  "en": "Paloom",
+  "es": ""
+ },
+ {
+  "off": "0x2822B8",
+  "tipo": "trio",
+  "en": "Poft",
+  "es": ""
+ },
+ {
+  "off": "0x2822EC",
+  "tipo": "trio",
+  "en": "Bafsk",
+  "es": ""
+ },
+ {
+  "off": "0x282320",
+  "tipo": "trio",
+  "en": "Salamand",
+  "es": ""
+ },
+ {
+  "off": "0x282360",
+  "tipo": "trio",
+  "en": "Mysidia",
+  "es": ""
+ },
+ {
+  "off": "0x28239C",
+  "tipo": "trio",
+  "en": "Fynn",
+  "es": ""
+ },
+ {
+  "off": "0x2823D0",
+  "tipo": "trio",
+  "en": "Chocobo Forest",
+  "es": ""
+ },
+ {
+  "off": "0x28240C",
+  "tipo": "trio",
+  "en": "Rebel Camp",
+  "es": ""
+ },
+ {
+  "off": "0x28243C",
+  "tipo": "trio",
+  "en": "Castle Fynn",
+  "es": ""
+ },
+ {
+  "off": "0x282474",
+  "tipo": "trio",
+  "en": "Semitt Falls",
+  "es": ""
+ },
+ {
+  "off": "0x2824B0",
+  "tipo": "trio",
+  "en": "Bafsk Cave",
+  "es": ""
+ },
+ {
+  "off": "0x2824F0",
+  "tipo": "trio",
+  "en": "Snow Cavern",
+  "es": ""
+ },
+ {
+  "off": "0x282530",
+  "tipo": "trio",
+  "en": "Kashuan Keep",
+  "es": ""
+ },
+ {
+  "off": "0x282574",
+  "tipo": "trio",
+  "en": "Castle Deist",
+  "es": ""
+ },
+ {
+  "off": "0x2825B0",
+  "tipo": "trio",
+  "en": "Deist Cavern",
+  "es": ""
+ },
+ {
+  "off": "0x2825F4",
+  "tipo": "trio",
+  "en": "Coliseum",
+  "es": ""
+ },
+ {
+  "off": "0x28262C",
+  "tipo": "trio",
+  "en": "Cave of Mysidia",
+  "es": ""
+ },
+ {
+  "off": "0x282678",
+  "tipo": "trio",
+  "en": "Tropical Isle",
+  "es": ""
+ },
+ {
+  "off": "0x2826B4",
+  "tipo": "trio",
+  "en": "Mysidian Tower",
+  "es": ""
+ },
+ {
+  "off": "0x2826F8",
+  "tipo": "trio",
+  "en": "Cyclone",
+  "es": ""
+ },
+ {
+  "off": "0x282724",
+  "tipo": "trio",
+  "en": "Castle Palamecia",
+  "es": ""
+ },
+ {
+  "off": "0x28276C",
+  "tipo": "trio",
+  "en": "Jade Passage",
+  "es": ""
+ },
+ {
+  "off": "0x2827A0",
+  "tipo": "trio",
+  "en": "Pandaemonium",
+  "es": ""
+ },
+ {
+  "off": "0x2827DC",
+  "tipo": "trio",
+  "en": "Arcane Labyrinth NW",
+  "es": ""
+ },
+ {
+  "off": "0x28283C",
+  "tipo": "trio",
+  "en": "Arcane Labyrinth NE",
+  "es": ""
+ },
+ {
+  "off": "0x28289C",
+  "tipo": "trio",
+  "en": "Arcane Labyrinth S",
+  "es": ""
+ },
+ {
+  "off": "0x2828F4",
+  "tipo": "trio",
+  "en": "Enlarged Map",
+  "es": ""
+ },
+ {
+  "off": "0x282930",
+  "tipo": "trio",
+  "en": "Full Map",
+  "es": ""
+ },
+ {
+  "off": "0x282968",
+  "tipo": "trio",
+  "en": "Select a location\nto examine.",
+  "es": ""
+ },
+ {
+  "off": "0x2829F4",
+  "tipo": "trio",
+  "en": " Scroll",
+  "es": ""
+ },
+ {
+  "off": "0x282A40",
+  "tipo": "trio",
+  "en": "Ring",
+  "es": ""
+ },
+ {
+  "off": "0x282A64",
+  "tipo": "trio",
+  "en": "Canoe",
+  "es": ""
+ },
+ {
+  "off": "0x282A88",
+  "tipo": "trio",
+  "en": "Pass",
+  "es": ""
+ },
+ {
+  "off": "0x282ABC",
+  "tipo": "trio",
+  "en": "Mythril",
+  "es": ""
+ },
+ {
+  "off": "0x282AE8",
+  "tipo": "trio",
+  "en": "Snowcraft",
+  "es": ""
+ },
+ {
+  "off": "0x282B20",
+  "tipo": "trio",
+  "en": "Goddess's Bell",
+  "es": ""
+ },
+ {
+  "off": "0x282B5C",
+  "tipo": "trio",
+  "en": "Egil's Torch",
+  "es": ""
+ },
+ {
+  "off": "0x282BA0",
+  "tipo": "trio",
+  "en": "Sunfire",
+  "es": ""
+ },
+ {
+  "off": "0x282BDC",
+  "tipo": "trio",
+  "en": "Pendant",
+  "es": ""
+ },
+ {
+  "off": "0x282C08",
+  "tipo": "trio",
+  "en": "Wyvern Egg",
+  "es": ""
+ },
+ {
+  "off": "0x282C48",
+  "tipo": "trio",
+  "en": "White Mask",
+  "es": ""
+ },
+ {
+  "off": "0x282C80",
+  "tipo": "trio",
+  "en": "Black Mask",
+  "es": ""
+ },
+ {
+  "off": "0x282CB8",
+  "tipo": "trio",
+  "en": "Crystal Rod",
+  "es": ""
+ },
+ {
+  "off": "0x282CF8",
+  "tipo": "trio",
+  "en": "Wyvern",
+  "es": ""
+ },
+ {
+  "off": "0x282D24",
+  "tipo": "trio",
+  "en": "Discard",
+  "es": ""
+ },
+ {
+  "off": "0x282D50",
+  "tipo": "trio",
+  "en": "Potion",
+  "es": ""
+ },
+ {
+  "off": "0x282D7C",
+  "tipo": "trio",
+  "en": "Antidote",
+  "es": ""
+ },
+ {
+  "off": "0x282DAC",
+  "tipo": "trio",
+  "en": "Gold Needle",
+  "es": ""
+ },
+ {
+  "off": "0x282DDC",
+  "tipo": "trio",
+  "en": "Cross",
+  "es": ""
+ },
+ {
+  "off": "0x282E08",
+  "tipo": "trio",
+  "en": "Maiden's Kiss",
+  "es": ""
+ },
+ {
+  "off": "0x282E44",
+  "tipo": "trio",
+  "en": "Mallet",
+  "es": ""
+ },
+ {
+  "off": "0x282E70",
+  "tipo": "trio",
+  "en": "Eye Drops",
+  "es": ""
+ },
+ {
+  "off": "0x282EA0",
+  "tipo": "trio",
+  "en": "Phoenix Down",
+  "es": ""
+ },
+ {
+  "off": "0x282EE4",
+  "tipo": "trio",
+  "en": "Elixir",
+  "es": ""
+ },
+ {
+  "off": "0x282F10",
+  "tipo": "trio",
+  "en": "Ether",
+  "es": ""
+ },
+ {
+  "off": "0x282F3C",
+  "tipo": "trio",
+  "en": "Hi-Potion",
+  "es": ""
+ },
+ {
+  "off": "0x282F74",
+  "tipo": "trio",
+  "en": "Cottage",
+  "es": ""
+ },
+ {
+  "off": "0x282FA0",
+  "tipo": "trio",
+  "en": "Wind Flute",
+  "es": ""
+ },
+ {
+  "off": "0x282FE0",
+  "tipo": "trio",
+  "en": "Gaia Drum",
+  "es": ""
+ },
+ {
+  "off": "0x283018",
+  "tipo": "trio",
+  "en": "Garlic",
+  "es": ""
+ },
+ {
+  "off": "0x283044",
+  "tipo": "trio",
+  "en": "Unicorn Horn",
+  "es": ""
+ },
+ {
+  "off": "0x283088",
+  "tipo": "trio",
+  "en": "Antarctic Wind",
+  "es": ""
+ },
+ {
+  "off": "0x2830CC",
+  "tipo": "trio",
+  "en": "Sage's Wisdom",
+  "es": ""
+ },
+ {
+  "off": "0x283108",
+  "tipo": "trio",
+  "en": "Saint's Spirit",
+  "es": ""
+ },
+ {
+  "off": "0x28314C",
+  "tipo": "trio",
+  "en": "Hermes' Shoes",
+  "es": ""
+ },
+ {
+  "off": "0x283188",
+  "tipo": "trio",
+  "en": "Spider's Silk",
+  "es": ""
+ },
+ {
+  "off": "0x2831BC",
+  "tipo": "trio",
+  "en": "Bell of Silence",
+  "es": ""
+ },
+ {
+  "off": "0x2831F8",
+  "tipo": "trio",
+  "en": "Hourglass",
+  "es": ""
+ },
+ {
+  "off": "0x283228",
+  "tipo": "trio",
+  "en": "Death Idol",
+  "es": ""
+ },
+ {
+  "off": "0x283260",
+  "tipo": "trio",
+  "en": "Bacchus's Wine",
+  "es": ""
+ },
+ {
+  "off": "0x28329C",
+  "tipo": "trio",
+  "en": "Acid Phial",
+  "es": ""
+ },
+ {
+  "off": "0x2832DC",
+  "tipo": "trio",
+  "en": "Sleepgrass",
+  "es": ""
+ },
+ {
+  "off": "0x28330C",
+  "tipo": "trio",
+  "en": "Conch Shell",
+  "es": ""
+ },
+ {
+  "off": "0x28333C",
+  "tipo": "trio",
+  "en": "Betrayal Fang",
+  "es": ""
+ },
+ {
+  "off": "0x283378",
+  "tipo": "trio",
+  "en": "Mythril Mirror",
+  "es": ""
+ },
+ {
+  "off": "0x2833B4",
+  "tipo": "trio",
+  "en": "Hellfire",
+  "es": ""
+ },
+ {
+  "off": "0x283404",
+  "tipo": "trio",
+  "en": "Barehanded",
+  "es": ""
+ },
+ {
+  "off": "0x28342C",
+  "tipo": "trio",
+  "en": "Buckler",
+  "es": ""
+ },
+ {
+  "off": "0x283458",
+  "tipo": "trio",
+  "en": "Bronze Shield",
+  "es": ""
+ },
+ {
+  "off": "0x283494",
+  "tipo": "trio",
+  "en": "Mythril Shield",
+  "es": ""
+ },
+ {
+  "off": "0x2834D0",
+  "tipo": "trio",
+  "en": "Golden Shield",
+  "es": ""
+ },
+ {
+  "off": "0x28350C",
+  "tipo": "trio",
+  "en": "Ice Shield",
+  "es": ""
+ },
+ {
+  "off": "0x283544",
+  "tipo": "trio",
+  "en": "Flame Shield",
+  "es": ""
+ },
+ {
+  "off": "0x283580",
+  "tipo": "trio",
+  "en": "Diamond Shield",
+  "es": ""
+ },
+ {
+  "off": "0x2835BC",
+  "tipo": "trio",
+  "en": "Dragon Shield",
+  "es": ""
+ },
+ {
+  "off": "0x2835F8",
+  "tipo": "trio",
+  "en": "Aegis Shield",
+  "es": ""
+ },
+ {
+  "off": "0x283634",
+  "tipo": "trio",
+  "en": "Knife",
+  "es": ""
+ },
+ {
+  "off": "0x283658",
+  "tipo": "trio",
+  "en": "Dagger",
+  "es": ""
+ },
+ {
+  "off": "0x28367C",
+  "tipo": "trio",
+  "en": "Mythril Knife",
+  "es": ""
+ },
+ {
+  "off": "0x2836B8",
+  "tipo": "trio",
+  "en": "Main Gauche",
+  "es": ""
+ },
+ {
+  "off": "0x2836F0",
+  "tipo": "trio",
+  "en": "Orichalcum",
+  "es": ""
+ },
+ {
+  "off": "0x283728",
+  "tipo": "trio",
+  "en": "Ripper",
+  "es": ""
+ },
+ {
+  "off": "0x28375C",
+  "tipo": "trio",
+  "en": "Cat Claws",
+  "es": ""
+ },
+ {
+  "off": "0x28378C",
+  "tipo": "trio",
+  "en": "Staff",
+  "es": ""
+ },
+ {
+  "off": "0x2837B0",
+  "tipo": "trio",
+  "en": "Mace",
+  "es": ""
+ },
+ {
+  "off": "0x2837D4",
+  "tipo": "trio",
+  "en": "Mythril Mace",
+  "es": ""
+ },
+ {
+  "off": "0x283810",
+  "tipo": "trio",
+  "en": "Werebuster",
+  "es": ""
+ },
+ {
+  "off": "0x283848",
+  "tipo": "trio",
+  "en": "Mage's Staff",
+  "es": ""
+ },
+ {
+  "off": "0x283884",
+  "tipo": "trio",
+  "en": "Power Staff",
+  "es": ""
+ },
+ {
+  "off": "0x2838BC",
+  "tipo": "trio",
+  "en": "Wizard's Staff",
+  "es": ""
+ },
+ {
+  "off": "0x2838F8",
+  "tipo": "trio",
+  "en": "Healing Staff",
+  "es": ""
+ },
+ {
+  "off": "0x283934",
+  "tipo": "trio",
+  "en": "Diamond Mace",
+  "es": ""
+ },
+ {
+  "off": "0x283970",
+  "tipo": "trio",
+  "en": "Javelin",
+  "es": ""
+ },
+ {
+  "off": "0x28399C",
+  "tipo": "trio",
+  "en": "Spear",
+  "es": ""
+ },
+ {
+  "off": "0x2839C0",
+  "tipo": "trio",
+  "en": "Mythril Spear",
+  "es": ""
+ },
+ {
+  "off": "0x2839FC",
+  "tipo": "trio",
+  "en": "Trident",
+  "es": ""
+ },
+ {
+  "off": "0x283A30",
+  "tipo": "trio",
+  "en": "Demon Spear",
+  "es": ""
+ },
+ {
+  "off": "0x283A68",
+  "tipo": "trio",
+  "en": "Flame Lance",
+  "es": ""
+ },
+ {
+  "off": "0x283AA0",
+  "tipo": "trio",
+  "en": "Ice Lance",
+  "es": ""
+ },
+ {
+  "off": "0x283AD8",
+  "tipo": "trio",
+  "en": "Thunder Spear",
+  "es": ""
+ },
+ {
+  "off": "0x283B14",
+  "tipo": "trio",
+  "en": "Holy Lance",
+  "es": ""
+ },
+ {
+  "off": "0x283B4C",
+  "tipo": "trio",
+  "en": "Broadsword",
+  "es": ""
+ },
+ {
+  "off": "0x283B84",
+  "tipo": "trio",
+  "en": "Longsword",
+  "es": ""
+ },
+ {
+  "off": "0x283BBC",
+  "tipo": "trio",
+  "en": "Mythril Sword",
+  "es": ""
+ },
+ {
+  "off": "0x283BF8",
+  "tipo": "trio",
+  "en": "Ancient Sword",
+  "es": ""
+ },
+ {
+  "off": "0x283C34",
+  "tipo": "trio",
+  "en": "Sleep Blade",
+  "es": ""
+ },
+ {
+  "off": "0x283C6C",
+  "tipo": "trio",
+  "en": "Wing Sword",
+  "es": ""
+ },
+ {
+  "off": "0x283CA4",
+  "tipo": "trio",
+  "en": "Blood Sword",
+  "es": ""
+ },
+ {
+  "off": "0x283CDC",
+  "tipo": "trio",
+  "en": "Gaia Blade",
+  "es": ""
+ },
+ {
+  "off": "0x283D14",
+  "tipo": "trio",
+  "en": "Flame Sword",
+  "es": ""
+ },
+ {
+  "off": "0x283D4C",
+  "tipo": "trio",
+  "en": "Ice Brand",
+  "es": ""
+ },
+ {
+  "off": "0x283D84",
+  "tipo": "trio",
+  "en": "Defender",
+  "es": ""
+ },
+ {
+  "off": "0x283DBC",
+  "tipo": "trio",
+  "en": "Sun Blade",
+  "es": ""
+ },
+ {
+  "off": "0x283DF4",
+  "tipo": "trio",
+  "en": "Excalibur",
+  "es": ""
+ },
+ {
+  "off": "0x283E2C",
+  "tipo": "trio",
+  "en": "Masamune",
+  "es": ""
+ },
+ {
+  "off": "0x283E5C",
+  "tipo": "trio",
+  "en": "Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283E7C",
+  "tipo": "trio",
+  "en": "Battle Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283EB4",
+  "tipo": "trio",
+  "en": "Mythril Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283EEC",
+  "tipo": "trio",
+  "en": "Demon Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283F24",
+  "tipo": "trio",
+  "en": "Ogrekiller",
+  "es": ""
+ },
+ {
+  "off": "0x283F5C",
+  "tipo": "trio",
+  "en": "Poison Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283F94",
+  "tipo": "trio",
+  "en": "Rune Axe",
+  "es": ""
+ },
+ {
+  "off": "0x283FCC",
+  "tipo": "trio",
+  "en": "Bow",
+  "es": ""
+ },
+ {
+  "off": "0x283FEC",
+  "tipo": "trio",
+  "en": "Longbow",
+  "es": ""
+ },
+ {
+  "off": "0x284018",
+  "tipo": "trio",
+  "en": "Mythril Bow",
+  "es": ""
+ },
+ {
+  "off": "0x284050",
+  "tipo": "trio",
+  "en": "Dark Bow",
+  "es": ""
+ },
+ {
+  "off": "0x284088",
+  "tipo": "trio",
+  "en": "Flame Bow",
+  "es": ""
+ },
+ {
+  "off": "0x2840C0",
+  "tipo": "trio",
+  "en": "Ice Bow",
+  "es": ""
+ },
+ {
+  "off": "0x2840F4",
+  "tipo": "trio",
+  "en": "Killer Bow",
+  "es": ""
+ },
+ {
+  "off": "0x284124",
+  "tipo": "trio",
+  "en": "Yoichi's Bow",
+  "es": ""
+ },
+ {
+  "off": "0x284160",
+  "tipo": "trio",
+  "en": "Leather Cap",
+  "es": ""
+ },
+ {
+  "off": "0x284198",
+  "tipo": "trio",
+  "en": "Bronze Helm",
+  "es": ""
+ },
+ {
+  "off": "0x2841D8",
+  "tipo": "trio",
+  "en": "Mythril Helm",
+  "es": ""
+ },
+ {
+  "off": "0x28421C",
+  "tipo": "trio",
+  "en": "Giant's Helm",
+  "es": ""
+ },
+ {
+  "off": "0x284260",
+  "tipo": "trio",
+  "en": "Flame Helm",
+  "es": ""
+ },
+ {
+  "off": "0x284298",
+  "tipo": "trio",
+  "en": "Diamond Helm",
+  "es": ""
+ },
+ {
+  "off": "0x2842D4",
+  "tipo": "trio",
+  "en": "Genji Helm",
+  "es": ""
+ },
+ {
+  "off": "0x28430C",
+  "tipo": "trio",
+  "en": "Twist Headband",
+  "es": ""
+ },
+ {
+  "off": "0x284348",
+  "tipo": "trio",
+  "en": "Gold Hairpin",
+  "es": ""
+ },
+ {
+  "off": "0x28438C",
+  "tipo": "trio",
+  "en": "Ribbon",
+  "es": ""
+ },
+ {
+  "off": "0x2843B0",
+  "tipo": "trio",
+  "en": "Clothes",
+  "es": ""
+ },
+ {
+  "off": "0x2843D4",
+  "tipo": "trio",
+  "en": "Leather Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284410",
+  "tipo": "trio",
+  "en": "Bronze Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284454",
+  "tipo": "trio",
+  "en": "Mythril Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284498",
+  "tipo": "trio",
+  "en": "Golden Armor",
+  "es": ""
+ },
+ {
+  "off": "0x2844DC",
+  "tipo": "trio",
+  "en": "Knight's Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284518",
+  "tipo": "trio",
+  "en": "Flame Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284558",
+  "tipo": "trio",
+  "en": "Ice Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284590",
+  "tipo": "trio",
+  "en": "Diamond Armor",
+  "es": ""
+ },
+ {
+  "off": "0x2845CC",
+  "tipo": "trio",
+  "en": "Dragon Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284610",
+  "tipo": "trio",
+  "en": "Genji Armor",
+  "es": ""
+ },
+ {
+  "off": "0x284648",
+  "tipo": "trio",
+  "en": "Copper Cuirass",
+  "es": ""
+ },
+ {
+  "off": "0x284684",
+  "tipo": "trio",
+  "en": "Silver Cuirass",
+  "es": ""
+ },
+ {
+  "off": "0x2846C0",
+  "tipo": "trio",
+  "en": "Ruby Cuirass",
+  "es": ""
+ },
+ {
+  "off": "0x284704",
+  "tipo": "trio",
+  "en": "Gold Cuirass",
+  "es": ""
+ },
+ {
+  "off": "0x284740",
+  "tipo": "trio",
+  "en": "Diamond Cuirass",
+  "es": ""
+ },
+ {
+  "off": "0x284784",
+  "tipo": "trio",
+  "en": "White Robe",
+  "es": ""
+ },
+ {
+  "off": "0x2847BC",
+  "tipo": "trio",
+  "en": "Black Robe",
+  "es": ""
+ },
+ {
+  "off": "0x2847F4",
+  "tipo": "trio",
+  "en": "Power Sash",
+  "es": ""
+ },
+ {
+  "off": "0x28482C",
+  "tipo": "trio",
+  "en": "Black Garb",
+  "es": ""
+ },
+ {
+  "off": "0x284864",
+  "tipo": "trio",
+  "en": "Leather Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x2848A0",
+  "tipo": "trio",
+  "en": "Bronze Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x2848DC",
+  "tipo": "trio",
+  "en": "Mythril Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x284918",
+  "tipo": "trio",
+  "en": "Thief's Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x284954",
+  "tipo": "trio",
+  "en": "Giant's Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x284990",
+  "tipo": "trio",
+  "en": "Ice Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x2849C8",
+  "tipo": "trio",
+  "en": "Diamond Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x284A04",
+  "tipo": "trio",
+  "en": "Genji Gloves",
+  "es": ""
+ },
+ {
+  "off": "0x284A40",
+  "tipo": "trio",
+  "en": "Protect Ring",
+  "es": ""
+ },
+ {
+  "off": "0x284A7C",
+  "tipo": "trio",
+  "en": "Power Armlet",
+  "es": ""
+ },
+ {
+  "off": "0x284AB8",
+  "tipo": "trio",
+  "en": "Fire Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284AF8",
+  "tipo": "trio",
+  "en": "Thunder Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284B3C",
+  "tipo": "trio",
+  "en": "Blizzard Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284B80",
+  "tipo": "trio",
+  "en": "Scourge Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284BC4",
+  "tipo": "trio",
+  "en": "Drain Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284C04",
+  "tipo": "trio",
+  "en": "Osmose Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284C44",
+  "tipo": "trio",
+  "en": "Flare Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284C84",
+  "tipo": "trio",
+  "en": "Sleep Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284CC4",
+  "tipo": "trio",
+  "en": "Stun Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284CFC",
+  "tipo": "trio",
+  "en": "Stop Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284D3C",
+  "tipo": "trio",
+  "en": "Confuse Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284D80",
+  "tipo": "trio",
+  "en": "Blind Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284DC0",
+  "tipo": "trio",
+  "en": "Curse Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284DF8",
+  "tipo": "trio",
+  "en": "Toad Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284E30",
+  "tipo": "trio",
+  "en": "Break Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284E70",
+  "tipo": "trio",
+  "en": "Death Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284EA8",
+  "tipo": "trio",
+  "en": "Warp Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284EE8",
+  "tipo": "trio",
+  "en": "Berserk Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284F2C",
+  "tipo": "trio",
+  "en": "Haste Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284F6C",
+  "tipo": "trio",
+  "en": "Aura Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284FA4",
+  "tipo": "trio",
+  "en": "Cure Tome",
+  "es": ""
+ },
+ {
+  "off": "0x284FDC",
+  "tipo": "trio",
+  "en": "Life Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285014",
+  "tipo": "trio",
+  "en": "Basuna Tome",
+  "es": ""
+ },
+ {
+  "off": "0x28504C",
+  "tipo": "trio",
+  "en": "Esuna Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285084",
+  "tipo": "trio",
+  "en": "Barrier Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2850C0",
+  "tipo": "trio",
+  "en": "Blink Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285100",
+  "tipo": "trio",
+  "en": "Protect Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285144",
+  "tipo": "trio",
+  "en": "Shell Tome",
+  "es": ""
+ },
+ {
+  "off": "0x28517C",
+  "tipo": "trio",
+  "en": "Wall Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2851BC",
+  "tipo": "trio",
+  "en": "Dispel Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2851FC",
+  "tipo": "trio",
+  "en": "Mini Tome",
+  "es": ""
+ },
+ {
+  "off": "0x28523C",
+  "tipo": "trio",
+  "en": "Silence Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285280",
+  "tipo": "trio",
+  "en": "Sap Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2852B8",
+  "tipo": "trio",
+  "en": "Fog Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2852F8",
+  "tipo": "trio",
+  "en": "Slow Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285330",
+  "tipo": "trio",
+  "en": "Swap Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285370",
+  "tipo": "trio",
+  "en": "Fear Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2853B0",
+  "tipo": "trio",
+  "en": "Holy Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2853F0",
+  "tipo": "trio",
+  "en": "Teleport Tome",
+  "es": ""
+ },
+ {
+  "off": "0x28542C",
+  "tipo": "trio",
+  "en": "Ultima Tome",
+  "es": ""
+ },
+ {
+  "off": "0x28546C",
+  "tipo": "trio",
+  "en": "Wild Rose",
+  "es": ""
+ },
+ {
+  "off": "0x2854A4",
+  "tipo": "trio",
+  "en": "Wyvern Lance",
+  "es": ""
+ },
+ {
+  "off": "0x2854E0",
+  "tipo": "trio",
+  "en": "Stardust Rod",
+  "es": ""
+ },
+ {
+  "off": "0x285524",
+  "tipo": "trio",
+  "en": "Bracers",
+  "es": ""
+ },
+ {
+  "off": "0x285550",
+  "tipo": "trio",
+  "en": "Destroy Tome",
+  "es": ""
+ },
+ {
+  "off": "0x285594",
+  "tipo": "trio",
+  "en": "Revive Tome",
+  "es": ""
+ },
+ {
+  "off": "0x2855D4",
+  "tipo": "trio",
+  "en": "Ragnarok",
+  "es": ""
+ },
+ {
+  "off": "0x285604",
+  "tipo": "trio",
+  "en": "Artemis Bow",
+  "es": ""
+ },
+ {
+  "off": "0x285644",
+  "tipo": "trio",
+  "en": "Gigantaxe",
+  "es": ""
+ },
+ {
+  "off": "0x28567C",
+  "tipo": "trio",
+  "en": "Staff of Light",
+  "es": ""
+ },
+ {
+  "off": "0x2856B8",
+  "tipo": "trio",
+  "en": "Dragon Claws",
+  "es": ""
+ },
+ {
+  "off": "0x2856F4",
+  "tipo": "trio",
+  "en": "Gungnir",
+  "es": ""
+ },
+ {
+  "off": "0x285720",
+  "tipo": "trio",
+  "en": "Dancing Dagger",
+  "es": ""
+ },
+ {
+  "off": "0x285764",
+  "tipo": "trio",
+  "en": "Abel's Lance",
+  "es": ""
+ },
+ {
+  "off": "0x2857A8",
+  "tipo": "trio",
+  "en": "Longinus",
+  "es": ""
+ },
+ {
+  "off": "0x2857D8",
+  "tipo": "trio",
+  "en": "Light of Hope",
+  "es": ""
+ },
+ {
+  "off": "0x285814",
+  "tipo": "trio",
+  "en": "Items",
+  "es": ""
+ },
+ {
+  "off": "0x285840",
+  "tipo": "trio",
+  "en": "Magic",
+  "es": ""
+ },
+ {
+  "off": "0x285864",
+  "tipo": "trio",
+  "en": "Equipment",
+  "es": ""
+ },
+ {
+  "off": "0x28588C",
+  "tipo": "trio",
+  "en": "Status",
+  "es": ""
+ },
+ {
+  "off": "0x2858B8",
+  "tipo": "trio",
+  "en": "Formation",
+  "es": ""
+ },
+ {
+  "off": "0x2858E8",
+  "tipo": "trio",
+  "en": "Key Terms",
+  "es": ""
+ },
+ {
+  "off": "0x285910",
+  "tipo": "trio",
+  "en": "Configuration",
+  "es": ""
+ },
+ {
+  "off": "0x285944",
+  "tipo": "trio",
+  "en": "Save",
+  "es": ""
+ },
+ {
+  "off": "0x285968",
+  "tipo": "trio",
+  "en": "HP",
+  "es": ""
+ },
+ {
+  "off": "0x285988",
+  "tipo": "trio",
+  "en": "MP",
+  "es": ""
+ },
+ {
+  "off": "0x2859FC",
+  "tipo": "trio",
+  "en": " Toggle",
+  "es": ""
+ },
+ {
+  "off": "0x285A28",
+  "tipo": "trio",
+  "en": "Time",
+  "es": ""
+ },
+ {
+  "off": "0x285A64",
+  "tipo": "trio",
+  "en": "Steps",
+  "es": ""
+ },
+ {
+  "off": "0x285A88",
+  "tipo": "trio",
+  "en": "Gil",
+  "es": ""
+ },
+ {
+  "off": "0x285AA8",
+  "tipo": "trio",
+  "en": "Darkness",
+  "es": ""
+ },
+ {
+  "off": "0x285AD8",
+  "tipo": "trio",
+  "en": "Poison",
+  "es": ""
+ },
+ {
+  "off": "0x285B04",
+  "tipo": "trio",
+  "en": "Curse",
+  "es": ""
+ },
+ {
+  "off": "0x285B28",
+  "tipo": "trio",
+  "en": "Amnesia",
+  "es": ""
+ },
+ {
+  "off": "0x285B54",
+  "tipo": "trio",
+  "en": "Toad",
+  "es": ""
+ },
+ {
+  "off": "0x285B78",
+  "tipo": "trio",
+  "en": "Stone",
+  "es": ""
+ },
+ {
+  "off": "0x285B9C",
+  "tipo": "trio",
+  "en": "KO",
+  "es": ""
+ },
+ {
+  "off": "0x285BCC",
+  "tipo": "trio",
+  "en": "Use",
+  "es": ""
+ },
+ {
+  "off": "0x285BEC",
+  "tipo": "trio",
+  "en": "Sort",
+  "es": ""
+ },
+ {
+  "off": "0x285C18",
+  "tipo": "trio",
+  "en": "Total",
+  "es": ""
+ },
+ {
+  "off": "0x285C3C",
+  "tipo": "trio",
+  "en": "Discard\nspell?",
+  "es": ""
+ },
+ {
+  "off": "0x285C90",
+  "tipo": "trio",
+  "en": "MP Cost",
+  "es": ""
+ },
+ {
+  "off": "0x285CC4",
+  "tipo": "trio",
+  "en": "Optimal",
+  "es": ""
+ },
+ {
+  "off": "0x285CF0",
+  "tipo": "trio",
+  "en": "Best Armor",
+  "es": ""
+ },
+ {
+  "off": "0x285D30",
+  "tipo": "trio",
+  "en": "R. Hand",
+  "es": ""
+ },
+ {
+  "off": "0x285D54",
+  "tipo": "trio",
+  "en": "L. Hand",
+  "es": ""
+ },
+ {
+  "off": "0x285D80",
+  "tipo": "trio",
+  "en": "Head",
+  "es": ""
+ },
+ {
+  "off": "0x285DA4",
+  "tipo": "trio",
+  "en": "Body",
+  "es": ""
+ },
+ {
+  "off": "0x285DC8",
+  "tipo": "trio",
+  "en": "Arms",
+  "es": ""
+ },
+ {
+  "off": "0x285DEC",
+  "tipo": "trio",
+  "en": "Accuracy",
+  "es": ""
+ },
+ {
+  "off": "0x285E24",
+  "tipo": "trio",
+  "en": "Evasion",
+  "es": ""
+ },
+ {
+  "off": "0x285E50",
+  "tipo": "trio",
+  "en": "Magic Defense",
+  "es": ""
+ },
+ {
+  "off": "0x285E8C",
+  "tipo": "trio",
+  "en": "Strength",
+  "es": ""
+ },
+ {
+  "off": "0x285EB4",
+  "tipo": "trio",
+  "en": "Stamina",
+  "es": ""
+ },
+ {
+  "off": "0x285EE0",
+  "tipo": "trio",
+  "en": "Spirit",
+  "es": ""
+ },
+ {
+  "off": "0x285F0C",
+  "tipo": "trio",
+  "en": "Agility",
+  "es": ""
+ },
+ {
+  "off": "0x285F38",
+  "tipo": "trio",
+  "en": "Intelligence",
+  "es": ""
+ },
+ {
+  "off": "0x285F64",
+  "tipo": "trio",
+  "en": "Magic",
+  "es": ""
+ },
+ {
+  "off": "0x285F90",
+  "tipo": "trio",
+  "en": "Skill Lv.",
+  "es": ""
+ },
+ {
+  "off": "0x285FC8",
+  "tipo": "trio",
+  "en": "Right-Handed",
+  "es": ""
+ },
+ {
+  "off": "0x285FFC",
+  "tipo": "trio",
+  "en": "Left-Handed",
+  "es": ""
+ },
+ {
+  "off": "0x28602C",
+  "tipo": "trio",
+  "en": "Key Terms",
+  "es": ""
+ },
+ {
+  "off": "0x286074",
+  "tipo": "simple",
+  "en": "Dash",
+  "es": ""
+ },
+ {
+  "off": "0x286094",
+  "tipo": "simple",
+  "en": "Cursor",
+  "es": ""
+ },
+ {
+  "off": "0x2860C4",
+  "tipo": "simple",
+  "en": "Message Speed",
+  "es": ""
+ },
+ {
+  "off": "0x2860FC",
+  "tipo": "simple",
+  "en": "Window Color",
+  "es": ""
+ },
+ {
+  "off": "0x286134",
+  "tipo": "simple",
+  "en": "Bestiary",
+  "es": ""
+ },
+ {
+  "off": "0x286168",
+  "tipo": "trio",
+  "en": "Language Settings",
+  "es": "Idioma"
+ },
+ {
+  "off": "0x2861B0",
+  "tipo": "simple",
+  "en": "On",
+  "es": ""
+ },
+ {
+  "off": "0x2861C4",
+  "tipo": "simple",
+  "en": "Off",
+  "es": ""
+ },
+ {
+  "off": "0x2861D8",
+  "tipo": "simple",
+  "en": "Adjust dash button settings.",
+  "es": ""
+ },
+ {
+  "off": "0x286258",
+  "tipo": "simple",
+  "en": "Always dash while moving.",
+  "es": ""
+ },
+ {
+  "off": "0x2862FC",
+  "tipo": "simple",
+  "en": "Dash only while dash button is pressed.",
+  "es": ""
+ },
+ {
+  "off": "0x2863AC",
+  "tipo": "simple",
+  "en": "Default",
+  "es": ""
+ },
+ {
+  "off": "0x2863C4",
+  "tipo": "simple",
+  "en": "Memory",
+  "es": ""
+ },
+ {
+  "off": "0x2863DC",
+  "tipo": "simple",
+  "en": "Adjust cursor settings.",
+  "es": ""
+ },
+ {
+  "off": "0x28645C",
+  "tipo": "simple",
+  "en": "Keep default cursor position in menus.",
+  "es": ""
+ },
+ {
+  "off": "0x2864E4",
+  "tipo": "simple",
+  "en": "Remember cursor position in menus.",
+  "es": ""
+ },
+ {
+  "off": "0x286570",
+  "tipo": "simple",
+  "en": "Adjust message display speed.",
+  "es": ""
+ },
+ {
+  "off": "0x2865F8",
+  "tipo": "simple",
+  "en": "Speed increases to the right.",
+  "es": ""
+ },
+ {
+  "off": "0x286680",
+  "tipo": "simple",
+  "en": "Use the <BTN_IMG_CIRCLE> button to confirm.",
+  "es": ""
+ },
+ {
+  "off": "0x2866EC",
+  "tipo": "simple",
+  "en": "Use the <BTN_IMG_CROSS> button to confirm.",
+  "es": ""
+ },
+ {
+  "off": "0x286758",
+  "tipo": "simple",
+  "en": "Adjust background color of windows.",
+  "es": ""
+ },
+ {
+  "off": "0x286814",
+  "tipo": "trio",
+  "en": "Opacity",
+  "es": ""
+ },
+ {
+  "off": "0x286840",
+  "tipo": "simple",
+  "en": "View the bestiary.",
+  "es": ""
+ },
+ {
+  "off": "0x2868A4",
+  "tipo": "trio",
+  "en": "Lightning",
+  "es": ""
+ },
+ {
+  "off": "0x2868D4",
+  "tipo": "trio",
+  "en": "Ice",
+  "es": ""
+ },
+ {
+  "off": "0x2868F4",
+  "tipo": "trio",
+  "en": "Fire",
+  "es": ""
+ },
+ {
+  "off": "0x286918",
+  "tipo": "trio",
+  "en": "Body",
+  "es": ""
+ },
+ {
+  "off": "0x286944",
+  "tipo": "trio",
+  "en": "Poison",
+  "es": ""
+ },
+ {
+  "off": "0x286968",
+  "tipo": "trio",
+  "en": "Death",
+  "es": ""
+ },
+ {
+  "off": "0x286984",
+  "tipo": "trio",
+  "en": "Mind",
+  "es": ""
+ },
+ {
+  "off": "0x2869B0",
+  "tipo": "trio",
+  "en": "Matter",
+  "es": ""
+ },
+ {
+  "off": "0x2869DC",
+  "tipo": "trio",
+  "en": "None",
+  "es": ""
+ },
+ {
+  "off": "0x286A00",
+  "tipo": "trio",
+  "en": "Monsters defeated:",
+  "es": ""
+ },
+ {
+  "off": "0x286A48",
+  "tipo": "trio",
+  "en": "Treasure",
+  "es": ""
+ },
+ {
+  "off": "0x286A9C",
+  "tipo": "trio",
+  "en": "Rank",
+  "es": ""
+ },
+ {
+  "off": "0x286AD8",
+  "tipo": "trio",
+  "en": "Defeated",
+  "es": ""
+ },
+ {
+  "off": "0x286B10",
+  "tipo": "trio",
+  "en": "Attack",
+  "es": ""
+ },
+ {
+  "off": "0x286B44",
+  "tipo": "trio",
+  "en": "Accuracy",
+  "es": ""
+ },
+ {
+  "off": "0x286B7C",
+  "tipo": "trio",
+  "en": "Evasion",
+  "es": ""
+ },
+ {
+  "off": "0x286BA8",
+  "tipo": "trio",
+  "en": "Magic Defense",
+  "es": ""
+ },
+ {
+  "off": "0x286BE4",
+  "tipo": "trio",
+  "en": "Defense",
+  "es": ""
+ },
+ {
+  "off": "0x286C18",
+  "tipo": "trio",
+  "en": "Weakness:",
+  "es": ""
+ },
+ {
+  "off": "0x286C48",
+  "tipo": "trio",
+  "en": "Resistance:",
+  "es": ""
+ },
+ {
+  "off": "0x286C78",
+  "tipo": "trio",
+  "en": "Absorbs:",
+  "es": ""
+ },
+ {
+  "off": "0x286CB0",
+  "tipo": "simple",
+  "en": "Language Settings",
+  "es": "Idioma"
+ },
+ {
+  "off": "0x286CEC",
+  "tipo": "simple",
+  "en": "Japanese",
+  "es": ""
+ },
+ {
+  "off": "0x286D08",
+  "tipo": "simple",
+  "en": "Japanese Kana",
+  "es": ""
+ },
+ {
+  "off": "0x286D30",
+  "tipo": "simple",
+  "en": "Select a language.",
+  "es": ""
+ },
+ {
+  "off": "0x286D94",
+  "tipo": "simple",
+  "en": "Turn character portrait display on/off.",
+  "es": ""
+ },
+ {
+  "off": "0x286E1C",
+  "tipo": "trio",
+  "en": "Display messages in Japanese Kana?",
+  "es": ""
+ },
+ {
+  "off": "0x286E9C",
+  "tipo": "trio",
+  "en": "Display messages in Japanese?",
+  "es": ""
+ },
+ {
+  "off": "0x286F10",
+  "tipo": "trio",
+  "en": "Display messages in English?",
+  "es": "¿Mostrar mensajes en español?"
+ },
+ {
+  "off": "0x286F84",
+  "tipo": "simple",
+  "en": "Turn character portrait display on.",
+  "es": ""
+ },
+ {
+  "off": "0x286FF0",
+  "tipo": "trio",
+  "en": "Turn character portrait display off.",
+  "es": ""
+ },
+ {
+  "off": "0x287068",
+  "tipo": "trio",
+  "en": "Select the button used to confirm.",
+  "es": ""
+ },
+ {
+  "off": "0x2870E0",
+  "tipo": "trio",
+  "en": "Change the button that opens the menu.",
+  "es": ""
+ },
+ {
+  "off": "0x28716C",
+  "tipo": "trio",
+  "en": "Change the button that opens the Bestiary.",
+  "es": ""
+ },
+ {
+  "off": "0x2871FC",
+  "tipo": "trio",
+  "en": "Change the controls for movement.",
+  "es": ""
+ },
+ {
+  "off": "0x28727C",
+  "tipo": "trio",
+  "en": "The insignia of the Kingdom\nof Fynn. The rebels also\nuse it as their password.",
+  "es": ""
+ },
+ {
+  "off": "0x287378",
+  "tipo": "trio",
+  "en": "A magical metal.\nJosef of Salamand has been\nsearching for its source.",
+  "es": ""
+ },
+ {
+  "off": "0x287454",
+  "tipo": "trio",
+  "en": "A massive, heavily armed\nairship under construction\nin Bafsk. ",
+  "es": ""
+ },
+ {
+  "off": "0x287550",
+  "tipo": "trio",
+  "en": "The domain of the emperor.\nHe rules from Castle\nPalamecia, a stronghold\nlying far to the south\nof Kashuan.",
+  "es": ""
+ },
+ {
+  "off": "0x2876A0",
+  "tipo": "trio",
+  "en": "A craft built by Cid of Poft.",
+  "es": ""
+ },
+ {
+  "off": "0x287714",
+  "tipo": "trio",
+  "en": "The key to the gates of\nKashuan Keep.",
+  "es": ""
+ },
+ {
+  "off": "0x2877A0",
+  "tipo": "trio",
+  "en": "The symbol of Kashuan.\nIts flame still burns on the\nground floor of the keep.",
+  "es": ""
+ },
+ {
+  "off": "0x287884",
+  "tipo": "trio",
+  "en": "A land found on a continent\nfar to the south. Books filled\nwith the secrets of this world\ncan be found there.",
+  "es": ""
+ },
+ {
+  "off": "0x2879C0",
+  "tipo": "trio",
+  "en": "A book containing the\nultimate magic. It is said this\nmagic will be released\nwhen the world is in peril.\nIt lies enshrined within\nthe Mysidian Tower.",
+  "es": ""
+ },
+ {
+  "off": "0x287B6C",
+  "tipo": "trio",
+  "en": "Dragon knights of Deist.\nThey can speak the tongue\nof the wyverns.",
+  "es": ""
+ },
+ {
+  "off": "0x287C4C",
+  "tipo": "trio",
+  "en": "Flying dragons that fight\nas one with the dragoons.",
+  "es": ""
+ },
+ {
+  "off": "0x287CF4",
+  "tipo": "trio",
+  "en": "A storm controlled by the\nemperor's magic.",
+  "es": ""
+ },
+ {
+  "off": "0x287D84",
+  "tipo": "trio",
+  "en": "The passage by which the\nbeasts of Hell are said to\nhave entered the world.",
+  "es": ""
+ },
+ {
+  "off": "0x287E6C",
+  "tipo": "trio",
+  "en": "An artifact used to enter\nthe Mysidian Tower.\nTwo masks are needed to\nbreak the seal.",
+  "es": ""
+ },
+ {
+  "off": "0x287F48",
+  "tipo": "trio",
+  "en": "An incantation that opens\na door leading underground.",
+  "es": ""
+ },
+ {
+  "off": "0x287FEC",
+  "tipo": "trio",
+  "en": "The power to control\nothers.",
+  "es": ""
+ },
+ {
+  "off": "0x288060",
+  "tipo": "trio",
+  "en": "A tool that reflects one's\nimage.",
+  "es": ""
+ },
+ {
+  "off": "0x2880D0",
+  "tipo": "trio",
+  "en": "The act of following and\nstudying.",
+  "es": ""
+ },
+ {
+  "off": "0x288140",
+  "tipo": "trio",
+  "en": "A mass of land covered by\nsand.",
+  "es": ""
+ },
+ {
+  "off": "0x2881A4",
+  "tipo": "trio",
+  "en": "A hole in a rock formation.",
+  "es": ""
+ },
+ {
+  "off": "0x28820C",
+  "tipo": "trio",
+  "en": "Thick, expanding mist.",
+  "es": ""
+ },
+ {
+  "off": "0x288258",
+  "tipo": "trio",
+  "en": "The complete and utter\nabsence of light.",
+  "es": ""
+ },
+ {
+  "off": "0x2882D0",
+  "tipo": "trio",
+  "en": "A water vein that flows\nunderground.",
+  "es": ""
+ },
+ {
+  "off": "0x28833C",
+  "tipo": "trio",
+  "en": "The impulse of wanting.",
+  "es": ""
+ },
+ {
+  "off": "0x2883A0",
+  "tipo": "trio",
+  "en": "Bars composed of iron.",
+  "es": ""
+ },
+ {
+  "off": "0x2883F4",
+  "tipo": "trio",
+  "en": "A land of arctic\nfrost.",
+  "es": ""
+ },
+ {
+  "off": "0x288448",
+  "tipo": "trio",
+  "en": "An area of the desert\nproviding water.",
+  "es": ""
+ },
+ {
+  "off": "0x2884DC",
+  "tipo": "trio",
+  "en": "That which is said to hold\nlife and spirit in a body.",
+  "es": ""
+ },
+ {
+  "off": "0x2885A0",
+  "tipo": "trio",
+  "en": "Burning heat.",
+  "es": ""
+ },
+ {
+  "off": "0x2885E4",
+  "tipo": "trio",
+  "en": "A cloud that accompanies\nthunder.",
+  "es": ""
+ },
+ {
+  "off": "0x28864C",
+  "tipo": "trio",
+  "en": "A dense and sprawling\nforest.",
+  "es": ""
+ },
+ {
+  "off": "0x2886B8",
+  "tipo": "trio",
+  "en": "An object for storage or\ndecoration.",
+  "es": ""
+ },
+ {
+  "off": "0x28873C",
+  "tipo": "trio",
+  "en": "Written accounts of the\npast.",
+  "es": ""
+ },
+ {
+  "off": "0x2887B0",
+  "tipo": "trio",
+  "en": "Beings of immense size and\nstrength, resembling man.",
+  "es": ""
+ },
+ {
+  "off": "0x28885C",
+  "tipo": "trio",
+  "en": "A tool that illuminates its\nsurroundings.",
+  "es": ""
+ },
+ {
+  "off": "0x2888DC",
+  "tipo": "trio",
+  "en": "One capable of wielding\nmagic.",
+  "es": ""
+ },
+ {
+  "off": "0x288960",
+  "tipo": "trio",
+  "en": "A mythical land that seems\nlike a dream.",
+  "es": ""
+ },
+ {
+  "off": "0x2889F8",
+  "tipo": "trio",
+  "en": "The power needed to cast\nspells.",
+  "es": ""
+ },
+ {
+  "off": "0x288A68",
+  "tipo": "trio",
+  "en": "Thoughts and feelings of\ncompassion.",
+  "es": ""
+ },
+ {
+  "off": "0x288AEC",
+  "tipo": "trio",
+  "en": "A toxin that drains life\nfor death.",
+  "es": ""
+ },
+ {
+  "off": "0x288B74",
+  "tipo": "trio",
+  "en": "The flow of air that caresses\nthe earth.",
+  "es": ""
+ },
+ {
+  "off": "0x288BF4",
+  "tipo": "trio",
+  "en": "The state of being forgotten.",
+  "es": ""
+ },
+ {
+  "off": "0x288C50",
+  "tipo": "trio",
+  "en": "Belief in a wish.",
+  "es": ""
+ },
+ {
+  "off": "0x288C98",
+  "tipo": "trio",
+  "en": "The act of breaking and\nannihilating.",
+  "es": ""
+ },
+ {
+  "off": "0x288D0C",
+  "tipo": "trio",
+  "en": "That which protects people.",
+  "es": ""
+ },
+ {
+  "off": "0x288D64",
+  "tipo": "trio",
+  "en": "Additional key term 1E",
+  "es": ""
+ },
+ {
+  "off": "0x288DA0",
+  "tipo": "trio",
+  "en": "Additional key term 1F",
+  "es": ""
+ },
+ {
+  "off": "0x288DDC",
+  "tipo": "trio",
+  "en": "Fire",
+  "es": ""
+ },
+ {
+  "off": "0x288E08",
+  "tipo": "trio",
+  "en": "Thunder",
+  "es": ""
+ },
+ {
+  "off": "0x288E34",
+  "tipo": "trio",
+  "en": "Blizzard",
+  "es": ""
+ },
+ {
+  "off": "0x288E64",
+  "tipo": "trio",
+  "en": "Scourge",
+  "es": ""
+ },
+ {
+  "off": "0x288E90",
+  "tipo": "trio",
+  "en": "Drain",
+  "es": ""
+ },
+ {
+  "off": "0x288EBC",
+  "tipo": "trio",
+  "en": "Osmose",
+  "es": ""
+ },
+ {
+  "off": "0x288EE8",
+  "tipo": "trio",
+  "en": "Flare",
+  "es": ""
+ },
+ {
+  "off": "0x288F14",
+  "tipo": "trio",
+  "en": "Sleep",
+  "es": ""
+ },
+ {
+  "off": "0x288F40",
+  "tipo": "trio",
+  "en": "Stun",
+  "es": ""
+ },
+ {
+  "off": "0x288F64",
+  "tipo": "trio",
+  "en": "Stop",
+  "es": ""
+ },
+ {
+  "off": "0x288F90",
+  "tipo": "trio",
+  "en": "Confuse",
+  "es": ""
+ },
+ {
+  "off": "0x288FBC",
+  "tipo": "trio",
+  "en": "Blind",
+  "es": ""
+ },
+ {
+  "off": "0x288FE8",
+  "tipo": "trio",
+  "en": "Curse",
+  "es": ""
+ },
+ {
+  "off": "0x28900C",
+  "tipo": "trio",
+  "en": "Toad",
+  "es": ""
+ },
+ {
+  "off": "0x289030",
+  "tipo": "trio",
+  "en": "Break",
+  "es": ""
+ },
+ {
+  "off": "0x28905C",
+  "tipo": "trio",
+  "en": "Death",
+  "es": ""
+ },
+ {
+  "off": "0x289080",
+  "tipo": "trio",
+  "en": "Warp",
+  "es": ""
+ },
+ {
+  "off": "0x2890AC",
+  "tipo": "trio",
+  "en": "Berserk",
+  "es": ""
+ },
+ {
+  "off": "0x2890D8",
+  "tipo": "trio",
+  "en": "Haste",
+  "es": ""
+ },
+ {
+  "off": "0x289104",
+  "tipo": "trio",
+  "en": "Aura",
+  "es": ""
+ },
+ {
+  "off": "0x289128",
+  "tipo": "trio",
+  "en": "Cure",
+  "es": ""
+ },
+ {
+  "off": "0x28914C",
+  "tipo": "trio",
+  "en": "Life",
+  "es": ""
+ },
+ {
+  "off": "0x289170",
+  "tipo": "trio",
+  "en": "Basuna",
+  "es": ""
+ },
+ {
+  "off": "0x289194",
+  "tipo": "trio",
+  "en": "Esuna",
+  "es": ""
+ },
+ {
+  "off": "0x2891B8",
+  "tipo": "trio",
+  "en": "Barrier",
+  "es": ""
+ },
+ {
+  "off": "0x2891DC",
+  "tipo": "trio",
+  "en": "Blink",
+  "es": ""
+ },
+ {
+  "off": "0x289208",
+  "tipo": "trio",
+  "en": "Protect",
+  "es": ""
+ },
+ {
+  "off": "0x289234",
+  "tipo": "trio",
+  "en": "Shell",
+  "es": ""
+ },
+ {
+  "off": "0x289258",
+  "tipo": "trio",
+  "en": "Wall",
+  "es": ""
+ },
+ {
+  "off": "0x289284",
+  "tipo": "trio",
+  "en": "Dispel",
+  "es": ""
+ },
+ {
+  "off": "0x2892B0",
+  "tipo": "trio",
+  "en": "Mini",
+  "es": ""
+ },
+ {
+  "off": "0x2892DC",
+  "tipo": "trio",
+  "en": "Silence",
+  "es": ""
+ },
+ {
+  "off": "0x289308",
+  "tipo": "trio",
+  "en": "Sap",
+  "es": ""
+ },
+ {
+  "off": "0x289328",
+  "tipo": "trio",
+  "en": "Fog",
+  "es": ""
+ },
+ {
+  "off": "0x289350",
+  "tipo": "trio",
+  "en": "Slow",
+  "es": ""
+ },
+ {
+  "off": "0x289374",
+  "tipo": "trio",
+  "en": "Swap",
+  "es": ""
+ },
+ {
+  "off": "0x2893A0",
+  "tipo": "trio",
+  "en": "Fear",
+  "es": ""
+ },
+ {
+  "off": "0x2893CC",
+  "tipo": "trio",
+  "en": "Holy",
+  "es": ""
+ },
+ {
+  "off": "0x2893F8",
+  "tipo": "trio",
+  "en": "Teleport",
+  "es": ""
+ },
+ {
+  "off": "0x289420",
+  "tipo": "trio",
+  "en": "Ultima",
+  "es": ""
+ },
+ {
+  "off": "0x28944C",
+  "tipo": "trio",
+  "en": "Destroy",
+  "es": ""
+ },
+ {
+  "off": "0x289478",
+  "tipo": "trio",
+  "en": "Revive",
+  "es": ""
+ },
+ {
+  "off": "0x2894A4",
+  "tipo": "trio",
+  "en": "Leg Eater",
+  "es": ""
+ },
+ {
+  "off": "0x2894DC",
+  "tipo": "trio",
+  "en": "Vampire Thorn",
+  "es": ""
+ },
+ {
+  "off": "0x289520",
+  "tipo": "trio",
+  "en": "Hornet",
+  "es": ""
+ },
+ {
+  "off": "0x28954C",
+  "tipo": "trio",
+  "en": "Queen Bee",
+  "es": ""
+ },
+ {
+  "off": "0x289584",
+  "tipo": "trio",
+  "en": "Snowman",
+  "es": ""
+ },
+ {
+  "off": "0x2895B0",
+  "tipo": "trio",
+  "en": "Sasquatch",
+  "es": ""
+ },
+ {
+  "off": "0x2895E0",
+  "tipo": "trio",
+  "en": "Icicle",
+  "es": ""
+ },
+ {
+  "off": "0x28960C",
+  "tipo": "trio",
+  "en": "Stalactite",
+  "es": ""
+ },
+ {
+  "off": "0x28964C",
+  "tipo": "trio",
+  "en": "Stalagmite",
+  "es": ""
+ },
+ {
+  "off": "0x289674",
+  "tipo": "trio",
+  "en": "Sprinter",
+  "es": ""
+ },
+ {
+  "off": "0x2896AC",
+  "tipo": "trio",
+  "en": "Phorusracos",
+  "es": ""
+ },
+ {
+  "off": "0x2896E4",
+  "tipo": "trio",
+  "en": "Adamantoise",
+  "es": ""
+ },
+ {
+  "off": "0x289724",
+  "tipo": "trio",
+  "en": "Land Turtle",
+  "es": ""
+ },
+ {
+  "off": "0x28975C",
+  "tipo": "trio",
+  "en": "Ogre",
+  "es": ""
+ },
+ {
+  "off": "0x289780",
+  "tipo": "trio",
+  "en": "Ogre Mage",
+  "es": ""
+ },
+ {
+  "off": "0x2897B8",
+  "tipo": "trio",
+  "en": "Ogre Chief",
+  "es": ""
+ },
+ {
+  "off": "0x2897F0",
+  "tipo": "trio",
+  "en": "Dual Heads",
+  "es": ""
+ },
+ {
+  "off": "0x289828",
+  "tipo": "trio",
+  "en": "Dual Deads",
+  "es": ""
+ },
+ {
+  "off": "0x289860",
+  "tipo": "trio",
+  "en": "Wererat",
+  "es": ""
+ },
+ {
+  "off": "0x289894",
+  "tipo": "trio",
+  "en": "Stunner",
+  "es": ""
+ },
+ {
+  "off": "0x2898C0",
+  "tipo": "trio",
+  "en": "Dead Head",
+  "es": ""
+ },
+ {
+  "off": "0x2898F8",
+  "tipo": "trio",
+  "en": "Skull",
+  "es": ""
+ },
+ {
+  "off": "0x28991C",
+  "tipo": "trio",
+  "en": "Zombie",
+  "es": ""
+ },
+ {
+  "off": "0x289940",
+  "tipo": "trio",
+  "en": "Ghoul",
+  "es": ""
+ },
+ {
+  "off": "0x289964",
+  "tipo": "trio",
+  "en": "Ghast",
+  "es": ""
+ },
+ {
+  "off": "0x289988",
+  "tipo": "trio",
+  "en": "Revenant",
+  "es": ""
+ },
+ {
+  "off": "0x2899B8",
+  "tipo": "trio",
+  "en": "Shadow",
+  "es": ""
+ },
+ {
+  "off": "0x2899E4",
+  "tipo": "trio",
+  "en": "Wraith",
+  "es": ""
+ },
+ {
+  "off": "0x289A08",
+  "tipo": "trio",
+  "en": "Specter",
+  "es": ""
+ },
+ {
+  "off": "0x289A34",
+  "tipo": "trio",
+  "en": "Ghost",
+  "es": ""
+ },
+ {
+  "off": "0x289A60",
+  "tipo": "trio",
+  "en": "Antlion",
+  "es": ""
+ },
+ {
+  "off": "0x289A8C",
+  "tipo": "trio",
+  "en": "Scissorjaws",
+  "es": ""
+ },
+ {
+  "off": "0x289ACC",
+  "tipo": "trio",
+  "en": "Gottos",
+  "es": ""
+ },
+ {
+  "off": "0x289AF8",
+  "tipo": "trio",
+  "en": "Beast Demon",
+  "es": ""
+ },
+ {
+  "off": "0x289B38",
+  "tipo": "trio",
+  "en": "Chimera",
+  "es": ""
+ },
+ {
+  "off": "0x289B64",
+  "tipo": "trio",
+  "en": "Rhyos ",
+  "es": ""
+ },
+ {
+  "off": "0x289B98",
+  "tipo": "trio",
+  "en": "Chimera Sphinx",
+  "es": ""
+ },
+ {
+  "off": "0x289BDC",
+  "tipo": "trio",
+  "en": "Death Flower",
+  "es": ""
+ },
+ {
+  "off": "0x289C18",
+  "tipo": "trio",
+  "en": "Devil's Bloom",
+  "es": ""
+ },
+ {
+  "off": "0x289C54",
+  "tipo": "trio",
+  "en": "Killer Fish",
+  "es": ""
+ },
+ {
+  "off": "0x289C94",
+  "tipo": "trio",
+  "en": "Bolt Fish",
+  "es": ""
+ },
+ {
+  "off": "0x289CD4",
+  "tipo": "trio",
+  "en": "Helldiver",
+  "es": ""
+ },
+ {
+  "off": "0x289D0C",
+  "tipo": "trio",
+  "en": "Cockatrice",
+  "es": ""
+ },
+ {
+  "off": "0x289D3C",
+  "tipo": "trio",
+  "en": "Pirate",
+  "es": ""
+ },
+ {
+  "off": "0x289D68",
+  "tipo": "trio",
+  "en": "Buccaneer",
+  "es": ""
+ },
+ {
+  "off": "0x289D98",
+  "tipo": "trio",
+  "en": "Borghen",
+  "es": ""
+ },
+ {
+  "off": "0x289DC4",
+  "tipo": "trio",
+  "en": "Zombie Borghen",
+  "es": ""
+ },
+ {
+  "off": "0x289E00",
+  "tipo": "trio",
+  "en": "Big Horn",
+  "es": ""
+ },
+ {
+  "off": "0x289E38",
+  "tipo": "trio",
+  "en": "Wild Horn",
+  "es": ""
+ },
+ {
+  "off": "0x289E70",
+  "tipo": "trio",
+  "en": "Poison Toad",
+  "es": ""
+ },
+ {
+  "off": "0x289EA8",
+  "tipo": "trio",
+  "en": "Gigantoad",
+  "es": ""
+ },
+ {
+  "off": "0x289EE0",
+  "tipo": "trio",
+  "en": "Sea Snake",
+  "es": ""
+ },
+ {
+  "off": "0x289F18",
+  "tipo": "trio",
+  "en": "Sea Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x289F50",
+  "tipo": "trio",
+  "en": "Land Ray",
+  "es": ""
+ },
+ {
+  "off": "0x289F80",
+  "tipo": "trio",
+  "en": "Manta Ray",
+  "es": ""
+ },
+ {
+  "off": "0x289FB0",
+  "tipo": "trio",
+  "en": "Flying Ray",
+  "es": ""
+ },
+ {
+  "off": "0x289FE8",
+  "tipo": "trio",
+  "en": "Changer",
+  "es": ""
+ },
+ {
+  "off": "0x28A01C",
+  "tipo": "trio",
+  "en": "Brain",
+  "es": ""
+ },
+ {
+  "off": "0x28A048",
+  "tipo": "trio",
+  "en": "Parasite",
+  "es": ""
+ },
+ {
+  "off": "0x28A078",
+  "tipo": "trio",
+  "en": "Mega Parasite",
+  "es": ""
+ },
+ {
+  "off": "0x28A0B4",
+  "tipo": "trio",
+  "en": "Werewolf",
+  "es": ""
+ },
+ {
+  "off": "0x28A0EC",
+  "tipo": "trio",
+  "en": "Devil Wolf",
+  "es": ""
+ },
+ {
+  "off": "0x28A124",
+  "tipo": "trio",
+  "en": "Imp",
+  "es": ""
+ },
+ {
+  "off": "0x28A144",
+  "tipo": "trio",
+  "en": "Pit Fiend",
+  "es": ""
+ },
+ {
+  "off": "0x28A184",
+  "tipo": "trio",
+  "en": "Malboro",
+  "es": ""
+ },
+ {
+  "off": "0x28A1B0",
+  "tipo": "trio",
+  "en": "Malboro Terra",
+  "es": ""
+ },
+ {
+  "off": "0x28A1EC",
+  "tipo": "trio",
+  "en": "Great Malboro",
+  "es": ""
+ },
+ {
+  "off": "0x28A230",
+  "tipo": "trio",
+  "en": "Basilisk",
+  "es": ""
+ },
+ {
+  "off": "0x28A260",
+  "tipo": "trio",
+  "en": "Salamander",
+  "es": ""
+ },
+ {
+  "off": "0x28A298",
+  "tipo": "trio",
+  "en": "Ice Lizard",
+  "es": ""
+ },
+ {
+  "off": "0x28A2D0",
+  "tipo": "trio",
+  "en": "Eyemoeba",
+  "es": ""
+ },
+ {
+  "off": "0x28A300",
+  "tipo": "trio",
+  "en": "Hecteyes",
+  "es": ""
+ },
+ {
+  "off": "0x28A338",
+  "tipo": "trio",
+  "en": "Roundworm",
+  "es": ""
+ },
+ {
+  "off": "0x28A378",
+  "tipo": "trio",
+  "en": "Sand Worm",
+  "es": ""
+ },
+ {
+  "off": "0x28A3B0",
+  "tipo": "trio",
+  "en": "Abyss Worm",
+  "es": ""
+ },
+ {
+  "off": "0x28A3E8",
+  "tipo": "trio",
+  "en": "Green Slime",
+  "es": ""
+ },
+ {
+  "off": "0x28A428",
+  "tipo": "trio",
+  "en": "Yellow Jelly",
+  "es": ""
+ },
+ {
+  "off": "0x28A464",
+  "tipo": "trio",
+  "en": "Red Mousse",
+  "es": ""
+ },
+ {
+  "off": "0x28A4A4",
+  "tipo": "trio",
+  "en": "Black Flan",
+  "es": ""
+ },
+ {
+  "off": "0x28A4DC",
+  "tipo": "trio",
+  "en": "Red Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28A514",
+  "tipo": "trio",
+  "en": "Green Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28A54C",
+  "tipo": "trio",
+  "en": "Yellow Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28A584",
+  "tipo": "trio",
+  "en": "Vampire Girl",
+  "es": ""
+ },
+ {
+  "off": "0x28A5C8",
+  "tipo": "trio",
+  "en": "Vampire Lady",
+  "es": ""
+ },
+ {
+  "off": "0x28A60C",
+  "tipo": "trio",
+  "en": "Emperor",
+  "es": ""
+ },
+ {
+  "off": "0x28A638",
+  "tipo": "trio",
+  "en": "Imperial Shadow",
+  "es": ""
+ },
+ {
+  "off": "0x28A67C",
+  "tipo": "trio",
+  "en": "Killer Mantis",
+  "es": ""
+ },
+ {
+  "off": "0x28A6C0",
+  "tipo": "trio",
+  "en": "Mantis King",
+  "es": ""
+ },
+ {
+  "off": "0x28A700",
+  "tipo": "trio",
+  "en": "Mantis Devil",
+  "es": ""
+ },
+ {
+  "off": "0x28A744",
+  "tipo": "trio",
+  "en": "Royal Guard",
+  "es": ""
+ },
+ {
+  "off": "0x28A77C",
+  "tipo": "trio",
+  "en": "Black Knight",
+  "es": ""
+ },
+ {
+  "off": "0x28A7B0",
+  "tipo": "trio",
+  "en": "Death Rider",
+  "es": ""
+ },
+ {
+  "off": "0x28A7E8",
+  "tipo": "trio",
+  "en": "Wood Golem",
+  "es": ""
+ },
+ {
+  "off": "0x28A820",
+  "tipo": "trio",
+  "en": "Stone Golem",
+  "es": ""
+ },
+ {
+  "off": "0x28A860",
+  "tipo": "trio",
+  "en": "Mythril Golem",
+  "es": ""
+ },
+ {
+  "off": "0x28A8A4",
+  "tipo": "trio",
+  "en": "Goblin",
+  "es": ""
+ },
+ {
+  "off": "0x28A8D0",
+  "tipo": "trio",
+  "en": "Goblin Guard",
+  "es": ""
+ },
+ {
+  "off": "0x28A90C",
+  "tipo": "trio",
+  "en": "Goblin Prince",
+  "es": ""
+ },
+ {
+  "off": "0x28A950",
+  "tipo": "trio",
+  "en": "Balloon",
+  "es": ""
+ },
+ {
+  "off": "0x28A97C",
+  "tipo": "trio",
+  "en": "Grenade",
+  "es": ""
+ },
+ {
+  "off": "0x28A9A8",
+  "tipo": "trio",
+  "en": "Mine",
+  "es": ""
+ },
+ {
+  "off": "0x28A9CC",
+  "tipo": "trio",
+  "en": "Bomb",
+  "es": ""
+ },
+ {
+  "off": "0x28A9F0",
+  "tipo": "trio",
+  "en": "Soldier",
+  "es": ""
+ },
+ {
+  "off": "0x28AA1C",
+  "tipo": "trio",
+  "en": "Sergeant",
+  "es": ""
+ },
+ {
+  "off": "0x28AA54",
+  "tipo": "trio",
+  "en": "Captain",
+  "es": ""
+ },
+ {
+  "off": "0x28AA80",
+  "tipo": "trio",
+  "en": "General",
+  "es": ""
+ },
+ {
+  "off": "0x28AAAC",
+  "tipo": "trio",
+  "en": "Magician",
+  "es": ""
+ },
+ {
+  "off": "0x28AADC",
+  "tipo": "trio",
+  "en": "Sorcerer",
+  "es": ""
+ },
+ {
+  "off": "0x28AB0C",
+  "tipo": "trio",
+  "en": "Wizard",
+  "es": ""
+ },
+ {
+  "off": "0x28AB38",
+  "tipo": "trio",
+  "en": "Werepanther",
+  "es": ""
+ },
+ {
+  "off": "0x28AB70",
+  "tipo": "trio",
+  "en": "Coeurl",
+  "es": ""
+ },
+ {
+  "off": "0x28AB9C",
+  "tipo": "trio",
+  "en": "Lamia",
+  "es": ""
+ },
+ {
+  "off": "0x28ABC0",
+  "tipo": "trio",
+  "en": "Lamia Queen",
+  "es": ""
+ },
+ {
+  "off": "0x28ABF8",
+  "tipo": "trio",
+  "en": "Hill Gigas",
+  "es": ""
+ },
+ {
+  "off": "0x28AC30",
+  "tipo": "trio",
+  "en": "Fire Gigas",
+  "es": ""
+ },
+ {
+  "off": "0x28AC70",
+  "tipo": "trio",
+  "en": "Ice Gigas",
+  "es": ""
+ },
+ {
+  "off": "0x28ACA8",
+  "tipo": "trio",
+  "en": "Thunder Gigas",
+  "es": ""
+ },
+ {
+  "off": "0x28ACEC",
+  "tipo": "trio",
+  "en": "Behemoth",
+  "es": ""
+ },
+ {
+  "off": "0x28AD1C",
+  "tipo": "trio",
+  "en": "King Behemoth",
+  "es": ""
+ },
+ {
+  "off": "0x28AD60",
+  "tipo": "trio",
+  "en": "White Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28ADA4",
+  "tipo": "trio",
+  "en": "Green Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28ADE8",
+  "tipo": "trio",
+  "en": "Blue Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28AE20",
+  "tipo": "trio",
+  "en": "Red Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28AE58",
+  "tipo": "trio",
+  "en": "Iron Giant",
+  "es": ""
+ },
+ {
+  "off": "0x28AE90",
+  "tipo": "trio",
+  "en": "Tiamat",
+  "es": ""
+ },
+ {
+  "off": "0x28AEC4",
+  "tipo": "trio",
+  "en": "Beelzebub",
+  "es": ""
+ },
+ {
+  "off": "0x28AEF4",
+  "tipo": "trio",
+  "en": "Astaroth",
+  "es": ""
+ },
+ {
+  "off": "0x28AF2C",
+  "tipo": "trio",
+  "en": "Emperor",
+  "es": ""
+ },
+ {
+  "off": "0x28AF58",
+  "tipo": "trio",
+  "en": "Giga Parasite",
+  "es": ""
+ },
+ {
+  "off": "0x28AF94",
+  "tipo": "trio",
+  "en": "Soul Eater",
+  "es": ""
+ },
+ {
+  "off": "0x28AFCC",
+  "tipo": "trio",
+  "en": "Pyrolisk",
+  "es": ""
+ },
+ {
+  "off": "0x28AFFC",
+  "tipo": "trio",
+  "en": "Flan Princess",
+  "es": ""
+ },
+ {
+  "off": "0x28B040",
+  "tipo": "trio",
+  "en": "Death Knight",
+  "es": ""
+ },
+ {
+  "off": "0x28B074",
+  "tipo": "trio",
+  "en": "Miss Vamp",
+  "es": ""
+ },
+ {
+  "off": "0x28B0AC",
+  "tipo": "trio",
+  "en": "Bigfoot",
+  "es": ""
+ },
+ {
+  "off": "0x28B0E0",
+  "tipo": "trio",
+  "en": "Gil Snapper",
+  "es": ""
+ },
+ {
+  "off": "0x28B110",
+  "tipo": "trio",
+  "en": "Beast Devil",
+  "es": ""
+ },
+ {
+  "off": "0x28B148",
+  "tipo": "trio",
+  "en": "Sea Serpent",
+  "es": ""
+ },
+ {
+  "off": "0x28B180",
+  "tipo": "trio",
+  "en": "Death Horn",
+  "es": ""
+ },
+ {
+  "off": "0x28B1B0",
+  "tipo": "trio",
+  "en": "Gigas Worm",
+  "es": ""
+ },
+ {
+  "off": "0x28B1F0",
+  "tipo": "trio",
+  "en": "Glasya Labolas",
+  "es": ""
+ },
+ {
+  "off": "0x28B234",
+  "tipo": "trio",
+  "en": "Li'l Murderer",
+  "es": ""
+ },
+ {
+  "off": "0x28B270",
+  "tipo": "trio",
+  "en": "Puroboros",
+  "es": ""
+ },
+ {
+  "off": "0x28B2A8",
+  "tipo": "trio",
+  "en": "Dark Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28B2E0",
+  "tipo": "trio",
+  "en": "Mother Brain",
+  "es": ""
+ },
+ {
+  "off": "0x28B31C",
+  "tipo": "trio",
+  "en": "Bloodbones",
+  "es": ""
+ },
+ {
+  "off": "0x28B35C",
+  "tipo": "trio",
+  "en": "Warg Wolf",
+  "es": ""
+ },
+ {
+  "off": "0x28B394",
+  "tipo": "trio",
+  "en": "Mini Satana",
+  "es": ""
+ },
+ {
+  "off": "0x28B3CC",
+  "tipo": "trio",
+  "en": "Dark Magician",
+  "es": ""
+ },
+ {
+  "off": "0x28B410",
+  "tipo": "trio",
+  "en": "Chimera Brain",
+  "es": ""
+ },
+ {
+  "off": "0x28B454",
+  "tipo": "trio",
+  "en": "Lamia Matriarch",
+  "es": ""
+ },
+ {
+  "off": "0x28B490",
+  "tipo": "trio",
+  "en": "Cait Sith",
+  "es": ""
+ },
+ {
+  "off": "0x28B4C0",
+  "tipo": "trio",
+  "en": "Twin Heads",
+  "es": ""
+ },
+ {
+  "off": "0x28B4F8",
+  "tipo": "trio",
+  "en": "Catoblepas",
+  "es": ""
+ },
+ {
+  "off": "0x28B530",
+  "tipo": "trio",
+  "en": "Orukat",
+  "es": ""
+ },
+ {
+  "off": "0x28B55C",
+  "tipo": "trio",
+  "en": "Malboro Menace",
+  "es": ""
+ },
+ {
+  "off": "0x28B5A0",
+  "tipo": "trio",
+  "en": "Chaos Rider",
+  "es": ""
+ },
+ {
+  "off": "0x28B5D8",
+  "tipo": "trio",
+  "en": "Gold Golem",
+  "es": ""
+ },
+ {
+  "off": "0x28B618",
+  "tipo": "trio",
+  "en": "Black Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28B65C",
+  "tipo": "trio",
+  "en": "Dark Behemoth",
+  "es": ""
+ },
+ {
+  "off": "0x28B6A0",
+  "tipo": "trio",
+  "en": "Steel Giant",
+  "es": ""
+ },
+ {
+  "off": "0x28B6E0",
+  "tipo": "trio",
+  "en": "Emperor",
+  "es": ""
+ },
+ {
+  "off": "0x28B70C",
+  "tipo": "trio",
+  "en": "Yamatano Orochi",
+  "es": ""
+ },
+ {
+  "off": "0x28B748",
+  "tipo": "trio",
+  "en": "Beelzebub Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28B78C",
+  "tipo": "trio",
+  "en": "Lucifer",
+  "es": ""
+ },
+ {
+  "off": "0x28B7B8",
+  "tipo": "trio",
+  "en": "Black Knight",
+  "es": ""
+ },
+ {
+  "off": "0x28B7EC",
+  "tipo": "trio",
+  "en": "Zombie Borghen",
+  "es": ""
+ },
+ {
+  "off": "0x28B828",
+  "tipo": "trio",
+  "en": "Roundworm",
+  "es": ""
+ },
+ {
+  "off": "0x28B868",
+  "tipo": "trio",
+  "en": "Ultima Weapon",
+  "es": ""
+ },
+ {
+  "off": "0x28B8AC",
+  "tipo": "trio",
+  "en": "Deumion",
+  "es": ""
+ },
+ {
+  "off": "0x28B8D8",
+  "tipo": "trio",
+  "en": "Phrekyos",
+  "es": ""
+ },
+ {
+  "off": "0x28B908",
+  "tipo": "simple",
+  "en": "TITLE",
+  "es": ""
+ },
+ {
+  "off": "0x28B910",
+  "tipo": "simple",
+  "en": "TITLE",
+  "es": ""
+ },
+ {
+  "off": "0x28B918",
+  "tipo": "simple",
+  "en": "TITLE",
+  "es": ""
+ },
+ {
+  "off": "0x28B92C",
+  "tipo": "simple",
+  "en": "BGM LIST",
+  "es": ""
+ },
+ {
+  "off": "0x28B938",
+  "tipo": "simple",
+  "en": "BGM LIST",
+  "es": ""
+ },
+ {
+  "off": "0x28B944",
+  "tipo": "simple",
+  "en": "BGM LIST",
+  "es": ""
+ },
+ {
+  "off": "0x28B95C",
+  "tipo": "simple",
+  "en": "Music Select",
+  "es": ""
+ },
+ {
+  "off": "0x28B96C",
+  "tipo": "simple",
+  "en": "Music Select",
+  "es": ""
+ },
+ {
+  "off": "0x28B97C",
+  "tipo": "simple",
+  "en": "Music Select",
+  "es": ""
+ },
+ {
+  "off": "0x28B998",
+  "tipo": "simple",
+  "en": "PLAY",
+  "es": ""
+ },
+ {
+  "off": "0x28B9A0",
+  "tipo": "simple",
+  "en": "PLAY",
+  "es": ""
+ },
+ {
+  "off": "0x28B9A8",
+  "tipo": "simple",
+  "en": "PLAY",
+  "es": ""
+ },
+ {
+  "off": "0x28B9BC",
+  "tipo": "simple",
+  "en": "STOP",
+  "es": ""
+ },
+ {
+  "off": "0x28B9C4",
+  "tipo": "simple",
+  "en": "STOP",
+  "es": ""
+ },
+ {
+  "off": "0x28B9CC",
+  "tipo": "simple",
+  "en": "STOP",
+  "es": ""
+ },
+ {
+  "off": "0x28B9E0",
+  "tipo": "simple",
+  "en": "UP/DOWN",
+  "es": ""
+ },
+ {
+  "off": "0x28B9E8",
+  "tipo": "simple",
+  "en": "UP/DOWN",
+  "es": ""
+ },
+ {
+  "off": "0x28B9F0",
+  "tipo": "simple",
+  "en": "UP/DOWN",
+  "es": ""
+ },
+ {
+  "off": "0x28BA04",
+  "tipo": "simple",
+  "en": "BACK",
+  "es": ""
+ },
+ {
+  "off": "0x28BA0C",
+  "tipo": "simple",
+  "en": "BACK",
+  "es": ""
+ },
+ {
+  "off": "0x28BA14",
+  "tipo": "simple",
+  "en": "BACK",
+  "es": ""
+ },
+ {
+  "off": "0x28BA28",
+  "tipo": "simple",
+  "en": "FORWARD",
+  "es": ""
+ },
+ {
+  "off": "0x28BA30",
+  "tipo": "simple",
+  "en": "FORWARD",
+  "es": ""
+ },
+ {
+  "off": "0x28BA38",
+  "tipo": "simple",
+  "en": "FORWARD",
+  "es": ""
+ },
+ {
+  "off": "0x28BA4C",
+  "tipo": "trio",
+  "en": " Presets",
+  "es": ""
+ },
+ {
+  "off": "0x28BA7C",
+  "tipo": "trio",
+  "en": " Close Window",
+  "es": ""
+ },
+ {
+  "off": "0x28BAC0",
+  "tipo": "trio",
+  "en": " Magnify",
+  "es": ""
+ },
+ {
+  "off": "0x28BAF0",
+  "tipo": "trio",
+  "en": " Reduce",
+  "es": ""
+ },
+ {
+  "off": "0x28BB24",
+  "tipo": "trio",
+  "en": " Scroll",
+  "es": ""
+ },
+ {
+  "off": "0x28BB50",
+  "tipo": "trio",
+  "en": "Finish",
+  "es": ""
+ },
+ {
+  "off": "0x28BB84",
+  "tipo": "trio",
+  "en": " Back",
+  "es": " Atrás"
+ },
+ {
+  "off": "0x28BBD0",
+  "tipo": "trio",
+  "en": "Fast",
+  "es": ""
+ },
+ {
+  "off": "0x28BBF4",
+  "tipo": "trio",
+  "en": "Slow",
+  "es": ""
+ },
+ {
+  "off": "0x28BC30",
+  "tipo": "simple",
+  "en": "Change functions of buttons.",
+  "es": ""
+ },
+ {
+  "off": "0x28BCA0",
+  "tipo": "simple",
+  "en": "Controls",
+  "es": ""
+ },
+ {
+  "off": "0x28BD08",
+  "tipo": "trio",
+  "en": "Firion 1",
+  "es": ""
+ },
+ {
+  "off": "0x28BD40",
+  "tipo": "trio",
+  "en": "Leon",
+  "es": ""
+ },
+ {
+  "off": "0x28BD74",
+  "tipo": "trio",
+  "en": "Guy",
+  "es": ""
+ },
+ {
+  "off": "0x28BD94",
+  "tipo": "trio",
+  "en": "Maria",
+  "es": ""
+ },
+ {
+  "off": "0x28BDB8",
+  "tipo": "trio",
+  "en": "The Vampire Thorn",
+  "es": ""
+ },
+ {
+  "off": "0x28BE00",
+  "tipo": "trio",
+  "en": "The Hornet",
+  "es": ""
+ },
+ {
+  "off": "0x28BE30",
+  "tipo": "trio",
+  "en": "The Snowman",
+  "es": ""
+ },
+ {
+  "off": "0x28BE60",
+  "tipo": "trio",
+  "en": "The Icicle",
+  "es": ""
+ },
+ {
+  "off": "0x28BE90",
+  "tipo": "trio",
+  "en": "The Sprinter",
+  "es": ""
+ },
+ {
+  "off": "0x28BECC",
+  "tipo": "trio",
+  "en": "The Adamantoise",
+  "es": ""
+ },
+ {
+  "off": "0x28BF10",
+  "tipo": "trio",
+  "en": "The Ogre",
+  "es": ""
+ },
+ {
+  "off": "0x28BF38",
+  "tipo": "trio",
+  "en": "The Dual Heads",
+  "es": ""
+ },
+ {
+  "off": "0x28BF74",
+  "tipo": "trio",
+  "en": "The Wererat",
+  "es": ""
+ },
+ {
+  "off": "0x28BFAC",
+  "tipo": "trio",
+  "en": "The Skull",
+  "es": ""
+ },
+ {
+  "off": "0x28BFD4",
+  "tipo": "trio",
+  "en": "The Zombie",
+  "es": ""
+ },
+ {
+  "off": "0x28BFFC",
+  "tipo": "trio",
+  "en": "The Ghost",
+  "es": ""
+ },
+ {
+  "off": "0x28C02C",
+  "tipo": "trio",
+  "en": "The Antlion",
+  "es": ""
+ },
+ {
+  "off": "0x28C05C",
+  "tipo": "trio",
+  "en": "The Gottos",
+  "es": ""
+ },
+ {
+  "off": "0x28C08C",
+  "tipo": "trio",
+  "en": "The Chimera",
+  "es": ""
+ },
+ {
+  "off": "0x28C0BC",
+  "tipo": "trio",
+  "en": "The Death Flower",
+  "es": ""
+ },
+ {
+  "off": "0x28C0FC",
+  "tipo": "trio",
+  "en": "The Killer Fish",
+  "es": ""
+ },
+ {
+  "off": "0x28C140",
+  "tipo": "trio",
+  "en": "The Helldiver",
+  "es": ""
+ },
+ {
+  "off": "0x28C17C",
+  "tipo": "trio",
+  "en": "The Buccaneer",
+  "es": ""
+ },
+ {
+  "off": "0x28C1B0",
+  "tipo": "trio",
+  "en": "Borghen, 1",
+  "es": ""
+ },
+ {
+  "off": "0x28C1E0",
+  "tipo": "trio",
+  "en": "Borghen, 2",
+  "es": ""
+ },
+ {
+  "off": "0x28C210",
+  "tipo": "trio",
+  "en": "Borghen, 3",
+  "es": ""
+ },
+ {
+  "off": "0x28C240",
+  "tipo": "trio",
+  "en": "The Wild Horn",
+  "es": ""
+ },
+ {
+  "off": "0x28C27C",
+  "tipo": "trio",
+  "en": "The Gigantoad",
+  "es": ""
+ },
+ {
+  "off": "0x28C2B8",
+  "tipo": "trio",
+  "en": "The Sea Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28C2F4",
+  "tipo": "trio",
+  "en": "The Land Ray",
+  "es": ""
+ },
+ {
+  "off": "0x28C328",
+  "tipo": "trio",
+  "en": "The Brain",
+  "es": ""
+ },
+ {
+  "off": "0x28C358",
+  "tipo": "trio",
+  "en": "The Parasite",
+  "es": ""
+ },
+ {
+  "off": "0x28C38C",
+  "tipo": "trio",
+  "en": "The Imp",
+  "es": ""
+ },
+ {
+  "off": "0x28C3B0",
+  "tipo": "trio",
+  "en": "The Malboro",
+  "es": ""
+ },
+ {
+  "off": "0x28C3E0",
+  "tipo": "trio",
+  "en": "The Basilisk",
+  "es": ""
+ },
+ {
+  "off": "0x28C414",
+  "tipo": "trio",
+  "en": "The Hecteyes",
+  "es": ""
+ },
+ {
+  "off": "0x28C450",
+  "tipo": "trio",
+  "en": "The Roundworm",
+  "es": ""
+ },
+ {
+  "off": "0x28C494",
+  "tipo": "trio",
+  "en": "The Green Slime",
+  "es": ""
+ },
+ {
+  "off": "0x28C4D8",
+  "tipo": "trio",
+  "en": "The Red Soul",
+  "es": ""
+ },
+ {
+  "off": "0x28C514",
+  "tipo": "trio",
+  "en": "The Vampiress",
+  "es": ""
+ },
+ {
+  "off": "0x28C558",
+  "tipo": "trio",
+  "en": "The Killer Mantis",
+  "es": ""
+ },
+ {
+  "off": "0x28C5A0",
+  "tipo": "trio",
+  "en": "The Death Rider",
+  "es": ""
+ },
+ {
+  "off": "0x28C5DC",
+  "tipo": "trio",
+  "en": "The Wood Golem",
+  "es": ""
+ },
+ {
+  "off": "0x28C618",
+  "tipo": "trio",
+  "en": "The Goblin",
+  "es": ""
+ },
+ {
+  "off": "0x28C648",
+  "tipo": "trio",
+  "en": "The Bomb",
+  "es": ""
+ },
+ {
+  "off": "0x28C670",
+  "tipo": "trio",
+  "en": "The Soldier",
+  "es": ""
+ },
+ {
+  "off": "0x28C6A0",
+  "tipo": "trio",
+  "en": "The Wizard",
+  "es": ""
+ },
+ {
+  "off": "0x28C6D0",
+  "tipo": "trio",
+  "en": "The Coeurl",
+  "es": ""
+ },
+ {
+  "off": "0x28C700",
+  "tipo": "trio",
+  "en": "The Lamia",
+  "es": ""
+ },
+ {
+  "off": "0x28C728",
+  "tipo": "trio",
+  "en": "The Hill Gigas",
+  "es": ""
+ },
+ {
+  "off": "0x28C764",
+  "tipo": "trio",
+  "en": "The Behemoth",
+  "es": ""
+ },
+ {
+  "off": "0x28C798",
+  "tipo": "trio",
+  "en": "The White Dragon",
+  "es": ""
+ },
+ {
+  "off": "0x28C7E0",
+  "tipo": "trio",
+  "en": "The Iron Giant",
+  "es": ""
+ },
+ {
+  "off": "0x28C81C",
+  "tipo": "trio",
+  "en": "Tiamat",
+  "es": ""
+ },
+ {
+  "off": "0x28C850",
+  "tipo": "trio",
+  "en": "Beelzebub",
+  "es": ""
+ },
+ {
+  "off": "0x28C880",
+  "tipo": "trio",
+  "en": "Astaroth",
+  "es": ""
+ },
+ {
+  "off": "0x28C8B8",
+  "tipo": "trio",
+  "en": "The Emperor, 1",
+  "es": ""
+ },
+ {
+  "off": "0x28C8E8",
+  "tipo": "trio",
+  "en": "The Emperor, 2",
+  "es": ""
+ },
+ {
+  "off": "0x28C918",
+  "tipo": "trio",
+  "en": "Minwu",
+  "es": ""
+ },
+ {
+  "off": "0x28C93C",
+  "tipo": "trio",
+  "en": "Josef",
+  "es": ""
+ },
+ {
+  "off": "0x28C968",
+  "tipo": "trio",
+  "en": "Gordon",
+  "es": ""
+ },
+ {
+  "off": "0x28C994",
+  "tipo": "trio",
+  "en": "Leila",
+  "es": ""
+ },
+ {
+  "off": "0x28C9B8",
+  "tipo": "trio",
+  "en": "Ricard",
+  "es": ""
+ },
+ {
+  "off": "0x28C9E4",
+  "tipo": "trio",
+  "en": "Princess Hilda",
+  "es": ""
+ },
+ {
+  "off": "0x28CA1C",
+  "tipo": "trio",
+  "en": "Paul",
+  "es": ""
+ },
+ {
+  "off": "0x28CA40",
+  "tipo": "trio",
+  "en": "The Palamecian Emperor, 1",
+  "es": ""
+ },
+ {
+  "off": "0x28CA94",
+  "tipo": "trio",
+  "en": "Firion 2",
+  "es": ""
+ },
+ {
+  "off": "0x28CACC",
+  "tipo": "trio",
+  "en": "Cid",
+  "es": ""
+ },
+ {
+  "off": "0x28CAEC",
+  "tipo": "trio",
+  "en": "Battling Demons",
+  "es": ""
+ },
+ {
+  "off": "0x28CB28",
+  "tipo": "trio",
+  "en": "Monster Monster",
+  "es": ""
+ },
+ {
+  "off": "0x28CB74",
+  "tipo": "trio",
+  "en": "Frontier Fracas",
+  "es": ""
+ },
+ {
+  "off": "0x28CBB4",
+  "tipo": "trio",
+  "en": "The Call to Arms",
+  "es": ""
+ },
+ {
+  "off": "0x28CBE4",
+  "tipo": "trio",
+  "en": "Firion 3",
+  "es": ""
+ },
+ {
+  "off": "0x28CC1C",
+  "tipo": "trio",
+  "en": "The Palamecian Emperor, 2",
+  "es": ""
+ },
+ {
+  "off": "0x28CC70",
+  "tipo": "trio",
+  "en": "The Red Sword",
+  "es": ""
+ },
+ {
+  "off": "0x28CCAC",
+  "tipo": "trio",
+  "en": "The Palamecian Emperor (A), 2007",
+  "es": ""
+ },
+ {
+  "off": "0x28CD18",
+  "tipo": "trio",
+  "en": "The Palamecian Emperor (B), 2007",
+  "es": ""
+ },
+ {
+  "off": "0x28CD7C",
+  "tipo": "trio",
+  "en": "The Ring of Fate",
+  "es": ""
+ },
+ {
+  "off": "0x28CDB8",
+  "tipo": "trio",
+  "en": "The Imperial Invasion",
+  "es": ""
+ },
+ {
+  "off": "0x28CE00",
+  "tipo": "trio",
+  "en": "The Emperor's Ambitions",
+  "es": ""
+ },
+ {
+  "off": "0x28CE44",
+  "tipo": "trio",
+  "en": "Firion's Gaze",
+  "es": ""
+ },
+ {
+  "off": "0x28CE90",
+  "tipo": "trio",
+  "en": "Maria's Melancholy",
+  "es": ""
+ },
+ {
+  "off": "0x28CED0",
+  "tipo": "trio",
+  "en": "Wish",
+  "es": ""
+ },
+ {
+  "off": "0x28CEF4",
+  "tipo": "trio",
+  "en": "Thoughts of Home",
+  "es": ""
+ },
+ {
+  "off": "0x28CF38",
+  "tipo": "trio",
+  "en": "Firion Full",
+  "es": ""
+ },
+ {
+  "off": "0x28CF7C",
+  "tipo": "trio",
+  "en": "Gallery",
+  "es": ""
+ },
+ {
+  "off": "0x28CFA8",
+  "tipo": "trio",
+  "en": "Completion: ",
+  "es": ""
+ },
+ {
+  "off": "0x28CFDC",
+  "tipo": "trio",
+  "en": "Defend",
+  "es": ""
+ },
+ {
+  "off": "0x28D008",
+  "tipo": "simple",
+  "en": "Portraits",
+  "es": ""
+ },
+ {
+  "off": "0x28D03C",
+  "tipo": "trio",
+  "en": "Remove",
+  "es": ""
+ },
+ {
+  "off": "0x28D060",
+  "tipo": "trio",
+  "en": "Discard",
+  "es": ""
+ },
+ {
+  "off": "0x28D08C",
+  "tipo": "simple",
+  "en": "Configure Settings",
+  "es": ""
+ },
+ {
+  "off": "0x28D0C8",
+  "tipo": "trio",
+  "en": " Delete",
+  "es": ""
+ },
+ {
+  "off": "0x28D104",
+  "tipo": "trio",
+  "en": "Select a file.",
+  "es": ""
+ },
+ {
+  "off": "0x28D168",
+  "tipo": "trio",
+  "en": "Select a file to load.",
+  "es": ""
+ },
+ {
+  "off": "0x28D1D4",
+  "tipo": "trio",
+  "en": "to play bonus dungeons and\nbrowse the art gallery freely.",
+  "es": ""
+ },
+ {
+  "off": "0x28D284",
+  "tipo": "trio",
+  "en": "Save Game Clear data?",
+  "es": ""
+ },
+ {
+  "off": "0x28D2E8",
+  "tipo": "trio",
+  "en": "Saving Game Clear data will allow you",
+  "es": ""
+ },
+ {
+  "off": "0x28D358",
+  "tipo": "trio",
+  "en": "Game Clear data has not been saved.\nAre you sure you want to return to\nthe title screen without saving?",
+  "es": ""
+ },
+ {
+  "off": "0x28D494",
+  "tipo": "trio",
+  "en": "Display messages in Japanese Kana?\nInput names will not change.",
+  "es": ""
+ },
+ {
+  "off": "0x28D530",
+  "tipo": "trio",
+  "en": "Display messages in Japanese?\nInput names will not change.",
+  "es": ""
+ },
+ {
+  "off": "0x28D5C0",
+  "tipo": "trio",
+  "en": "Display messages in English?\nInput names will not change.",
+  "es": "¿Mostrar mensajes en español?\nLos nombres no cambiarán."
+ },
+ {
+  "off": "0x28D6C0",
+  "tipo": "trio",
+  "en": "Set the language\nmessages should \nbe displayed in.",
+  "es": "Elige el idioma\nde los mensajes."
+ },
+ {
+  "off": "0x28D7B8",
+  "tipo": "trio",
+  "en": "Language can be\nchanged anytime\nfrom the menu in\nConfiguration.",
+  "es": "Puedes cambiarlo\nen cualquier momento\ndesde el menú\nConfiguración."
+ },
+ {
+  "off": "0x28D8AC",
+  "tipo": "simple",
+  "en": "Japanese Kana",
+  "es": ""
+ },
+ {
+  "off": "0x28D8BC",
+  "tipo": "simple",
+  "en": "Japanese",
+  "es": ""
+ },
+ {
+  "off": "0x28D8C8",
+  "tipo": "simple",
+  "en": "English",
+  "es": "Español"
+ },
+ {
+  "off": "0x28D8D0",
+  "tipo": "trio",
+  "en": "Attack",
+  "es": ""
+ },
+ {
+  "off": "0x28D8FC",
+  "tipo": "trio",
+  "en": "Flee",
+  "es": ""
+ },
+ {
+  "off": "0x28D920",
+  "tipo": "trio",
+  "en": "Magic",
+  "es": ""
+ },
+ {
+  "off": "0x28D944",
+  "tipo": "trio",
+  "en": "Items",
+  "es": ""
+ },
+ {
+  "off": "0x28D970",
+  "tipo": "trio",
+  "en": "Bafsk",
+  "es": ""
+ },
+ {
+  "off": "0x28D99C",
+  "tipo": "trio",
+  "en": "Salamand",
+  "es": ""
+ },
+ {
+  "off": "0x28D9CC",
+  "tipo": "trio",
+  "en": "Fynn",
+  "es": ""
+ },
+ {
+  "off": "0x28D9F0",
+  "tipo": "trio",
+  "en": "Kashuan",
+  "es": ""
+ },
+ {
+  "off": "0x28DA24",
+  "tipo": "trio",
+  "en": "Gatrea",
+  "es": ""
+ },
+ {
+  "off": "0x28DA48",
+  "tipo": "trio",
+  "en": "Altair",
+  "es": ""
+ },
+ {
+  "off": "0x28DA74",
+  "tipo": "trio",
+  "en": "Confusion",
+  "es": ""
+ },
+ {
+  "off": "0x28DAA4",
+  "tipo": "trio",
+  "en": "Paralysis",
+  "es": ""
+ },
+ {
+  "off": "0x28DACC",
+  "tipo": "trio",
+  "en": "Mini",
+  "es": ""
+ },
+ {
+  "off": "0x28DAF0",
+  "tipo": "trio",
+  "en": "Silence",
+  "es": ""
+ },
+ {
+  "off": "0x28DB1C",
+  "tipo": "trio",
+  "en": "Sleep",
+  "es": ""
+ },
+ {
+  "off": "0x28DB40",
+  "tipo": "trio",
+  "en": "Venom",
+  "es": ""
+ },
+ {
+  "off": "0x28DB64",
+  "tipo": "trio",
+  "en": "A long-lived peace...",
+  "es": ""
+ },
+ {
+  "off": "0x28DBC0",
+  "tipo": "trio",
+  "en": "...is at an end.",
+  "es": ""
+ },
+ {
+  "off": "0x28DC0C",
+  "tipo": "trio",
+  "en": "The emperor of Palamecia has called\nforth monsters from the underworld...",
+  "es": ""
+ },
+ {
+  "off": "0x28DCD4",
+  "tipo": "trio",
+  "en": "...and has begun his campaign\nfor world conquest.",
+  "es": ""
+ },
+ {
+  "off": "0x28DD58",
+  "tipo": "trio",
+  "en": "A rebel army arose in the Kingdom of\nFynn to thwart the emperor's plans.",
+  "es": ""
+ },
+ {
+  "off": "0x28DE28",
+  "tipo": "trio",
+  "en": "But the rebels' castle fell to an\nall-out assault by the empire.",
+  "es": ""
+ },
+ {
+  "off": "0x28DEC8",
+  "tipo": "trio",
+  "en": "Left with little choice, the rebels\nwithdrew to the remote town of Altair.",
+  "es": ""
+ },
+ {
+  "off": "0x28DF88",
+  "tipo": "trio",
+  "en": "Four youths from Fynn also found\nthemselves fleeing the imperial forces.",
+  "es": ""
+ },
+ {
+  "off": "0x28E03C",
+  "tipo": "trio",
+  "en": "They had lost their parents at the\nhands of the empire.",
+  "es": ""
+ },
+ {
+  "off": "0x28E0CC",
+  "tipo": "trio",
+  "en": "But their escape wasn't over...",
+  "es": ""
+ },
+ {
+  "off": "0x28E150",
+  "tipo": "trio",
+  "en": "Their long struggle was\nfinally at an end.",
+  "es": ""
+ },
+ {
+  "off": "0x28E1D0",
+  "tipo": "trio",
+  "en": "The emperor...\nPandaemonium...",
+  "es": ""
+ },
+ {
+  "off": "0x28E238",
+  "tipo": "trio",
+  "en": "The monsters plaguing\nthe world...",
+  "es": ""
+ },
+ {
+  "off": "0x28E298",
+  "tipo": "trio",
+  "en": "All had vanished\nwithout a trace.",
+  "es": ""
+ },
+ {
+  "off": "0x28E2FC",
+  "tipo": "trio",
+  "en": "Peace had returned\nonce more.",
+  "es": ""
+ },
+ {
+  "off": "0x28E364",
+  "tipo": "trio",
+  "en": "The wounds of the war\nwould mend...",
+  "es": ""
+ },
+ {
+  "off": "0x28E3DC",
+  "tipo": "trio",
+  "en": "...and the memory of those\nbitter days would fade.",
+  "es": ""
+ },
+ {
+  "off": "0x28E470",
+  "tipo": "trio",
+  "en": "But one thing would\nnever be forgotten...",
+  "es": ""
+ },
+ {
+  "off": "0x28E4E4",
+  "tipo": "trio",
+  "en": "...that a band of young heroes\nonce saved the world.",
+  "es": ""
+ },
+ {
+  "off": "0x28E8FC",
+  "tipo": "trio",
+  "en": "Equip",
+  "es": ""
+ },
+ {
+  "off": "0x28E904",
+  "tipo": "simple",
+  "en": "Equip.",
+  "es": ""
+ },
+ {
+  "off": "0x28E90C",
+  "tipo": "simple",
+  "en": "Equipar",
+  "es": ""
+ },
+ {
+  "off": "0x28E938",
+  "tipo": "trio",
+  "en": "  Lv.",
+  "es": ""
+ },
+ {
+  "off": "0x28E940",
+  "tipo": "simple",
+  "en": "  Liv.",
+  "es": ""
+ },
+ {
+  "off": "0x28E948",
+  "tipo": "simple",
+  "en": "  Nv.",
+  "es": ""
+ },
+ {
+  "off": "0x28E974",
+  "tipo": "trio",
+  "en": "Ask",
+  "es": ""
+ },
+ {
+  "off": "0x28E978",
+  "tipo": "simple",
+  "en": "Chiedi",
+  "es": ""
+ },
+ {
+  "off": "0x28E980",
+  "tipo": "simple",
+  "en": "Preguntar",
+  "es": ""
+ },
+ {
+  "off": "0x28E9B8",
+  "tipo": "trio",
+  "en": "Learn",
+  "es": ""
+ },
+ {
+  "off": "0x28E9C0",
+  "tipo": "simple",
+  "en": "Impara",
+  "es": ""
+ },
+ {
+  "off": "0x28E9C8",
+  "tipo": "simple",
+  "en": "Aprender",
+  "es": ""
+ },
+ {
+  "off": "0x28EA28",
+  "tipo": "trio",
+  "en": "Save Game",
+  "es": ""
+ },
+ {
+  "off": "0x28EA34",
+  "tipo": "simple",
+  "en": "Salva",
+  "es": ""
+ },
+ {
+  "off": "0x28EA3C",
+  "tipo": "simple",
+  "en": "Guardar",
+  "es": ""
+ },
+ {
+  "off": "0x28EA68",
+  "tipo": "trio",
+  "en": "Load Game",
+  "es": ""
+ },
+ {
+  "off": "0x28EA74",
+  "tipo": "simple",
+  "en": "Carica",
+  "es": ""
+ },
+ {
+  "off": "0x28EA7C",
+  "tipo": "simple",
+  "en": "Cargar part.",
+  "es": ""
+ },
+ {
+  "off": "0x28EAB0",
+  "tipo": "trio",
+  "en": "File",
+  "es": ""
+ },
+ {
+  "off": "0x28EAB8",
+  "tipo": "simple",
+  "en": "File",
+  "es": ""
+ },
+ {
+  "off": "0x28EAC0",
+  "tipo": "simple",
+  "en": "Arch.",
+  "es": ""
+ },
+ {
+  "off": "0x28EAEC",
+  "tipo": "simple",
+  "en": "Empty",
+  "es": ""
+ },
+ {
+  "off": "0x28EAF4",
+  "tipo": "simple",
+  "en": "Vuoto",
+  "es": ""
+ },
+ {
+  "off": "0x28EB04",
+  "tipo": "simple",
+  "en": "EMPTY",
+  "es": ""
+ },
+ {
+  "off": "0x28EB0C",
+  "tipo": "simple",
+  "en": "EMPTY",
+  "es": ""
+ },
+ {
+  "off": "0x28EB28",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB34",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB40",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB4C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB58",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB64",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB70",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB7C",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB88",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EB94",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBA0",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBAC",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBB8",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBC4",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBD0",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBDC",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBE8",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EBF4",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC00",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC0C",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC18",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC24",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC30",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC3C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC48",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC54",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC60",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC6C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC78",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC84",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC90",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EC9C",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECA8",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECB4",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECC0",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECCC",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECD8",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECE4",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECF0",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ECFC",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED08",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED14",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED20",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED2C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED38",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED44",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED50",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED5C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED68",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED74",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED80",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED8C",
+  "tipo": "simple",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28ED98",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x28EDA4",
+  "tipo": "trio",
+  "en": "NOT USED",
+  "es": ""
+ },
+ {
+  "off": "0x29A214",
+  "tipo": "simple",
+  "en": "Select a game to play.",
+  "es": ""
+ },
+ {
+  "off": "0x29A22C",
+  "tipo": "simple",
+  "en": "Bitte eine Auswahl treffen.",
+  "es": ""
+ },
+ {
+  "off": "0x29A248",
+  "tipo": "simple",
+  "en": "Veuillez choisir un jeu",
+  "es": ""
+ },
+ {
+  "off": "0x29A260",
+  "tipo": "simple",
+  "en": "A quale gioco vuoi giocare?",
+  "es": ""
+ },
+ {
+  "off": "0x29A27C",
+  "tipo": "simple",
+  "en": "Elige el juego que deseas jugar.",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE24",
+  "tipo": "simple",
+  "en": "Opening Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE34",
+  "tipo": "simple",
+  "en": "Tema di apertura",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE48",
+  "tipo": "simple",
+  "en": "Tema de apertura",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE5C",
+  "tipo": "simple",
+  "en": "Opening Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE6C",
+  "tipo": "simple",
+  "en": "Opening Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CCE90",
+  "tipo": "simple",
+  "en": "Battle Theme 1",
+  "es": ""
+ },
+ {
+  "off": "0x2CCEA0",
+  "tipo": "simple",
+  "en": "Battaglia - Tema 1",
+  "es": ""
+ },
+ {
+  "off": "0x2CCEB4",
+  "tipo": "simple",
+  "en": "Tema 1 de batallas",
+  "es": ""
+ },
+ {
+  "off": "0x2CCEC8",
+  "tipo": "simple",
+  "en": "Battle Theme 1",
+  "es": ""
+ },
+ {
+  "off": "0x2CCED8",
+  "tipo": "simple",
+  "en": "Battle Theme 1",
+  "es": ""
+ },
+ {
+  "off": "0x2CCEFC",
+  "tipo": "simple",
+  "en": "Revival",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF04",
+  "tipo": "simple",
+  "en": "Risveglio",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF10",
+  "tipo": "simple",
+  "en": "Volver a la vida",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF24",
+  "tipo": "simple",
+  "en": "Revival",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF2C",
+  "tipo": "simple",
+  "en": "Revival",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF48",
+  "tipo": "simple",
+  "en": "Reunion",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF50",
+  "tipo": "simple",
+  "en": "Di nuovo insieme",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF70",
+  "tipo": "simple",
+  "en": "Reunion",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF78",
+  "tipo": "simple",
+  "en": "Reunion",
+  "es": ""
+ },
+ {
+  "off": "0x2CCF94",
+  "tipo": "simple",
+  "en": "The Rebel Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CCFA4",
+  "tipo": "simple",
+  "en": "Le forze ribelli",
+  "es": ""
+ },
+ {
+  "off": "0x2CCFD0",
+  "tipo": "simple",
+  "en": "The Rebel Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CCFE0",
+  "tipo": "simple",
+  "en": "The Rebel Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CD004",
+  "tipo": "simple",
+  "en": "Town",
+  "es": ""
+ },
+ {
+  "off": "0x2CD014",
+  "tipo": "simple",
+  "en": "Aldea",
+  "es": ""
+ },
+ {
+  "off": "0x2CD01C",
+  "tipo": "simple",
+  "en": "Town",
+  "es": ""
+ },
+ {
+  "off": "0x2CD024",
+  "tipo": "simple",
+  "en": "Town",
+  "es": ""
+ },
+ {
+  "off": "0x2CD040",
+  "tipo": "simple",
+  "en": "Main Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD04C",
+  "tipo": "simple",
+  "en": "Tema principale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD05C",
+  "tipo": "simple",
+  "en": "Tema principal",
+  "es": ""
+ },
+ {
+  "off": "0x2CD06C",
+  "tipo": "simple",
+  "en": "Main Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD078",
+  "tipo": "simple",
+  "en": "Main Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD098",
+  "tipo": "simple",
+  "en": "Castle Pandaemonium",
+  "es": ""
+ },
+ {
+  "off": "0x2CD0BC",
+  "tipo": "simple",
+  "en": "Castillo Pandemonio",
+  "es": ""
+ },
+ {
+  "off": "0x2CD0D0",
+  "tipo": "simple",
+  "en": "Castle Pandaemonium",
+  "es": ""
+ },
+ {
+  "off": "0x2CD0E4",
+  "tipo": "simple",
+  "en": "Castle Pandaemonium",
+  "es": ""
+ },
+ {
+  "off": "0x2CD10C",
+  "tipo": "simple",
+  "en": "The Imperial Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CD120",
+  "tipo": "simple",
+  "en": "L'esercito imperiale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD150",
+  "tipo": "simple",
+  "en": "The Imperial Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CD164",
+  "tipo": "simple",
+  "en": "The Imperial Army",
+  "es": ""
+ },
+ {
+  "off": "0x2CD18C",
+  "tipo": "simple",
+  "en": "Chocobo Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD19C",
+  "tipo": "simple",
+  "en": "Chocobo",
+  "es": ""
+ },
+ {
+  "off": "0x2CD1A4",
+  "tipo": "simple",
+  "en": "Tema Chocobo",
+  "es": ""
+ },
+ {
+  "off": "0x2CD1B4",
+  "tipo": "simple",
+  "en": "Chocobo Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD1C4",
+  "tipo": "simple",
+  "en": "Chocobo Theme",
+  "es": ""
+ },
+ {
+  "off": "0x2CD1E8",
+  "tipo": "simple",
+  "en": "Tower of the Magi",
+  "es": ""
+ },
+ {
+  "off": "0x2CD1FC",
+  "tipo": "simple",
+  "en": "La torre dei maghi",
+  "es": ""
+ },
+ {
+  "off": "0x2CD210",
+  "tipo": "simple",
+  "en": "Torre de los magos",
+  "es": ""
+ },
+ {
+  "off": "0x2CD224",
+  "tipo": "simple",
+  "en": "Tower of the Magi",
+  "es": ""
+ },
+ {
+  "off": "0x2CD238",
+  "tipo": "simple",
+  "en": "Tower of the Magi",
+  "es": ""
+ },
+ {
+  "off": "0x2CD260",
+  "tipo": "simple",
+  "en": "Escape!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD268",
+  "tipo": "simple",
+  "en": "In fuga!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD280",
+  "tipo": "simple",
+  "en": "Escape!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD288",
+  "tipo": "simple",
+  "en": "Escape!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD2A4",
+  "tipo": "simple",
+  "en": "Ancient Castle",
+  "es": ""
+ },
+ {
+  "off": "0x2CD2B4",
+  "tipo": "simple",
+  "en": "Un castello antico",
+  "es": ""
+ },
+ {
+  "off": "0x2CD2C8",
+  "tipo": "simple",
+  "en": "Castillo antiguo",
+  "es": ""
+ },
+ {
+  "off": "0x2CD2DC",
+  "tipo": "simple",
+  "en": "Ancient Castle",
+  "es": ""
+ },
+ {
+  "off": "0x2CD2EC",
+  "tipo": "simple",
+  "en": "Ancient Castle",
+  "es": ""
+ },
+ {
+  "off": "0x2CD310",
+  "tipo": "simple",
+  "en": "Dungeon",
+  "es": ""
+ },
+ {
+  "off": "0x2CD318",
+  "tipo": "simple",
+  "en": "Sotterraneo",
+  "es": ""
+ },
+ {
+  "off": "0x2CD324",
+  "tipo": "simple",
+  "en": "Mazmorra",
+  "es": ""
+ },
+ {
+  "off": "0x2CD330",
+  "tipo": "simple",
+  "en": "Dungeon",
+  "es": ""
+ },
+ {
+  "off": "0x2CD338",
+  "tipo": "simple",
+  "en": "Dungeon",
+  "es": ""
+ },
+ {
+  "off": "0x2CD354",
+  "tipo": "simple",
+  "en": "The Emperor's Rebirth",
+  "es": ""
+ },
+ {
+  "off": "0x2CD36C",
+  "tipo": "simple",
+  "en": "L'imperatore ritorna",
+  "es": ""
+ },
+ {
+  "off": "0x2CD384",
+  "tipo": "simple",
+  "en": "Renace el emperador",
+  "es": ""
+ },
+ {
+  "off": "0x2CD398",
+  "tipo": "simple",
+  "en": "The Emperor's Rebirth",
+  "es": ""
+ },
+ {
+  "off": "0x2CD3B0",
+  "tipo": "simple",
+  "en": "The Emperor's Rebirth",
+  "es": ""
+ },
+ {
+  "off": "0x2CD3DC",
+  "tipo": "simple",
+  "en": "Victory",
+  "es": ""
+ },
+ {
+  "off": "0x2CD3E4",
+  "tipo": "simple",
+  "en": "Vittoria",
+  "es": ""
+ },
+ {
+  "off": "0x2CD3F0",
+  "tipo": "simple",
+  "en": "Victoria",
+  "es": ""
+ },
+ {
+  "off": "0x2CD3FC",
+  "tipo": "simple",
+  "en": "Victory",
+  "es": ""
+ },
+ {
+  "off": "0x2CD404",
+  "tipo": "simple",
+  "en": "Victory",
+  "es": ""
+ },
+ {
+  "off": "0x2CD420",
+  "tipo": "simple",
+  "en": "Waltz",
+  "es": ""
+ },
+ {
+  "off": "0x2CD428",
+  "tipo": "simple",
+  "en": "Valzer",
+  "es": ""
+ },
+ {
+  "off": "0x2CD430",
+  "tipo": "simple",
+  "en": "Vals",
+  "es": ""
+ },
+ {
+  "off": "0x2CD438",
+  "tipo": "simple",
+  "en": "Waltz",
+  "es": ""
+ },
+ {
+  "off": "0x2CD440",
+  "tipo": "simple",
+  "en": "Waltz",
+  "es": ""
+ },
+ {
+  "off": "0x2CD45C",
+  "tipo": "simple",
+  "en": "The Princess's Seduction",
+  "es": ""
+ },
+ {
+  "off": "0x2CD478",
+  "tipo": "simple",
+  "en": "Principessa seducente",
+  "es": ""
+ },
+ {
+  "off": "0x2CD490",
+  "tipo": "simple",
+  "en": "Princesa seductora",
+  "es": ""
+ },
+ {
+  "off": "0x2CD4A4",
+  "tipo": "simple",
+  "en": "The Princess's Seduction",
+  "es": ""
+ },
+ {
+  "off": "0x2CD4C0",
+  "tipo": "simple",
+  "en": "The Princess's Seduction",
+  "es": ""
+ },
+ {
+  "off": "0x2CD4F0",
+  "tipo": "simple",
+  "en": "Game Over",
+  "es": ""
+ },
+ {
+  "off": "0x2CD4FC",
+  "tipo": "simple",
+  "en": "Sconfitta",
+  "es": ""
+ },
+ {
+  "off": "0x2CD508",
+  "tipo": "simple",
+  "en": "Juego terminado",
+  "es": ""
+ },
+ {
+  "off": "0x2CD518",
+  "tipo": "simple",
+  "en": "Game Over",
+  "es": ""
+ },
+ {
+  "off": "0x2CD524",
+  "tipo": "simple",
+  "en": "Game Over",
+  "es": ""
+ },
+ {
+  "off": "0x2CD544",
+  "tipo": "simple",
+  "en": "Fanfare",
+  "es": ""
+ },
+ {
+  "off": "0x2CD54C",
+  "tipo": "simple",
+  "en": "Fanfara",
+  "es": ""
+ },
+ {
+  "off": "0x2CD554",
+  "tipo": "simple",
+  "en": "Fanfarria",
+  "es": ""
+ },
+ {
+  "off": "0x2CD560",
+  "tipo": "simple",
+  "en": "Fanfare",
+  "es": ""
+ },
+ {
+  "off": "0x2CD568",
+  "tipo": "simple",
+  "en": "Fanfare",
+  "es": ""
+ },
+ {
+  "off": "0x2CD584",
+  "tipo": "simple",
+  "en": "Join the Party!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD594",
+  "tipo": "simple",
+  "en": "Nuovo membro!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD5B8",
+  "tipo": "simple",
+  "en": "Join the Party!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD5C8",
+  "tipo": "simple",
+  "en": "Join the Party!",
+  "es": ""
+ },
+ {
+  "off": "0x2CD5EC",
+  "tipo": "simple",
+  "en": "Goodnight",
+  "es": ""
+ },
+ {
+  "off": "0x2CD5F8",
+  "tipo": "simple",
+  "en": "Sogni d'oro",
+  "es": ""
+ },
+ {
+  "off": "0x2CD618",
+  "tipo": "simple",
+  "en": "Goodnight",
+  "es": ""
+ },
+ {
+  "off": "0x2CD624",
+  "tipo": "simple",
+  "en": "Goodnight",
+  "es": ""
+ },
+ {
+  "off": "0x2CD644",
+  "tipo": "simple",
+  "en": "Battle Theme A",
+  "es": ""
+ },
+ {
+  "off": "0x2CD654",
+  "tipo": "simple",
+  "en": "Battaglia - Tema A",
+  "es": ""
+ },
+ {
+  "off": "0x2CD668",
+  "tipo": "simple",
+  "en": "Tema A de batallas",
+  "es": ""
+ },
+ {
+  "off": "0x2CD67C",
+  "tipo": "simple",
+  "en": "Battle Theme A",
+  "es": ""
+ },
+ {
+  "off": "0x2CD68C",
+  "tipo": "simple",
+  "en": "Battle Theme A",
+  "es": ""
+ },
+ {
+  "off": "0x2CD6B0",
+  "tipo": "simple",
+  "en": "Battle Theme B",
+  "es": ""
+ },
+ {
+  "off": "0x2CD6C0",
+  "tipo": "simple",
+  "en": "Battaglia - Tema B",
+  "es": ""
+ },
+ {
+  "off": "0x2CD6D4",
+  "tipo": "simple",
+  "en": "Tema B de batallas",
+  "es": ""
+ },
+ {
+  "off": "0x2CD6E8",
+  "tipo": "simple",
+  "en": "Battle Theme B",
+  "es": ""
+ },
+ {
+  "off": "0x2CD6F8",
+  "tipo": "simple",
+  "en": "Battle Theme B",
+  "es": ""
+ },
+ {
+  "off": "0x2CD71C",
+  "tipo": "simple",
+  "en": "Battle Theme 2",
+  "es": ""
+ },
+ {
+  "off": "0x2CD72C",
+  "tipo": "simple",
+  "en": "Battaglia - Tema 2",
+  "es": ""
+ },
+ {
+  "off": "0x2CD740",
+  "tipo": "simple",
+  "en": "Tema 2 de batallas",
+  "es": ""
+ },
+ {
+  "off": "0x2CD754",
+  "tipo": "simple",
+  "en": "Battle Theme 2",
+  "es": ""
+ },
+ {
+  "off": "0x2CD764",
+  "tipo": "simple",
+  "en": "Battle Theme 2",
+  "es": ""
+ },
+ {
+  "off": "0x2CD788",
+  "tipo": "simple",
+  "en": "Finale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD790",
+  "tipo": "simple",
+  "en": "Finale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD798",
+  "tipo": "simple",
+  "en": "Final triunfal",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7A8",
+  "tipo": "simple",
+  "en": "Finale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7B0",
+  "tipo": "simple",
+  "en": "Finale",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7CC",
+  "tipo": "simple",
+  "en": "Prelude",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7D4",
+  "tipo": "simple",
+  "en": "Preludio",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7E0",
+  "tipo": "simple",
+  "en": "Preludio",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7EC",
+  "tipo": "simple",
+  "en": "Prelude",
+  "es": ""
+ },
+ {
+  "off": "0x2CD7F4",
+  "tipo": "simple",
+  "en": "Prelude",
+  "es": ""
+ },
+ {
+  "off": "0x2CFB54",
+  "tipo": "simple",
+  "en": "The file is corrupted. \r\n\r\nAssign data to be deleted? ",
+  "es": ""
+ },
+ {
+  "off": "0x2CFE54",
+  "tipo": "simple",
+  "en": "Failed to delete data. \r\n",
+  "es": ""
+ },
+ {
+  "off": "0x2D0454",
+  "tipo": "simple",
+  "en": "Failed to load data.\r\n",
+  "es": ""
+ },
+ {
+  "off": "0x2D1054",
+  "tipo": "simple",
+  "en": "Game data cannot be saved\r\nin the current state.\r\n\r\nProceed with game anyway? ",
+  "es": ""
+ },
+ {
+  "off": "0x2D1E54",
+  "tipo": "simple",
+  "en": "Failed to save data. \r\n",
+  "es": ""
+ },
+ {
+  "off": "0x2D2154",
+  "tipo": "simple",
+  "en": "Load game data again? ",
+  "es": ""
+ },
+ {
+  "off": "0x2D2454",
+  "tipo": "simple",
+  "en": "Cancel save and return to clear save screen? ",
+  "es": ""
+ },
+ {
+  "off": "0x2D2754",
+  "tipo": "simple",
+  "en": "Cancel save and return to game menu?",
+  "es": ""
+ },
+ {
+  "off": "0x2D2A54",
+  "tipo": "simple",
+  "en": "Cancel load and return to title screen?",
+  "es": ""
+ },
+ {
+  "off": "0x2D2D54",
+  "tipo": "simple",
+  "en": "Cancel save and return to title screen?",
+  "es": ""
+ },
+ {
+  "off": "0x2D3C54",
+  "tipo": "simple",
+  "en": "The game data has been saved. ",
+  "es": ""
+ },
+ {
+  "off": "0x2D3E54",
+  "tipo": "simple",
+  "en": "Final Fantasy II",
+  "es": ""
+ },
+ {
+  "off": "0x2D4054",
+  "tipo": "simple",
+  "en": "Final Fantasy II game data",
+  "es": ""
+ },
+ {
+  "off": "0x2D4154",
+  "tipo": "simple",
+  "en": "FINAL FANTASY II",
+  "es": ""
+ },
+ {
+  "off": "0x2D4254",
+  "tipo": "simple",
+  "en": "FINAL FANTASY II",
+  "es": ""
+ },
+ {
+  "off": "0x2D4354",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D4654",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D5854",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D5A54",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D5D54",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D6F54",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x2D7854",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x34C054",
+  "tipo": "simple",
+  "en": "SSZL",
+  "es": ""
+ },
+ {
+  "off": "0x34D6A4",
+  "tipo": "simple",
+  "en": "ISO-8859-1",
+  "es": ""
+ },
+ {
+  "off": "0x34D860",
+  "tipo": "simple",
+  "en": "host0:",
+  "es": ""
+ },
+ {
+  "off": "0x34D86C",
+  "tipo": "simple",
+  "en": "ms0:",
+  "es": ""
+ },
+ {
+  "off": "0x34E844",
+  "tipo": "simple",
+  "en": "Game",
+  "es": ""
+ },
+ {
+  "off": "0x34E894",
+  "tipo": "simple",
+  "en": "FF2 Menu",
+  "es": ""
+ },
+ {
+  "off": "0x34E8B0",
+  "tipo": "simple",
+  "en": "data/ff2_op.pmf",
+  "es": ""
+ },
+ {
+  "off": "0x35B114",
+  "tipo": "simple",
+  "en": "EXECUTIVE PRODUCER",
+  "es": ""
+ },
+ {
+  "off": "0x35B128",
+  "tipo": "simple",
+  "en": "SHINJI HASHIMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B13C",
+  "tipo": "simple",
+  "en": "IMAGE DESIGN",
+  "es": ""
+ },
+ {
+  "off": "0x35B14C",
+  "tipo": "simple",
+  "en": "YOSHITAKA AMANO",
+  "es": ""
+ },
+ {
+  "off": "0x35B15C",
+  "tipo": "simple",
+  "en": "MUSIC SUPERVISOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B170",
+  "tipo": "simple",
+  "en": "NOBUO UEMATSU",
+  "es": ""
+ },
+ {
+  "off": "0x35B180",
+  "tipo": "simple",
+  "en": "GRAPHICS SUPERVISOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B194",
+  "tipo": "simple",
+  "en": "KOUICHI ISHII",
+  "es": ""
+ },
+ {
+  "off": "0x35B1A4",
+  "tipo": "simple",
+  "en": "PRODUCER",
+  "es": ""
+ },
+ {
+  "off": "0x35B1B0",
+  "tipo": "simple",
+  "en": "HIROYUKI MIURA",
+  "es": ""
+ },
+ {
+  "off": "0x35B1C0",
+  "tipo": "simple",
+  "en": "ART DIRECTOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B1D0",
+  "tipo": "simple",
+  "en": "MIEKO HOSHINO",
+  "es": ""
+ },
+ {
+  "off": "0x35B1E0",
+  "tipo": "simple",
+  "en": "GRAPHIC DESIGN",
+  "es": ""
+ },
+ {
+  "off": "0x35B1F0",
+  "tipo": "simple",
+  "en": "TSUTOMU MOURI",
+  "es": ""
+ },
+ {
+  "off": "0x35B200",
+  "tipo": "simple",
+  "en": "TORU HONDA",
+  "es": ""
+ },
+ {
+  "off": "0x35B20C",
+  "tipo": "simple",
+  "en": "EFFECT DESIGN",
+  "es": ""
+ },
+ {
+  "off": "0x35B21C",
+  "tipo": "simple",
+  "en": "SENTARO HOTTA",
+  "es": ""
+ },
+ {
+  "off": "0x35B22C",
+  "tipo": "simple",
+  "en": "BACKGROUND",
+  "es": ""
+ },
+ {
+  "off": "0x35B238",
+  "tipo": "simple",
+  "en": "DESIGN SUPERVISORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B24C",
+  "tipo": "simple",
+  "en": "MASAHITO WAKIMURA",
+  "es": ""
+ },
+ {
+  "off": "0x35B260",
+  "tipo": "simple",
+  "en": "TAKASHI ITAI",
+  "es": ""
+ },
+ {
+  "off": "0x35B270",
+  "tipo": "simple",
+  "en": "MONSTER DESIGN",
+  "es": ""
+ },
+ {
+  "off": "0x35B280",
+  "tipo": "simple",
+  "en": "YOSHISUKE NAKAHARA",
+  "es": ""
+ },
+ {
+  "off": "0x35B294",
+  "tipo": "simple",
+  "en": "COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B2A0",
+  "tipo": "simple",
+  "en": "SATOKO OONISHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B2B0",
+  "tipo": "simple",
+  "en": "ASSOCIATE PRODUCER",
+  "es": ""
+ },
+ {
+  "off": "0x35B2C4",
+  "tipo": "simple",
+  "en": "MASASHI TANIGUCHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B2D8",
+  "tipo": "simple",
+  "en": "PUBLICITY DIVISION",
+  "es": ""
+ },
+ {
+  "off": "0x35B2EC",
+  "tipo": "simple",
+  "en": "SENIOR VICE PRESIDENT",
+  "es": ""
+ },
+ {
+  "off": "0x35B304",
+  "tipo": "simple",
+  "en": "KOJI TAGUCHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B314",
+  "tipo": "simple",
+  "en": "PUBLICITY PRODUCER",
+  "es": ""
+ },
+ {
+  "off": "0x35B328",
+  "tipo": "simple",
+  "en": "KIYOTAKA SOUSUI",
+  "es": ""
+ },
+ {
+  "off": "0x35B338",
+  "tipo": "simple",
+  "en": "PUBLICITY STAFF",
+  "es": ""
+ },
+ {
+  "off": "0x35B348",
+  "tipo": "simple",
+  "en": "GYOTARO SATO",
+  "es": ""
+ },
+ {
+  "off": "0x35B358",
+  "tipo": "simple",
+  "en": "MEDIA COORDINATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B36C",
+  "tipo": "simple",
+  "en": "HIDEKI YAMAMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B37C",
+  "tipo": "simple",
+  "en": "YUKIKO HANDA",
+  "es": ""
+ },
+ {
+  "off": "0x35B38C",
+  "tipo": "simple",
+  "en": "ARTWORK COORDINATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B3A4",
+  "tipo": "simple",
+  "en": "NAOKI OHISHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B3B4",
+  "tipo": "simple",
+  "en": "TAKASHI KAMIMURA",
+  "es": ""
+ },
+ {
+  "off": "0x35B3C8",
+  "tipo": "simple",
+  "en": "WEB COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B3D8",
+  "tipo": "simple",
+  "en": "CHIAKI YAMAUCHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B3E8",
+  "tipo": "simple",
+  "en": "OVERSEAS COORDINATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B400",
+  "tipo": "simple",
+  "en": "AYAKO KAWAMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B410",
+  "tipo": "simple",
+  "en": "EMIKO SATO",
+  "es": ""
+ },
+ {
+  "off": "0x35B41C",
+  "tipo": "simple",
+  "en": "QUALITY ASSURANCE",
+  "es": ""
+ },
+ {
+  "off": "0x35B430",
+  "tipo": "simple",
+  "en": "TETSUYA HORIGUCHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B444",
+  "tipo": "simple",
+  "en": "ASSISTANT COORDINATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B45C",
+  "tipo": "simple",
+  "en": "NAOKI MUTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B468",
+  "tipo": "simple",
+  "en": "MITSUNORI ANDO",
+  "es": ""
+ },
+ {
+  "off": "0x35B478",
+  "tipo": "simple",
+  "en": "TECHNICAL ENGINEER",
+  "es": ""
+ },
+ {
+  "off": "0x35B48C",
+  "tipo": "simple",
+  "en": "KAZUYA OKAMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B49C",
+  "tipo": "simple",
+  "en": "TECHNICAL ASSISTANTS",
+  "es": ""
+ },
+ {
+  "off": "0x35B4B4",
+  "tipo": "simple",
+  "en": "TOMOHITO KOHNO",
+  "es": ""
+ },
+ {
+  "off": "0x35B4C4",
+  "tipo": "simple",
+  "en": "YUSUKE SADAMASA",
+  "es": ""
+ },
+ {
+  "off": "0x35B4D4",
+  "tipo": "simple",
+  "en": "SENIOR TESTERS",
+  "es": ""
+ },
+ {
+  "off": "0x35B4E4",
+  "tipo": "simple",
+  "en": "SHUNSUKE TAKAMARU",
+  "es": ""
+ },
+ {
+  "off": "0x35B4F8",
+  "tipo": "simple",
+  "en": "TAKUMA TADOKORO",
+  "es": ""
+ },
+ {
+  "off": "0x35B508",
+  "tipo": "simple",
+  "en": "TESTERS",
+  "es": ""
+ },
+ {
+  "off": "0x35B510",
+  "tipo": "simple",
+  "en": "AKINARI FUKUDA",
+  "es": ""
+ },
+ {
+  "off": "0x35B520",
+  "tipo": "simple",
+  "en": "SATOSHI AIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35B530",
+  "tipo": "simple",
+  "en": "MASAMICHI TAKANO",
+  "es": ""
+ },
+ {
+  "off": "0x35B544",
+  "tipo": "simple",
+  "en": "MINAMI MARUYAMA",
+  "es": ""
+ },
+ {
+  "off": "0x35B554",
+  "tipo": "simple",
+  "en": "MIKIKO MOCHIZUKI",
+  "es": ""
+ },
+ {
+  "off": "0x35B568",
+  "tipo": "simple",
+  "en": "TOSHIYUKI TOBITA",
+  "es": ""
+ },
+ {
+  "off": "0x35B57C",
+  "tipo": "simple",
+  "en": "AKIRA HOKIYAMA",
+  "es": ""
+ },
+ {
+  "off": "0x35B58C",
+  "tipo": "simple",
+  "en": "NOBUYUKI NISHIMURA",
+  "es": ""
+ },
+ {
+  "off": "0x35B5A0",
+  "tipo": "simple",
+  "en": "YUTAKA OGIHARA",
+  "es": ""
+ },
+ {
+  "off": "0x35B5B0",
+  "tipo": "simple",
+  "en": "HIROAKI FUKUMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35B5C4",
+  "tipo": "simple",
+  "en": "EIKICHI FUJIBAYASHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B5D8",
+  "tipo": "simple",
+  "en": "YUKI KOBAYASHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B5E8",
+  "tipo": "simple",
+  "en": "YUTARO NAGATOMO",
+  "es": ""
+ },
+ {
+  "off": "0x35B60C",
+  "tipo": "simple",
+  "en": "SPECIAL THANKS",
+  "es": ""
+ },
+ {
+  "off": "0x35B61C",
+  "tipo": "simple",
+  "en": "TOMOKAZU NAGAMORI",
+  "es": ""
+ },
+ {
+  "off": "0x35B630",
+  "tipo": "simple",
+  "en": "TECHNICAL DIRECTOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B644",
+  "tipo": "simple",
+  "en": "HIDEYUKI KATO",
+  "es": ""
+ },
+ {
+  "off": "0x35B654",
+  "tipo": "simple",
+  "en": "MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B65C",
+  "tipo": "simple",
+  "en": "YUKIHIRO SHIBUYA",
+  "es": ""
+ },
+ {
+  "off": "0x35B670",
+  "tipo": "simple",
+  "en": "GENERAL MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B680",
+  "tipo": "simple",
+  "en": "KOJI YAMASHITA",
+  "es": ""
+ },
+ {
+  "off": "0x35B690",
+  "tipo": "simple",
+  "en": "COMMUNITY & SERVICE DIVISION",
+  "es": ""
+ },
+ {
+  "off": "0x35B6B0",
+  "tipo": "simple",
+  "en": "OPERATION SECTION MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B6CC",
+  "tipo": "simple",
+  "en": "SHOSAKU TAKABAYASHI",
+  "es": ""
+ },
+ {
+  "off": "0x35B6E0",
+  "tipo": "simple",
+  "en": "INFORMATION CENTER",
+  "es": ""
+ },
+ {
+  "off": "0x35B6F4",
+  "tipo": "simple",
+  "en": "RYUJI KUDO",
+  "es": ""
+ },
+ {
+  "off": "0x35B700",
+  "tipo": "simple",
+  "en": "NATSUYO TAKADA",
+  "es": ""
+ },
+ {
+  "off": "0x35B710",
+  "tipo": "simple",
+  "en": "NORIKO NAKANOME",
+  "es": ""
+ },
+ {
+  "off": "0x35B720",
+  "tipo": "simple",
+  "en": "BACK-END SUPPORT GROUP",
+  "es": ""
+ },
+ {
+  "off": "0x35B738",
+  "tipo": "simple",
+  "en": "YUKIO KOURA",
+  "es": ""
+ },
+ {
+  "off": "0x35B744",
+  "tipo": "simple",
+  "en": "MAKI MATSUDA",
+  "es": ""
+ },
+ {
+  "off": "0x35B754",
+  "tipo": "simple",
+  "en": "TAKAHIKO KINOSHITA",
+  "es": ""
+ },
+ {
+  "off": "0x35B780",
+  "tipo": "simple",
+  "en": "RATINGS SECTION",
+  "es": ""
+ },
+ {
+  "off": "0x35B790",
+  "tipo": "simple",
+  "en": "RATINGS ADVISORS",
+  "es": ""
+ },
+ {
+  "off": "0x35B7A4",
+  "tipo": "simple",
+  "en": "SUEKO KOGAI",
+  "es": ""
+ },
+ {
+  "off": "0x35B7B0",
+  "tipo": "simple",
+  "en": "REIKO KONDO",
+  "es": ""
+ },
+ {
+  "off": "0x35B7BC",
+  "tipo": "simple",
+  "en": "ASSISTANT ADVISOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B7D0",
+  "tipo": "simple",
+  "en": "MIRI ITO",
+  "es": ""
+ },
+ {
+  "off": "0x35B7DC",
+  "tipo": "simple",
+  "en": "LOCALIZATION ",
+  "es": ""
+ },
+ {
+  "off": "0x35B7EC",
+  "tipo": "simple",
+  "en": "ORIGINAL TRANSLATION",
+  "es": ""
+ },
+ {
+  "off": "0x35B804",
+  "tipo": "simple",
+  "en": "JOSEPH REEDER",
+  "es": ""
+ },
+ {
+  "off": "0x35B814",
+  "tipo": "simple",
+  "en": "ADDITIONAL TRANSLATION",
+  "es": ""
+ },
+ {
+  "off": "0x35B82C",
+  "tipo": "simple",
+  "en": "DAN COLLINS",
+  "es": ""
+ },
+ {
+  "off": "0x35B838",
+  "tipo": "simple",
+  "en": "YOSHIYA HIROHAMA",
+  "es": ""
+ },
+ {
+  "off": "0x35B84C",
+  "tipo": "simple",
+  "en": "ASSISTANT COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B864",
+  "tipo": "simple",
+  "en": "MAYO OGAWA",
+  "es": ""
+ },
+ {
+  "off": "0x35B870",
+  "tipo": "simple",
+  "en": "LOCALIZATION MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B888",
+  "tipo": "simple",
+  "en": "KAZUYOSHI TASHIRO",
+  "es": ""
+ },
+ {
+  "off": "0x35B89C",
+  "tipo": "simple",
+  "en": "MASASHI HIRAMATSU",
+  "es": ""
+ },
+ {
+  "off": "0x35B8B0",
+  "tipo": "simple",
+  "en": "SQUARE ENIX, INC.",
+  "es": ""
+ },
+ {
+  "off": "0x35B8C4",
+  "tipo": "simple",
+  "en": "QUALITY ASSURANCE MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B8E0",
+  "tipo": "simple",
+  "en": "DAVID \"RIBS\" CARRILLO",
+  "es": ""
+ },
+ {
+  "off": "0x35B8F8",
+  "tipo": "simple",
+  "en": "ASSISTANT QA MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35B910",
+  "tipo": "simple",
+  "en": "MOHAMMED A.C. WRIGHT",
+  "es": ""
+ },
+ {
+  "off": "0x35B928",
+  "tipo": "simple",
+  "en": "SENIOR QA COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B940",
+  "tipo": "simple",
+  "en": "AARON J. ADAMS",
+  "es": ""
+ },
+ {
+  "off": "0x35B950",
+  "tipo": "simple",
+  "en": "QA COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B960",
+  "tipo": "simple",
+  "en": "KEITH P. MARTZ",
+  "es": ""
+ },
+ {
+  "off": "0x35B970",
+  "tipo": "simple",
+  "en": "ASSISTANT QA COORDINATOR",
+  "es": ""
+ },
+ {
+  "off": "0x35B98C",
+  "tipo": "simple",
+  "en": "KYTHERA CONTRERAS",
+  "es": ""
+ },
+ {
+  "off": "0x35B9A0",
+  "tipo": "simple",
+  "en": "QA ASSOCIATE",
+  "es": ""
+ },
+ {
+  "off": "0x35B9B0",
+  "tipo": "simple",
+  "en": "JASON SANDERS",
+  "es": ""
+ },
+ {
+  "off": "0x35B9C0",
+  "tipo": "simple",
+  "en": "QA TEAM",
+  "es": ""
+ },
+ {
+  "off": "0x35B9C8",
+  "tipo": "simple",
+  "en": "JOHN CLARK",
+  "es": ""
+ },
+ {
+  "off": "0x35B9D4",
+  "tipo": "simple",
+  "en": "JOHNNY FOURNIER",
+  "es": ""
+ },
+ {
+  "off": "0x35B9E4",
+  "tipo": "simple",
+  "en": "PETER KIM",
+  "es": ""
+ },
+ {
+  "off": "0x35B9F0",
+  "tipo": "simple",
+  "en": "ADAM PASCUAL",
+  "es": ""
+ },
+ {
+  "off": "0x35BA00",
+  "tipo": "simple",
+  "en": "LOUIS SEDENO III",
+  "es": ""
+ },
+ {
+  "off": "0x35BA14",
+  "tipo": "simple",
+  "en": "STEPHEN WHILDEN",
+  "es": ""
+ },
+ {
+  "off": "0x35BA24",
+  "tipo": "simple",
+  "en": "QA TRANSLATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35BA34",
+  "tipo": "simple",
+  "en": "ELIJAH SMOLKO",
+  "es": ""
+ },
+ {
+  "off": "0x35BA44",
+  "tipo": "simple",
+  "en": "TAKAHIRO SOH",
+  "es": ""
+ },
+ {
+  "off": "0x35BA54",
+  "tipo": "simple",
+  "en": "LOCALIZATION & QA DIRECTOR",
+  "es": ""
+ },
+ {
+  "off": "0x35BA70",
+  "tipo": "simple",
+  "en": "YUTAKA SANO",
+  "es": ""
+ },
+ {
+  "off": "0x35BA7C",
+  "tipo": "simple",
+  "en": "EXECUTIVE DIRECTOR OF ",
+  "es": ""
+ },
+ {
+  "off": "0x35BA94",
+  "tipo": "simple",
+  "en": "COMMUNITY & SERVICE",
+  "es": ""
+ },
+ {
+  "off": "0x35BAA8",
+  "tipo": "simple",
+  "en": "YASU KUROSAWA",
+  "es": ""
+ },
+ {
+  "off": "0x35BAB8",
+  "tipo": "simple",
+  "en": "SENIOR MANAGER OF OPERATIONS",
+  "es": ""
+ },
+ {
+  "off": "0x35BAD8",
+  "tipo": "simple",
+  "en": "FRANKO F. FONSECA",
+  "es": ""
+ },
+ {
+  "off": "0x35BAEC",
+  "tipo": "simple",
+  "en": "INFORMATION CENTER MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35BB08",
+  "tipo": "simple",
+  "en": "WALTER BRAME",
+  "es": ""
+ },
+ {
+  "off": "0x35BB18",
+  "tipo": "simple",
+  "en": "INFORMATION CENTER SUPERVISORS",
+  "es": ""
+ },
+ {
+  "off": "0x35BB38",
+  "tipo": "simple",
+  "en": "CARL HIDALGO",
+  "es": ""
+ },
+ {
+  "off": "0x35BB48",
+  "tipo": "simple",
+  "en": "JEREME SKELTON",
+  "es": ""
+ },
+ {
+  "off": "0x35BB58",
+  "tipo": "simple",
+  "en": "INFORMATION CENTER REPRESENTATIVES",
+  "es": ""
+ },
+ {
+  "off": "0x35BB7C",
+  "tipo": "simple",
+  "en": "JAMES MASSEY",
+  "es": ""
+ },
+ {
+  "off": "0x35BB8C",
+  "tipo": "simple",
+  "en": "NEIL \"TAK\" HERRERA",
+  "es": ""
+ },
+ {
+  "off": "0x35BBA0",
+  "tipo": "simple",
+  "en": "BACK-END SUPPORT MANAGER",
+  "es": ""
+ },
+ {
+  "off": "0x35BBBC",
+  "tipo": "simple",
+  "en": "SEAN MICHAEL",
+  "es": ""
+ },
+ {
+  "off": "0x35BBCC",
+  "tipo": "simple",
+  "en": "BACK-END SUPPORT ASSOCIATES",
+  "es": ""
+ },
+ {
+  "off": "0x35BBE8",
+  "tipo": "simple",
+  "en": "GENE MESSERSCHMITT",
+  "es": ""
+ },
+ {
+  "off": "0x35BBFC",
+  "tipo": "simple",
+  "en": "JOSE OSIO",
+  "es": ""
+ },
+ {
+  "off": "0x35BC08",
+  "tipo": "simple",
+  "en": "PUBLIC RELATIONS",
+  "es": ""
+ },
+ {
+  "off": "0x35BC1C",
+  "tipo": "simple",
+  "en": "SONIA IM",
+  "es": ""
+ },
+ {
+  "off": "0x35BC28",
+  "tipo": "simple",
+  "en": "CHARLIE SINHASENI",
+  "es": ""
+ },
+ {
+  "off": "0x35BC3C",
+  "tipo": "simple",
+  "en": "AMELIA CANTLAY",
+  "es": ""
+ },
+ {
+  "off": "0x35BC4C",
+  "tipo": "simple",
+  "en": "KLEE KUO",
+  "es": ""
+ },
+ {
+  "off": "0x35BC58",
+  "tipo": "simple",
+  "en": "PRODUCT MARKETING",
+  "es": ""
+ },
+ {
+  "off": "0x35BC6C",
+  "tipo": "simple",
+  "en": "FERNANDO BUSTAMANTE",
+  "es": ""
+ },
+ {
+  "off": "0x35BC80",
+  "tipo": "simple",
+  "en": "CHARLES MCCARTER",
+  "es": ""
+ },
+ {
+  "off": "0x35BC94",
+  "tipo": "simple",
+  "en": "ISSEI SHIMIZU",
+  "es": ""
+ },
+ {
+  "off": "0x35BCA4",
+  "tipo": "simple",
+  "en": "LAURIE MA",
+  "es": ""
+ },
+ {
+  "off": "0x35BCB0",
+  "tipo": "simple",
+  "en": "PROJECT COORDINATION",
+  "es": ""
+ },
+ {
+  "off": "0x35BCC8",
+  "tipo": "simple",
+  "en": "KUMIKO HAKUSHI",
+  "es": ""
+ },
+ {
+  "off": "0x35BCD8",
+  "tipo": "simple",
+  "en": "NAOKO YAMAMURA-RICE",
+  "es": ""
+ },
+ {
+  "off": "0x35BCEC",
+  "tipo": "simple",
+  "en": "EMI MAURER",
+  "es": ""
+ },
+ {
+  "off": "0x35BCF8",
+  "tipo": "simple",
+  "en": "WILBUR LIN",
+  "es": ""
+ },
+ {
+  "off": "0x35BD04",
+  "tipo": "simple",
+  "en": "MARKETING COMMUNICATIONS",
+  "es": ""
+ },
+ {
+  "off": "0x35BD20",
+  "tipo": "simple",
+  "en": "PATRICK H. CERVANTES",
+  "es": ""
+ },
+ {
+  "off": "0x35BD38",
+  "tipo": "simple",
+  "en": "TIM LAW",
+  "es": ""
+ },
+ {
+  "off": "0x35BD40",
+  "tipo": "simple",
+  "en": "PARKER SAPP",
+  "es": ""
+ },
+ {
+  "off": "0x35BD4C",
+  "tipo": "simple",
+  "en": "SAKURA MINAMIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35BD5C",
+  "tipo": "simple",
+  "en": "SALES",
+  "es": ""
+ },
+ {
+  "off": "0x35BD64",
+  "tipo": "simple",
+  "en": "RON KURTZ",
+  "es": ""
+ },
+ {
+  "off": "0x35BD70",
+  "tipo": "simple",
+  "en": "ALAINE C. DE LEON",
+  "es": ""
+ },
+ {
+  "off": "0x35BD84",
+  "tipo": "simple",
+  "en": "KANJI TASHIRO",
+  "es": ""
+ },
+ {
+  "off": "0x35BD94",
+  "tipo": "simple",
+  "en": "JAYSEN RODRIGUEZ",
+  "es": ""
+ },
+ {
+  "off": "0x35BDA8",
+  "tipo": "simple",
+  "en": "JOHN SIY",
+  "es": ""
+ },
+ {
+  "off": "0x35BDB4",
+  "tipo": "simple",
+  "en": "EXECUTIVE DIRECTOR,",
+  "es": ""
+ },
+ {
+  "off": "0x35BDC8",
+  "tipo": "simple",
+  "en": "SALES & MARKETING",
+  "es": ""
+ },
+ {
+  "off": "0x35BDDC",
+  "tipo": "simple",
+  "en": "SHINJI FUTAMI",
+  "es": ""
+ },
+ {
+  "off": "0x35BDEC",
+  "tipo": "simple",
+  "en": "VICE PRESIDENT OF LEGAL AFFAIRS &",
+  "es": ""
+ },
+ {
+  "off": "0x35BE10",
+  "tipo": "simple",
+  "en": "GENERAL COUNSEL",
+  "es": ""
+ },
+ {
+  "off": "0x35BE20",
+  "tipo": "simple",
+  "en": "CLINTON FOY",
+  "es": ""
+ },
+ {
+  "off": "0x35BE2C",
+  "tipo": "simple",
+  "en": "PRESIDENT & COO",
+  "es": ""
+ },
+ {
+  "off": "0x35BE3C",
+  "tipo": "simple",
+  "en": "DAISHIRO OKADA",
+  "es": ""
+ },
+ {
+  "off": "0x35BE4C",
+  "tipo": "simple",
+  "en": "TOSE  CO.,  LTD.",
+  "es": ""
+ },
+ {
+  "off": "0x35BE60",
+  "tipo": "simple",
+  "en": "DIRECTOR",
+  "es": ""
+ },
+ {
+  "off": "0x35BE6C",
+  "tipo": "simple",
+  "en": "KENJIRO KATO",
+  "es": ""
+ },
+ {
+  "off": "0x35BE7C",
+  "tipo": "simple",
+  "en": "ADVISOR",
+  "es": ""
+ },
+ {
+  "off": "0x35BE84",
+  "tipo": "simple",
+  "en": "SHIGERU AE",
+  "es": ""
+ },
+ {
+  "off": "0x35BE90",
+  "tipo": "simple",
+  "en": "COORDINATORS",
+  "es": ""
+ },
+ {
+  "off": "0x35BEA0",
+  "tipo": "simple",
+  "en": "MAKOTO UEMURA",
+  "es": ""
+ },
+ {
+  "off": "0x35BEB0",
+  "tipo": "simple",
+  "en": "TAKAYUKI IKEDA",
+  "es": ""
+ },
+ {
+  "off": "0x35BEC0",
+  "tipo": "simple",
+  "en": "PROGRAMMERS",
+  "es": ""
+ },
+ {
+  "off": "0x35BECC",
+  "tipo": "simple",
+  "en": "TAPPEI NAKANO",
+  "es": ""
+ },
+ {
+  "off": "0x35BEDC",
+  "tipo": "simple",
+  "en": "NAOTAKA NODA",
+  "es": ""
+ },
+ {
+  "off": "0x35BEEC",
+  "tipo": "simple",
+  "en": "TAKESHI YOSHIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35BEFC",
+  "tipo": "simple",
+  "en": "SYOUHEI UNNO",
+  "es": ""
+ },
+ {
+  "off": "0x35BF0C",
+  "tipo": "simple",
+  "en": "DESIGNERS",
+  "es": ""
+ },
+ {
+  "off": "0x35BF18",
+  "tipo": "simple",
+  "en": "HIROMINE OHKURA",
+  "es": ""
+ },
+ {
+  "off": "0x35BF28",
+  "tipo": "simple",
+  "en": "SEIJI NAKAI",
+  "es": ""
+ },
+ {
+  "off": "0x35BF34",
+  "tipo": "simple",
+  "en": "AKIRA MOCHIZUKI",
+  "es": ""
+ },
+ {
+  "off": "0x35BF44",
+  "tipo": "simple",
+  "en": "TOMOHIKO CHOUNO",
+  "es": ""
+ },
+ {
+  "off": "0x35BF54",
+  "tipo": "simple",
+  "en": "NOBU NAKANISHI",
+  "es": ""
+ },
+ {
+  "off": "0x35BF64",
+  "tipo": "simple",
+  "en": "RYOUSUKE KUSADA",
+  "es": ""
+ },
+ {
+  "off": "0x35BF74",
+  "tipo": "simple",
+  "en": "TATENORI YABE",
+  "es": ""
+ },
+ {
+  "off": "0x35BF84",
+  "tipo": "simple",
+  "en": "KANNA KOZURU",
+  "es": ""
+ },
+ {
+  "off": "0x35BF94",
+  "tipo": "simple",
+  "en": "CHIKAKO MORITA",
+  "es": ""
+ },
+ {
+  "off": "0x35BFA4",
+  "tipo": "simple",
+  "en": "FUMIHIKO YAMAGATA",
+  "es": ""
+ },
+ {
+  "off": "0x35BFB8",
+  "tipo": "simple",
+  "en": "YURI MITSUTAKE",
+  "es": ""
+ },
+ {
+  "off": "0x35BFC8",
+  "tipo": "simple",
+  "en": "CHIEMI TANIGUCHI",
+  "es": ""
+ },
+ {
+  "off": "0x35BFDC",
+  "tipo": "simple",
+  "en": "KOUTAROU SHINOKI",
+  "es": ""
+ },
+ {
+  "off": "0x35BFF0",
+  "tipo": "simple",
+  "en": "HIROKO YOSHIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35C000",
+  "tipo": "simple",
+  "en": "QIU JIAN PING",
+  "es": ""
+ },
+ {
+  "off": "0x35C010",
+  "tipo": "simple",
+  "en": "SONG XIAO YING",
+  "es": ""
+ },
+ {
+  "off": "0x35C020",
+  "tipo": "simple",
+  "en": "WU YU MEI",
+  "es": ""
+ },
+ {
+  "off": "0x35C02C",
+  "tipo": "simple",
+  "en": "ZHANG HUI",
+  "es": ""
+ },
+ {
+  "off": "0x35C038",
+  "tipo": "simple",
+  "en": "WANG YING",
+  "es": ""
+ },
+ {
+  "off": "0x35C044",
+  "tipo": "simple",
+  "en": "YASUTAKA KAWAI",
+  "es": ""
+ },
+ {
+  "off": "0x35C054",
+  "tipo": "simple",
+  "en": "NOBUYUKI KURUMA",
+  "es": ""
+ },
+ {
+  "off": "0x35C064",
+  "tipo": "simple",
+  "en": "TAKAFUMI OGINO",
+  "es": ""
+ },
+ {
+  "off": "0x35C074",
+  "tipo": "simple",
+  "en": "MASAKI KUBOTA",
+  "es": ""
+ },
+ {
+  "off": "0x35C084",
+  "tipo": "simple",
+  "en": "MASAKO HIRAMATSU",
+  "es": ""
+ },
+ {
+  "off": "0x35C098",
+  "tipo": "simple",
+  "en": "YASUHIRO MORITA",
+  "es": ""
+ },
+ {
+  "off": "0x35C0A8",
+  "tipo": "simple",
+  "en": "COMPOSERS",
+  "es": ""
+ },
+ {
+  "off": "0x35C0B4",
+  "tipo": "simple",
+  "en": "HIDENORI MIYANAGA",
+  "es": ""
+ },
+ {
+  "off": "0x35C0C8",
+  "tipo": "simple",
+  "en": "KENGO HAGIWARA",
+  "es": ""
+ },
+ {
+  "off": "0x35C0D8",
+  "tipo": "simple",
+  "en": "KENICHI KONDO",
+  "es": ""
+ },
+ {
+  "off": "0x35C0E8",
+  "tipo": "simple",
+  "en": "YOUZOU SUZUKI",
+  "es": ""
+ },
+ {
+  "off": "0x35C0F8",
+  "tipo": "simple",
+  "en": "FUTA HIRAYAMA",
+  "es": ""
+ },
+ {
+  "off": "0x35C108",
+  "tipo": "simple",
+  "en": "SATOSHI MURAKAMI",
+  "es": ""
+ },
+ {
+  "off": "0x35C11C",
+  "tipo": "simple",
+  "en": "RIE TANAKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C128",
+  "tipo": "simple",
+  "en": "SAYAKA YASUOKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C138",
+  "tipo": "simple",
+  "en": "NAO ASHIDUKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C148",
+  "tipo": "simple",
+  "en": "TETSUYA ITO",
+  "es": ""
+ },
+ {
+  "off": "0x35C154",
+  "tipo": "simple",
+  "en": "YUSUKE SIMOMIYA",
+  "es": ""
+ },
+ {
+  "off": "0x35C164",
+  "tipo": "simple",
+  "en": "KURANDO SAITO",
+  "es": ""
+ },
+ {
+  "off": "0x35C174",
+  "tipo": "simple",
+  "en": "YUICHI SIMIZU",
+  "es": ""
+ },
+ {
+  "off": "0x35C184",
+  "tipo": "simple",
+  "en": "MASAYOSHI YAMAOKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C198",
+  "tipo": "simple",
+  "en": "HIROYUKI NISHI",
+  "es": ""
+ },
+ {
+  "off": "0x35C1A8",
+  "tipo": "simple",
+  "en": "ATSUKO YOSHIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35C1B8",
+  "tipo": "simple",
+  "en": "NAOKI KISHIMOTO",
+  "es": ""
+ },
+ {
+  "off": "0x35C1C8",
+  "tipo": "simple",
+  "en": "YUUKI TANAKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C1D8",
+  "tipo": "simple",
+  "en": "SATOSHI HOSOROGI",
+  "es": ""
+ },
+ {
+  "off": "0x35C1EC",
+  "tipo": "simple",
+  "en": "FINAL FANTASY II ORIGINAL STAFF",
+  "es": ""
+ },
+ {
+  "off": "0x35C20C",
+  "tipo": "simple",
+  "en": "CHARACTER DESIGN",
+  "es": ""
+ },
+ {
+  "off": "0x35C220",
+  "tipo": "simple",
+  "en": "PROGRAM",
+  "es": ""
+ },
+ {
+  "off": "0x35C228",
+  "tipo": "simple",
+  "en": "NASIR GEBELLI",
+  "es": ""
+ },
+ {
+  "off": "0x35C238",
+  "tipo": "simple",
+  "en": "SCENARIO",
+  "es": ""
+ },
+ {
+  "off": "0x35C244",
+  "tipo": "simple",
+  "en": "KENJI TERADA",
+  "es": ""
+ },
+ {
+  "off": "0x35C254",
+  "tipo": "simple",
+  "en": "FINAL FANTASY II ORIGINAL DEVELOPMENT",
+  "es": ""
+ },
+ {
+  "off": "0x35C27C",
+  "tipo": "simple",
+  "en": "HIROMICHI TANAKA",
+  "es": ""
+ },
+ {
+  "off": "0x35C290",
+  "tipo": "simple",
+  "en": "AKITOSHI KAWAZU",
+  "es": ""
+ },
+ {
+  "off": "0x35C2A0",
+  "tipo": "simple",
+  "en": "KAZUKO SHIBUYA",
+  "es": ""
+ },
+ {
+  "off": "0x35C2B0",
+  "tipo": "simple",
+  "en": "MASANORI HOSHINO",
+  "es": ""
+ },
+ {
+  "off": "0x35C2C4",
+  "tipo": "simple",
+  "en": "KIYOMI TANIKAWA",
+  "es": ""
+ },
+ {
+  "off": "0x35C2D4",
+  "tipo": "simple",
+  "en": "SOSHI YOSHIDA",
+  "es": ""
+ },
+ {
+  "off": "0x35C2E4",
+  "tipo": "simple",
+  "en": "ITSUJI YAMADA",
+  "es": ""
+ },
+ {
+  "off": "0x35C2F4",
+  "tipo": "simple",
+  "en": "YOSHIE NISHIMURA",
+  "es": ""
+ },
+ {
+  "off": "0x35C308",
+  "tipo": "simple",
+  "en": "SHIHO SASAKI",
+  "es": ""
+ },
+ {
+  "off": "0x35C318",
+  "tipo": "simple",
+  "en": "TOMOHIDE WATANABE",
+  "es": ""
+ },
+ {
+  "off": "0x35C32C",
+  "tipo": "simple",
+  "en": "TOSHIAKI NAITO",
+  "es": ""
+ },
+ {
+  "off": "0x35C33C",
+  "tipo": "simple",
+  "en": "NOBUFUMI YAMADA",
+  "es": ""
+ },
+ {
+  "off": "0x35C34C",
+  "tipo": "simple",
+  "en": "SOTA ONJI",
+  "es": ""
+ },
+ {
+  "off": "0x35C358",
+  "tipo": "simple",
+  "en": "JYUNPEI TAKEBA",
+  "es": ""
+ },
+ {
+  "off": "0x35C368",
+  "tipo": "simple",
+  "en": "TSUTOMU YAMADA",
+  "es": ""
+ },
+ {
+  "off": "0x35C394",
+  "tipo": "simple",
+  "en": "YOICHI WADA",
+  "es": ""
+ }
+]

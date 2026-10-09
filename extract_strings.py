@@ -1,0 +1,56 @@
+import json
+import os
+
+from psp_elf import load_boot, section
+from text_catalog import data_refs, game_strings, triples
+
+BOOT_PATH = "BOOT.BIN"
+JSON_PATH = "textos_es.json"
+
+# Traducciones ya validadas en el juego
+SEED = {
+    0x280C00: "Nueva Partida",
+    0x280C0C: "Nueva Partida",
+    0x280C18: "Nueva Partida",
+    0x280C30: "Cargar Partida",
+    0x280C3C: "Cargar Partida",
+    0x280C48: "Cargar Partida",
+    0x280C60: "Alma del Renacer",
+    0x280C70: "Alma del Renacer",
+    0x280C84: "Alma del Renacer",
+}
+
+
+def extract():
+    data = load_boot(BOOT_PATH)
+    refs = data_refs(data)
+    en_in_triples = {en for en, _, _ in triples(data, refs).values()}
+    data_start = section(data, ".data")[0]
+
+    # Conservar traducciones existentes al re-extraer
+    previous = {}
+    if os.path.exists(JSON_PATH):
+        with open(JSON_PATH, encoding="utf-8") as f:
+            previous = {e["off"]: e["es"] for e in json.load(f)}
+
+    entries = []
+    for off, s in game_strings(data, refs):
+        if off < data_start:  # nombres de módulos/NIDs del sistema
+            continue
+        key = f"0x{off:06X}"
+        entries.append({
+            "off": key,
+            "tipo": "trio" if off in en_in_triples else "simple",
+            "en": s.decode("ascii"),
+            "es": previous.get(key) or SEED.get(off, ""),
+        })
+
+    with open(JSON_PATH, "w", encoding="utf-8") as f:
+        json.dump(entries, f, ensure_ascii=False, indent=1)
+
+    done = sum(1 for e in entries if e["es"])
+    print(f"[+] {len(entries)} textos en '{JSON_PATH}' ({done} traducidos)")
+
+
+if __name__ == "__main__":
+    extract()
