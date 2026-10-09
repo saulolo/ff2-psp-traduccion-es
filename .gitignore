@@ -1,0 +1,9 @@
+# Binarios del juego (copyright, grandes)
+BOOT.BIN
+BOOT_MOD.BIN
+EBOOT.BIN
+ff2_data.bin
+ff2_extracted/
+*.iso
+
+__pycache__/
