@@ -4437,7 +4437,7 @@
   "tipo": "mensaje",
   "id": 951,
   "en": "The empire is using the people of\nBafsk to build the Dreadnought.\n\nThe Dreadnought itself is a\nmassive, heavily armed [C7][BD][C9]51[BA].",
-  "es": "El imperio está usando a la gente\nde Bafsk para construir el\nDreadnought.\n\nEl Dreadnought en sí es una\nenorme [C7][BD][C9]51[BA] fuertemente armada."
+  "es": "El imperio usa a la gente de Bafsk\npara construir el Dreadnought.\n\nEl Dreadnought en sí es una enorme\n[C7][BD][C9]51[BA] fuertemente armada."
  },
  {
   "tipo": "mensaje",
@@ -4527,7 +4527,7 @@
   "tipo": "mensaje",
   "id": 971,
   "en": "Hilda: It's so good to finally be\nback.\n\nThis would never have been\npossible had we not worked\ntogether.\nBut one thing still troubles me.\n\n\nMinwu left for Mysidia, but we've\nnot heard from him since.\n\nIt pains me to ask this of you so\nsoon after winning back our\ncastle...\nWould you go to [C7][BD][C9]81[BA]?",
-  "es": "Hilda: Qué alegría estar por fin\nde vuelta.\n\nEsto nunca habría sido posible\nsi no hubiéramos trabajado\njuntos.\nPero hay algo que aún me preocupa.\n\n\nMinwu partió hacia Mysidia, pero\nno hemos sabido nada de él desde\nentonces.\n\nMe duele pedirles esto tan poco\ndespués de recuperar nuestro\ncastillo...\n¿Irían a [C7][BD][C9]81[BA]?"
+  "es": "Hilda: Qué alegría estar por fin\nde vuelta.\n\nEsto nunca habría sido posible\nsi no hubiéramos trabajado\njuntos.\nPero hay algo que aún me preocupa.\n\n\nMinwu se fue a Mysidia, pero no\nhemos sabido de él desde entonces.\n\nMe duele pedirles esto tan poco\ndespués de recuperar nuestro\ncastillo...\n¿Irían a [C7][BD][C9]81[BA]?"
  },
  {
   "tipo": "mensaje",
@@ -4593,7 +4593,7 @@
   "tipo": "mensaje",
   "id": 983,
   "en": "Hilda: The emperor's foul magic\ncan control even the winds...\n\nPoft, Paloom, Altair, Gatrea...all\nwere destroyed, one after the\nother.\nAnd now the [C7][BD][C9]C1[BA] is headed\nfor Fynn...",
-  "es": "Hilda: La vil magia del emperador\npuede controlar incluso los\nvientos...\n\nPoft, Paloom, Altair, Gatrea...\ntodas fueron destruidas, una tras\notra.\nY ahora el [C7][BD][C9]C1[BA] se dirige\nhacia Fynn..."
+  "es": "Hilda: La vil magia del emperador\ncontrola incluso los vientos...\n\nPoft, Paloom, Altair, Gatrea...\ntodas fueron destruidas, una tras\notra.\nY ahora el [C7][BD][C9]C1[BA] se dirige\nhacia Fynn..."
  },
  {
   "tipo": "mensaje",
@@ -5103,7 +5103,7 @@
   "tipo": "mensaje",
   "id": 1078,
   "en": "Cid: You here to ride the [C7][BD][C9]51[BA]?\nIf you've got the cash, there's\nno place I can't take ya.",
-  "es": "Cid: ¿Quieren subir a la\n[C7][BD][C9]51[BA]? Si tienen el dinero,\nno hay lugar al que no pueda\nllevarlos."
+  "es": "Cid: ¿Quieren subir a la [C7][BD][C9]51[BA]?\nSi tienen el dinero, los llevo a\ncualquier lugar."
  },
  {
   "tipo": "mensaje",
@@ -5265,7 +5265,7 @@
   "tipo": "mensaje",
   "id": 1116,
   "en": "I hope my son hasn't caused you any\ntrouble. If he has, I do apologize.\n\nMy husband was a dragoon. The imperial\nsoldiers killed him along with the rest.\nMy son and I are the only two left.\nIn the room behind us is the last\nsurviving wyvern.\n\nIt seems to be trying to tell us\nsomething, but I cannot speak its\ntongue.\nIf we only had one of the [BC]pendants[BA], we\nwould be able to understand it...\n\nThe cavern of the wyverns lies north\nof this castle.\n\nThat cavern may hold one of the\n[BC]pendants[BA] that allows us to speak the\n[C7][BD][C9]B1[BA]' language.",
-  "es": "Espero que mi hijo no les haya dado\nproblemas. Si es así, lo siento mucho.\n\nMi esposo era dragontino. Los soldados\nimperiales lo mataron con los demás.\nMi hijo y yo somos los únicos que\nquedamos.\nEn la sala que está detrás de\nnosotros vive el último wyvern.\n\nParece que intenta decirnos algo,\npero no sé hablar su lengua.\nSi tuviéramos uno de los [BC]colgantes[BA],\npodríamos entenderlo...\n\nLa caverna de los wyverns está al\nnorte de este castillo.\n\nPuede que en esa caverna haya uno de\nlos [BC]colgantes[BA] que permiten hablar\nel idioma de los [C7][BD][C9]B1[BA]."
+  "es": "Espero que mi hijo no les haya dado\nproblemas. Si es así, lo siento mucho.\n\nMi esposo era dragontino. Los soldados\nimperiales lo mataron con los demás.\nSolo quedamos mi hijo y yo.\nEn la sala detrás de nosotros\nvive el último wyvern.\n\nParece que intenta decirnos algo,\npero no sé hablar su lengua.\nSi tuviéramos uno de los [BC]colgantes[BA],\npodríamos entenderlo...\n\nLa caverna de los wyverns está al\nnorte de este castillo.\n\nPuede que en esa caverna haya uno de\nlos [BC]colgantes[BA] que permiten hablar\nel idioma de los [C7][BD][C9]B1[BA]."
  },
  {
   "tipo": "mensaje",
@@ -11427,7 +11427,7 @@
   "tipo": "mensaje",
   "id": 2476,
   "en": "Deumion: I trust you did not\nsustain any wounds. \n\nWho would have thought the hand\nof villainy would extend this far?\n\nI've fought to extinguish the flames of war\nthat engulf this world with all my being...\n\nTried to use my powers to save\nlives instead of take them...\n\nbut now I fear the worst...\nOur [4F][BD][C9]i1[BA][50] appears imminent...",
-  "es": "Deumion: Espero que no hayan\nsufrido ninguna herida.\n\n¿Quién iba a pensar que la mano de\nla villanía llegaría tan lejos?\n\nHe luchado con todo mi ser por\napagar las llamas de la guerra\nque asolan este mundo...\n\nHe intentado usar mis poderes para\nsalvar vidas en lugar de quitarlas...\n\npero ahora me temo lo peor...\nNuestra [4F][BD][C9]i1[BA][50] parece inminente..."
+  "es": "Deumion: Espero que no hayan\nsufrido ninguna herida.\n\n¿Quién iba a pensar que la mano de\nla villanía llegaría tan lejos?\n\nHe luchado con todo mi ser por apagar\nlas llamas de guerra que asolan el mundo...\n\nHe intentado usar mis poderes para\nsalvar vidas en lugar de quitarlas...\n\npero ahora me temo lo peor...\nNuestra [4F][BD][C9]i1[BA][50] parece inminente..."
  },
  {
   "tipo": "mensaje",
@@ -11565,7 +11565,7 @@
   "tipo": "mensaje",
   "id": 2510,
   "en": "We could not have been victorious without\nyour support. I thank you for your help.\nThe castle has been purged of invaders.\nNevertheless, remnants of the enemy forces\nstill linger on the perimeter.\n\nWe shall endeavor to seek them out by \n[4F][BD][C9]I1[BA][50] them.",
-  "es": "No habríamos vencido sin su\napoyo. Les agradezco su ayuda.\nExpulsamos a los invasores\ndel castillo.\nAun así, quedan restos de las fuerzas\nenemigas en los alrededores.\n\nNos esforzaremos por encontrarlos\nmediante [4F][BD][C9]I1[BA][50]."
+  "es": "No habríamos vencido sin su\napoyo. Les agradezco su ayuda.\nExpulsamos a los invasores del castillo.\nAun así, quedan restos de las fuerzas\nenemigas en los alrededores.\n\nNos esforzaremos por encontrarlos\nmediante [4F][BD][C9]I1[BA][50]."
  },
  {
   "tipo": "mensaje",
@@ -11613,7 +11613,7 @@
   "tipo": "mensaje",
   "id": 2519,
   "en": "Vveerryy iimmpprreessiivvee...\n\n\nYyoouu hhaavvee tthhee ppoowweerr ttoo\nbbeeccoommee eevveenn ssttrroonnggeerr...\n\nFfoorrggee yyoouurr ppoowweerrss iinn\ntthhee iiccee ooff tthhee [4F][BD][C9]Q1[BA][50]!",
-  "es": "Iimmpprreessiioonnaannttee...\n\n\nTTiieenneenn eell ppooddeerr ddee\nvvoollvveerrssee aaúúnn mmááss ffuueerrtteess...\n\n¡FFoorrjjeenn ssuuss ppooddeerreess\neenn eell hhiieelloo ddeell [4F][BD][C9]Q1[BA][50]!"
+  "es": "Iimmpprreessiioonnaannttee...\n\n\nTTiieenneenn eell ppooddeerr ddee\nsseerr aaúúnn mmááss ffuueerrtteess...\n\n¡FFoorrjjeenn ssuuss ppooddeerreess\neenn eell hhiieelloo ddeell [4F][BD][C9]Q1[BA][50]!"
  },
  {
   "tipo": "mensaje",
@@ -11661,7 +11661,7 @@
   "tipo": "mensaje",
   "id": 2528,
   "en": "The true hidden treasure of these ruins\nlies within the glyphs inscribed upon \nthis tablet.\nIt's identical to one discovered by my\ncolleague in the ruins beneath the [4F][BD][C9]J1[BA][50].",
-  "es": "El verdadero tesoro oculto de estas\nruinas está en los glifos grabados\nen esta tablilla.\nEs idéntica a una que descubrió un\ncolega mío en las ruinas bajo el\n[4F][BD][C9]J1[BA][50]."
+  "es": "El verdadero tesoro oculto de estas\nruinas está en los glifos grabados\nen esta tablilla.\nEs idéntica a una que halló un colega\nen las ruinas bajo el [4F][BD][C9]J1[BA][50]."
  },
  {
   "tipo": "mensaje",
@@ -12141,13 +12141,13 @@
   "tipo": "mensaje",
   "id": 2626,
   "en": "Thanks to you, all the repairs are done.\n\n\nAll that's left is the test run!\n\n\nThis airship is strong enough to brave \nany storm and defy any [4F][BD][C9]f1[BA][50]!\nWe couldn't have built it without you!",
-  "es": "Gracias a ustedes, ya está todo\nreparado.\n\n\n¡Solo falta el vuelo de prueba!\n\n\n¡Esta aeronave resistirá cualquier\ntormenta y desafiará cualquier\n[4F][BD][C9]f1[BA][50]!\n¡Sin ustedes no lo habríamos logrado!"
+  "es": "Gracias a ustedes, ya todo está listo.\n\n\n¡Solo falta el vuelo de prueba!\n\n\n¡Esta nave resistirá cualquier tormenta\ny desafiará cualquier [4F][BD][C9]f1[BA][50]!\n¡Sin ustedes no lo habríamos logrado!"
  },
  {
   "tipo": "mensaje",
   "id": 2627,
   "en": "Thanks to you, all the repairs are done.\n\n\nAll that's left is the test run!\n\n\nThis airship is strong enough to brave \nany storm and defy any [4F][BD][C9]f1[BA][50]!\nWe couldn't have built it without you!",
-  "es": "Gracias a ustedes, ya está todo\nreparado.\n\n\n¡Solo falta el vuelo de prueba!\n\n\n¡Esta aeronave resistirá cualquier\ntormenta y desafiará cualquier\n[4F][BD][C9]f1[BA][50]!\n¡Sin ustedes no lo habríamos logrado!"
+  "es": "Gracias a ustedes, ya todo está listo.\n\n\n¡Solo falta el vuelo de prueba!\n\n\n¡Esta nave resistirá cualquier tormenta\ny desafiará cualquier [4F][BD][C9]f1[BA][50]!\n¡Sin ustedes no lo habríamos logrado!"
  },
  {
   "tipo": "mensaje",
@@ -12999,7 +12999,7 @@
   "tipo": "mensaje",
   "id": 2779,
   "en": "At last...\nAll can rest in peace.\n\nBless the [4F][BD][C9]d1[BA][50] in your heart!",
-  "es": "Por fin...\nTodos pueden descansar en paz.\n\n¡Bendito sea el [4F][BD][C9]d1[BA][50]\nde sus corazones!"
+  "es": "Por fin...\nTodos pueden descansar en paz.\n\n¡Que el [4F][BD][C9]d1[BA][50] viva en su corazón!"
  },
  {
   "tipo": "mensaje",

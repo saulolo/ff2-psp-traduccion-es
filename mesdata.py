@@ -3,7 +3,6 @@ import os
 import re
 import struct
 import sys
-import textwrap
 import unicodedata
 
 import arcv
@@ -23,6 +22,8 @@ JSON_PATH = "dialogos_es.json"
 PACK = "font_pack_sac"
 SYSTEM_LINES = range(0, 17)
 WRAP_MIN = 38
+KEYWORD_WIDTH = 8  # [C9]xx: palabra clave (Mithril = 7)
+NAME_WIDTH = 6     # [C2]..[C6]: nombre de personaje
 
 CHARS = {i: str(i) for i in range(10)}
 CHARS.update({0x0A + i: chr(65 + i) for i in range(26)})
@@ -120,12 +121,40 @@ def extract():
     print(f"[+] {len(entries)} entradas en '{JSON_PATH}' ({done} traducidas)")
 
 
+def visible_len(text):
+    """Ancho en pantalla: los códigos [XX] no ocupan, salvo palabra clave [C9]xx y nombres [C2]..[C6]."""
+    text = re.sub(r"\[C9\]..", "K" * KEYWORD_WIDTH, text)
+    text = re.sub(r"\[C[2-6]\]", "N" * NAME_WIDTH, text)
+    return len(re.sub(r"\[[0-9A-F]{2}\]", "", text))
+
+
 def wrap_page(page, width):
-    """Respeta saltos manuales; si una línea excede el ancho la parte por palabras."""
+    """Respeta saltos manuales; si una línea excede el ancho visible la parte por palabras."""
     out = []
     for line in page.split("\n"):
-        out += textwrap.wrap(line, width, break_long_words=False) or [""]
+        cur = ""
+        for word in line.split():
+            joined = f"{cur} {word}" if cur else word
+            if cur and visible_len(joined) > width:
+                out.append(cur)
+                cur = word
+            else:
+                cur = joined
+        out.append(cur)
     return out
+
+
+def page_line_warnings(en, es, width):
+    """Páginas que quedan con más líneas que en inglés (palabra clave fuera de la última caja)."""
+    en_pages = en.split("\n\n")
+    warns = []
+    for p, page in enumerate(es.split("\n\n")):
+        if p >= len(en_pages):
+            break
+        n, n_en = len(wrap_page(page, width)), len(en_pages[p].split("\n"))
+        if n > n_en:
+            warns.append((p + 1, n, n_en))
+    return warns
 
 
 def font_file(name):
@@ -140,7 +169,9 @@ def build():
         entries = json.load(f)
     es_lines = {e["id"]: e["es"] for e in entries if e["tipo"] == "linea" and e["es"]}
     es_msgs = {e["id"]: e["es"] for e in entries if e["tipo"] == "mensaje" and e["es"]}
+    en_msgs = {e["id"]: e["en"] for e in entries if e["tipo"] == "mensaje"}
     warnings = set()
+    overflow = []
 
     # Diccionario nuevo: líneas de sistema en su ID, el resto deduplicado
     new_lines = [encode(es_lines[k], warnings) if k in es_lines else lines[k] for k in SYSTEM_LINES]
@@ -167,8 +198,10 @@ def build():
                     i += 1
             new_msgs.append(bytes(out))
             continue
-        en_width = max(len(x) for x in message_text(m, lines).split("\n"))
+        en_width = max(visible_len(x) for x in message_text(m, lines).split("\n"))
         width = max(en_width, WRAP_MIN)
+        for p, n, n_en in page_line_warnings(en_msgs[j], es_msgs[j], width):
+            overflow.append((j, p, n, n_en, "[C9]" in en_msgs[j]))
         out = bytearray()
         for p, page in enumerate(es_msgs[j].split("\n\n")):
             if p:
@@ -217,6 +250,10 @@ def build():
     with open(os.path.join(OUT_DIR, PACK), "wb") as f:
         f.write(pack)
     print(f"[+] {len(es_msgs)} mensajes traducidos. Líneas: {len(new_lines)}, gat {len(gat):,} B, ein {len(ein):,} B, {PACK} {len(pack):,} B")
+    keyword = [o for o in overflow if o[4]]
+    print(f"[!] {len(overflow)} páginas con más líneas que en inglés ({len(keyword)} con palabra clave)")
+    for j, p, n, n_en, _ in keyword:
+        print(f"    [!] m{j} pág {p}: {n} líneas (EN {n_en}) — PALABRA CLAVE, acortar")
     if warnings:
         print(f"[!] Sin glifo (degradados/omitidos): {' '.join(sorted(warnings))}")
 
