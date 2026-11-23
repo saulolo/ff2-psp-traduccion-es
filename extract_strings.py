@@ -2,7 +2,7 @@ import json
 import os
 
 from psp_elf import load_boot, section
-from text_catalog import data_refs, game_strings, triples
+from text_catalog import data_refs, game_strings, in_utf8_dialog, triples
 
 BOOT_PATH = "BOOT.BIN"
 JSON_PATH = "textos_es.json"
@@ -28,6 +28,8 @@ IGNORE_TEXTS = {"SSZL", "NOT USED", "EMPTY"}
 def kind(off, text, in_triple):
     if text in IGNORE_TEXTS or not any(a <= off < b for a, b in GAME_RANGES):
         return "ignorar"
+    if in_utf8_dialog(off):
+        return "utf8"
     return "trio" if in_triple else "simple"
 
 
@@ -50,8 +52,8 @@ def extract():
         key = f"0x{off:06X}"
         entries.append({
             "off": key,
-            "tipo": kind(off, s.decode("ascii"), off in en_in_triples),
-            "en": s.decode("ascii"),
+            "tipo": kind(off, s.decode("utf-8"), off in en_in_triples),
+            "en": s.decode("utf-8"),
             "es": previous.get(key) or SEED.get(off, ""),
         })
 

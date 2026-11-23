@@ -6457,91 +6457,139 @@
  },
  {
   "off": "0x2CFB54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "The file is corrupted. \r\n\r\nAssign data to be deleted? ",
   "es": "El archivo está dañado. \r\n\r\n¿Elegir datos para borrar? "
  },
  {
   "off": "0x2CFE54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Failed to delete data. \r\n",
   "es": "No se pudieron borrar los datos. \r\n"
  },
  {
+  "off": "0x2D0154",
+  "tipo": "utf8",
+  "en": "The Memory Stick Duo™ was removed. ",
+  "es": "Se retiró el Memory Stick Duo™. "
+ },
+ {
   "off": "0x2D0454",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Failed to load data.\r\n",
   "es": "No se pudieron cargar los datos.\r\n"
  },
  {
+  "off": "0x2D0954",
+  "tipo": "utf8",
+  "en": "There is no Memory Stick Duo™ inserted.\r\nMemory Stick Duo™ with at least 736 KB\r\nof free space required to save game.\r\n\r\nProceed with game anyway? ",
+  "es": "No hay un Memory Stick Duo™ insertado.\r\nSe requiere un Memory Stick Duo™ con\r\nal menos 736 KB libres para guardar.\r\n\r\n¿Continuar de todos modos? "
+ },
+ {
+  "off": "0x2D0D54",
+  "tipo": "utf8",
+  "en": "There is no Memory Stick Duo™ inserted.\r\nMemory Stick Duo™ with at least 736 KB\r\nof free space is required to save game. ",
+  "es": "No hay un Memory Stick Duo™ insertado.\r\nSe requiere un Memory Stick Duo™ con\r\nal menos 736 KB libres para guardar.\r\n"
+ },
+ {
   "off": "0x2D1054",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Game data cannot be saved\r\nin the current state.\r\n\r\nProceed with game anyway? ",
   "es": "No se puede guardar\r\nen este momento.\r\n\r\n¿Continuar de todos modos? "
  },
  {
+  "off": "0x2D1554",
+  "tipo": "utf8",
+  "en": "Insufficient space on Memory Stick Duo™.\r\nMemory Stick Duo™ with at least 736 KB\r\nof free space required to save game.\r\n\r\nAssign data to be deleted? ",
+  "es": "No hay espacio suficiente en el Memory Stick Duo™.\r\nSe requiere un Memory Stick Duo™ con\r\nal menos 736 KB libres para guardar.\r\n\r\n¿Elegir datos para borrar? "
+ },
+ {
+  "off": "0x2D1854",
+  "tipo": "utf8",
+  "en": "Memory Stick Duo™ not inserted.\r\n",
+  "es": "No hay un Memory Stick Duo™ insertado.\r\n"
+ },
+ {
+  "off": "0x2D1B54",
+  "tipo": "utf8",
+  "en": "The Memory Stick Duo™ is locked. ",
+  "es": "El Memory Stick Duo™ está protegido. "
+ },
+ {
   "off": "0x2D1E54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Failed to save data. \r\n",
   "es": "No se pudieron guardar los datos. \r\n"
  },
  {
   "off": "0x2D2154",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Load game data again? ",
   "es": "¿Volver a cargar los datos? "
  },
  {
   "off": "0x2D2454",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Cancel save and return to clear save screen? ",
   "es": "¿Cancelar y volver a la pantalla de guardado? "
  },
  {
   "off": "0x2D2754",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Cancel save and return to game menu?",
   "es": "¿Cancelar y volver al menú?"
  },
  {
   "off": "0x2D2A54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Cancel load and return to title screen?",
   "es": "¿Cancelar y volver al título?"
  },
  {
   "off": "0x2D2D54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Cancel save and return to title screen?",
   "es": "¿Cancelar y volver al título?"
  },
  {
+  "off": "0x2D3654",
+  "tipo": "utf8",
+  "en": "Failed to load data. \r\nThere is no Memory Stick Duo™ inserted.\r\n",
+  "es": "No se pudieron cargar los datos. \r\nNo hay un Memory Stick Duo™ insertado.\r\n"
+ },
+ {
+  "off": "0x2D3954",
+  "tipo": "utf8",
+  "en": "This will overwrite the previous game data.\r\n\r\n　　　　　　Proceed with save?",
+  "es": "Se sobrescribirán los datos anteriores.\r\n\r\n　　　　　¿Guardar la partida?"
+ },
+ {
   "off": "0x2D3C54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "The game data has been saved. ",
   "es": "Datos guardados. "
  },
  {
   "off": "0x2D3E54",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Final Fantasy II",
   "es": ""
  },
  {
   "off": "0x2D4054",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "Final Fantasy II game data",
   "es": "Datos de Final Fantasy II"
  },
  {
   "off": "0x2D4154",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "FINAL FANTASY II",
   "es": ""
  },
  {
   "off": "0x2D4254",
-  "tipo": "simple",
+  "tipo": "utf8",
   "en": "FINAL FANTASY II",
   "es": ""
  },

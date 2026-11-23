@@ -7,6 +7,10 @@ from psp_elf import ram_to_file, read_cstr, section, segment
 # Análisis compartido de BOOT.BIN: qué cadenas ASCII son textos del juego,
 # quién las referencia y qué espacio se puede liberar.
 
+# Mensajes del diálogo de sistema de la PSP (sceUtilityMsgDialog, buffers fijos de 0x100):
+# van en UTF-8 y los dibuja la fuente del sistema, así que admiten acentos reales.
+UTF8_DIALOG_RANGE = (0x2CFB54, 0x2D4400)
+
 LO_OPCODES = {0x09, 0x0D, 0x20, 0x21, 0x23, 0x24, 0x25, 0x28, 0x29, 0x2B}
 
 
@@ -62,8 +66,27 @@ def code_refs(data):
     return found
 
 
+def in_utf8_dialog(off):
+    return UTF8_DIALOG_RANGE[0] <= off < UTF8_DIALOG_RANGE[1]
+
+
+def is_utf8_dialog_text(s):
+    """Texto inglés del diálogo de sistema: UTF-8 con letras latinas y sin kana/kanji."""
+    try:
+        text = s.decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    return (
+        len(text) >= 2
+        and any(c.isascii() and c.isalpha() for c in text)
+        and not any(unicodedata.category(c) == "Lo" for c in text)
+        and all(c in "\n\r" or unicodedata.category(c)[0] != "C" for c in text)
+    )
+
+
 def game_strings(data, refs):
-    """[(offset, bytes)] de cadenas ASCII de juego referenciadas por punteros de datos."""
+    """[(offset, bytes)] de cadenas de juego referenciadas por punteros de datos
+    (ASCII, o UTF-8 dentro del rango del diálogo de sistema)."""
     text_off, _, text_size = section(data, ".text")
     out = []
     for off in sorted(refs):
@@ -73,7 +96,7 @@ def game_strings(data, refs):
             s = read_cstr(data, off)
         except ValueError:
             continue
-        if is_game_text(s):
+        if is_game_text(s) or (in_utf8_dialog(off) and is_utf8_dialog_text(s)):
             out.append((off, s))
     return out
 

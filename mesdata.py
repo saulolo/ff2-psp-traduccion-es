@@ -6,7 +6,9 @@ import sys
 import unicodedata
 
 import arcv
+import clear_badge
 import font
+import save_warning
 import sszl
 
 # Diálogos (ff2_data.bin):
@@ -238,9 +240,12 @@ def build():
                                   "mesdata_US_ein": bytes(ein), "mesdata_US_wbl": bytes(wbl),
                                   "font12a12": font12})
     os.makedirs(OUT_DIR, exist_ok=True)
-    # font8x8 = fuente de los menús; el juego la carga desde el ARCV anidado wakeup_sac
+    # font8x8 = fuente de los menús; el juego la carga desde el ARCV anidado wakeup_sac,
+    # junto con las texturas del aviso "Now checking Memory Stick Duo™" (save_warning.py)
     with open(os.path.join(SRC_DIR, "wakeup_sac"), "rb") as f:
-        wakeup = arcv.repack(f.read(), {"font8x8": font_file("font8x8")})
+        wakeup_raw = f.read()
+    warning, _, _ = save_warning.build(wakeup_raw)
+    wakeup = arcv.repack(wakeup_raw, {"font8x8": font_file("font8x8"), **warning})
     with open(os.path.join(OUT_DIR, "wakeup_sac"), "wb") as f:
         f.write(wakeup)
     # Copias sueltas de las fuentes en ff2_data.bin (por si alguna pantalla las usa)
@@ -249,6 +254,10 @@ def build():
             f.write(font12 if name == "font12a12" else font_file(name))
     with open(os.path.join(OUT_DIR, PACK), "wb") as f:
         f.write(pack)
+    # Globos CLEAR / SORCLEAR del menú de guardar/cargar (texturas sueltas en ff2_data.bin)
+    for name, data in clear_badge.build().items():
+        with open(os.path.join(OUT_DIR, name), "wb") as f:
+            f.write(data)
     print(f"[+] {len(es_msgs)} mensajes traducidos. Líneas: {len(new_lines)}, gat {len(gat):,} B, ein {len(ein):,} B, {PACK} {len(pack):,} B")
     keyword = [o for o in overflow if o[4]]
     print(f"[!] {len(overflow)} páginas con más líneas que en inglés ({len(keyword)} con palabra clave)")

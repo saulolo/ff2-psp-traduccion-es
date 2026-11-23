@@ -28,6 +28,7 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
 - `compile_texts.py`: si la traducción cabe se escribe en su sitio; si no, se libera el original y se reubica (best-fit en caverna + huecos kana + originales liberados) redirigiendo todos sus punteros.
 - `find_mips_refs.py <offsets hex…>` lista punteros de datos y pares `lui` + `addiu/ori/lw/…` (con acarreo de %hi) de un offset; `patch_hilo()` reescribe esos pares para cadenas cargadas desde código.
 - **Codificación:** el motor lee Shift-JIS incluso en modo inglés; cualquier byte ≥ 0x80 (latin-1 `ñ`=0xF1, `á`…) se toma como inicio de carácter de 2 bytes y rompe el texto (`Español` se vio como `Espal`). Las letras `áéíóúüñÁÉÍÓÚÑ¿¡` se dibujan con `font.py` en los huecos de hiragana (SJIS 0x829F+n) de `font12a12`/`font8x8`; en BOOT.BIN se escriben como esos SJIS de 2 bytes y en los diálogos como códigos 0x82+n (la tabla código→SJIS de BOOT 0x2A3850 ya los mapea). **No usar SJIS 0x8440..0x8457**: el motor dibuja ahí iconos de objetos.
+- **Excepción UTF-8:** los mensajes de guardar/cargar/Memory Stick (0x2CFB54–0x2D4400, buffers de 0x100) van al diálogo de sistema de la PSP, que usa UTF-8 y su propia fuente. En el JSON tienen `tipo: utf8` y se escriben con acentos reales (no SJIS); `　` (U+3000) se usa para centrar líneas.
 
 ## Diálogos (ff2_data.bin)
 - El juego carga los diálogos desde el **ARCV anidado `font_pack_sac`** (dentro de ff2_data.bin), NO desde los `mesdata_*` sueltos (parchear esos no tiene efecto).
@@ -36,4 +37,8 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
 - Fuente (`font.py`): tabla u32 indexada por SJIS `(alto-0x80)*192+(bajo-0x40)`; glifo = ancho, bytes/fila, filas×4bpp con XOR 0x71. `font12a12` va en `font_pack_sac` (+ copia suelta) y `font8x8` (fuente de MENÚS) va en el ARCV anidado `wakeup_sac` (+ copia suelta).
 - Flujo: `python mesdata.py extract` → `dialogos_es.json` → `python mesdata.py apply lotes/dNN.json` (claves `m<id>`/`l<id>`) → `python mesdata.py build` (reconstruye `mod_files/font_pack_sac`) → `python arcv.py` → `ff2_data_mod.bin` (reemplaza `PSP_GAME/USRDIR/data/ff2_data.bin`).
 - `sszl.py`: SSZL = LZSS Okumura (ventana 4096, pos inicial 0xFEE, flag LSB=literal). `arcv.py`: TOC de 64 B (offset, tamaño, nombre, tamaño@56); el ARCV exterior alinea a 0x800, el anidado es contiguo.
+- **Texturas con texto** (`gim.py` lee/escribe GIM 4/8 bpp, lineal o swizzled; `mesdata.py build` las regenera en `mod_files/`):
+  - Aviso "Now checking Memory Stick Duo™" al guardar/cargar: `save_warning_US_1_jim` (256x32) + `_2_jim` (64x32) en `wakeup_sac`. `save_warning.py` lo redibuja con `font8x8`.
+  - Globos "CLEAR"/"SORCLEAR" de partidas terminadas: `CLEAR_jim` / `SOR_CLEAR_jim` sueltos en ff2_data.bin → "FIN" / "SOR FIN" con `clear_badge.py` (letras pixel art 4x6).
+  - `python save_warning.py <png>` / `python clear_badge.py <png>` = vista previa. Si un texto inglés no aparece como cadena en BOOT ni en ff2_data, buscar texturas `*_jim` (también dentro de los ARCV anidados).
 - Nombres propios (personajes, lugares, monstruos, títulos de música) NO se traducen (decisión del usuario).

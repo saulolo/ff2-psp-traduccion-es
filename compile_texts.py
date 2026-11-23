@@ -32,6 +32,11 @@ def encode(text, warnings):
     return bytes(out)
 
 
+def encode_entry(e, warnings):
+    """Los mensajes del diálogo de sistema van en UTF-8; el resto, en la codificación del motor."""
+    return e["es"].encode("utf-8") if e["tipo"] == "utf8" else encode(e["es"], warnings)
+
+
 class FreeSpace:
     """Bloques libres [inicio, fin) con asignación best-fit alineada a 4."""
 
@@ -95,10 +100,10 @@ def compile_texts():
     in_place = 0
     for e in entries:
         off = int(e["off"], 16)
-        en = e["en"].encode("ascii")
+        en = e["en"].encode("utf-8")
         if read_cstr(data, off) != en:
             raise ValueError(f"{e['off']}: el original no coincide con {e['en']!r}")
-        new = encode(e["es"], warnings)
+        new = encode_entry(e, warnings)
         shared = has_interior_target(all_targets, off, len(en))
         if len(new) <= len(en) and not shared:
             data[off:off + len(en)] = new.ljust(len(en), b"\x00")
@@ -124,7 +129,7 @@ def compile_texts():
 
     # 4. Verificación: cada puntero de cada texto apunta a su traducción
     for e in entries:
-        expected = encode(e["es"], set())
+        expected = encode_entry(e, set())
         for slot in refs[int(e["off"], 16)]:
             target = ram_to_file(data, struct.unpack_from("<I", data, slot)[0])
             assert read_cstr(data, target) == expected, f"Verificación fallida en {e['off']}"
