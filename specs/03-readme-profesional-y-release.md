@@ -72,18 +72,18 @@ Convención de imágenes: PNG, ancho máximo 1280 px (se reduce si la original e
 
 ## Acceptance criteria
 
-- [ ] `docs/capturas/` contiene `idioma.png`, `dialogo.png`, `menu.png`, `configuracion.png`, `intro.png` y `parcheador.png`, todas de ≤1280 px de ancho.
-- [ ] En GitHub, el README muestra centrados el logo, el título, la fila de 5 badges y los botones Descargar / Invítame un Éter.
-- [ ] Los enlaces del índice saltan a sus secciones en GitHub.
-- [ ] La galería muestra las 5 capturas del juego en 2 columnas, cada una con su pie.
-- [ ] «Cómo se usa» muestra la captura del parcheador.
-- [ ] Los cuatro bloques `<details>` de «Para desarrolladores» (incluido «Estado del proyecto») aparecen cerrados, se pliegan/despliegan y el diagrama mermaid se renderiza.
-- [ ] La sección Autor muestra los badges GitHub, Correo y LinkedIn, y cada uno abre su destino.
-- [ ] El apartado «Invítame un Éter» conserva el texto, la cuenta Bancolombia y el enlace PayPal.me.
-- [ ] El README sigue enlazando a `DESARROLLO.md`, y ese enlace funciona.
-- [ ] El `.exe` recompilado genera una ISO que arranca en PPSSPP con el idioma Español.
-- [ ] `https://github.com/saulolo/ff2-psp-traduccion-es/releases/latest` muestra la release `v1.0` con `FF2_Traduccion_ES_v1.0.exe` descargable.
-- [ ] El botón «Descargar» del README lleva a esa release.
+- [x] `docs/capturas/` contiene `idioma.png`, `dialogo.png`, `menu.png`, `configuracion.png`, `intro.png` y `parcheador.png`, todas de ≤1280 px de ancho.
+- [x] En GitHub, el README muestra centrados el logo, el título, la fila de 5 badges y los botones Descargar / Invítame un Éter.
+- [x] Los enlaces del índice saltan a sus secciones en GitHub.
+- [x] La galería muestra las 5 capturas del juego en 2 columnas, cada una con su pie.
+- [x] «Cómo se usa» muestra la captura del parcheador.
+- [x] Los cuatro bloques `<details>` de «Para desarrolladores» (incluido «Estado del proyecto») aparecen cerrados, se pliegan/despliegan y el diagrama mermaid se renderiza.
+- [x] La sección Autor muestra los badges GitHub, Correo y LinkedIn, y cada uno abre su destino.
+- [x] El apartado «Invítame un Éter» conserva el texto, la cuenta Bancolombia y el enlace PayPal.me.
+- [x] El README sigue enlazando a `DESARROLLO.md`, y ese enlace funciona.
+- [x] El `.exe` recompilado genera una ISO que arranca en PPSSPP con el idioma Español.
+- [x] `https://github.com/saulolo/ff2-psp-traduccion-es/releases/latest` muestra la release `v1.0` con `FF2_Traduccion_ES_v1.0.exe` descargable.
+- [x] El botón «Descargar» del README lleva a esa release.
 
 ## Decisions
 

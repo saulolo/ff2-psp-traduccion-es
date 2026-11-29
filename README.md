@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PSP-003791?style=for-the-badge&logo=playstationportable&logoColor=white" alt="PSP">
-  <img src="https://img.shields.io/badge/PPSSPP-33B5E5?style=for-the-badge" alt="PPSSPP">
-  <img src="https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3">
+  <a href="https://www.playstation.com/es-co/"><img src="https://img.shields.io/badge/PSP-003791?style=for-the-badge&logo=playstationportable&logoColor=white" alt="PSP"></a>
+  <a href="https://www.ppsspp.org/"><img src="https://img.shields.io/badge/PPSSPP-33B5E5?style=for-the-badge" alt="PPSSPP"></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3"></a>
   <img src="https://img.shields.io/badge/Versi%C3%B3n-1.0-8A2BE2?style=for-the-badge" alt="Versión 1.0">
   <img src="https://img.shields.io/badge/Idioma-espa%C3%B1ol-C8102E?style=for-the-badge" alt="Idioma: español">
 </p>
