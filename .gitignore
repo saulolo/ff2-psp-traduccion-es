@@ -6,8 +6,22 @@ ff2_data.bin
 ff2_extracted/
 *.iso
 
+# Volcados con el texto inglés completo del juego (copyright)
+boot_text_dump.txt
+lotes/dialogos_en/
+
 __pycache__/
+.venv/
+.idea/
+.claude/settings.local.json
 
 # Salidas generadas a partir de los datos del juego
 ff2_data_mod.bin
 mod_files/
+
+# Parcheador (SPEC 02): salidas de PyInstaller y parche generado
+build/
+dist/
+*.spec
+parche/ff2_es.patch
+parche/icono.ico

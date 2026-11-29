@@ -44,5 +44,11 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
   - `python save_warning.py <png>` / `python clear_badge.py <png>` = vista previa. Si un texto inglés no aparece como cadena en BOOT ni en ff2_data, buscar texturas `*_jim` (también dentro de los ARCV anidados).
 - Nombres propios (personajes, lugares, monstruos, títulos de música) NO se traducen (decisión del usuario).
 
+## Distribución (parcheador, SPEC 02)
+- Tras compilar (`BOOT_MOD.BIN`, `ff2_data_mod.bin`, `mod_files/`): `python parche/build_patch.py <iso_original>` → `parche/ff2_es.patch` (solo deltas COPY/INSERT + SHA-1; nunca archivos completos del juego) → `parche\build_exe.bat` → `dist/FF2_Traduccion_ES_v1.0.exe` (PyInstaller en `.venv`; regenera iconos/imágenes con `parche/make_icon.py`).
+- `python parche/aplicar.py <iso_original> <iso_salida>` aplica el parche sin interfaz (misma lógica que el `.exe`). Valida por SHA-1 de `BOOT.BIN` y `ff2_data.bin`; la ISO original no se toca. `EBOOT.BIN` y `BOOT.BIN` de la salida = `BOOT_MOD.BIN`.
+- `parche/gui.py`: ventana tkinter (Parchear / Léeme / Salir, música `ff2_sound.mp3` con `musica.py`). Los recursos incrustados se leen con `aplicar.resource()`.
+- El `.exe` se publica en GitHub Releases. `README.md` es para jugadores; `DESARROLLO.md` para desarrolladores.
+
 ## Specs
 Las tareas nuevas se definen en `specs/NN-slug.md` (`/spec`) y se implementan con `/spec-impl` en la rama `spec-NN-slug`. Lee la spec activa antes de tocar código.
