@@ -6552,6 +6552,18 @@
   "es": "¿Cancelar y volver al título?"
  },
  {
+  "off": "0x2D3054",
+  "tipo": "utf16",
+  "en": "Deleted game save file %02d.\r\n",
+  "es": "Se borró la partida guardada %02d.\r\n"
+ },
+ {
+  "off": "0x2D3354",
+  "tipo": "utf16",
+  "en": "Delete game save file %02d?\r\n",
+  "es": "¿Borrar la partida guardada %02d?\r\n"
+ },
+ {
   "off": "0x2D3654",
   "tipo": "utf8",
   "en": "Failed to load data. \r\nThere is no Memory Stick Duo™ inserted.\r\n",

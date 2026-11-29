@@ -12,7 +12,7 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
 
 ## Flujo de traducción
 1. `python extract_strings.py` → (re)genera `textos_es.json` desde BOOT.BIN conservando las traducciones existentes.
-2. Rellenar `es` en el JSON.
+2. Rellenar `es` en el JSON, a mano o por lotes: `python translate_batch.py lotes/NN.json` (`{off: es}`; rechaza offsets inexistentes, entradas `ignorar` y caracteres fuera de ASCII + `áéíóúüñÁÉÍÓÚÜÑ¿¡`; avisa si cambian los saltos de línea o una línea es más larga que la inglesa). `lotes/glosario_es.json` = términos ya fijados (objetos, magias…): respetarlo para mantener la coherencia.
 3. `python compile_texts.py` → `BOOT_MOD.BIN` (verifica cada puntero antes de guardar).
 
 **Decisión de diseño:** el español sustituye al slot **inglés** (el modo kana fuerza fuente, teclado de nombres y nombres por defecto japoneses). El inglés se juega con la ISO original. Los textos kana se sacrifican como espacio libre: su slot pasa a apuntar al texto kanji (el japonés sigue funcionando).
@@ -29,6 +29,7 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
 - `find_mips_refs.py <offsets hex…>` lista punteros de datos y pares `lui` + `addiu/ori/lw/…` (con acarreo de %hi) de un offset; `patch_hilo()` reescribe esos pares para cadenas cargadas desde código.
 - **Codificación:** el motor lee Shift-JIS incluso en modo inglés; cualquier byte ≥ 0x80 (latin-1 `ñ`=0xF1, `á`…) se toma como inicio de carácter de 2 bytes y rompe el texto (`Español` se vio como `Espal`). Las letras `áéíóúüñÁÉÍÓÚÑ¿¡` se dibujan con `font.py` en los huecos de hiragana (SJIS 0x829F+n) de `font12a12`/`font8x8`; en BOOT.BIN se escriben como esos SJIS de 2 bytes y en los diálogos como códigos 0x82+n (la tabla código→SJIS de BOOT 0x2A3850 ya los mapea). **No usar SJIS 0x8440..0x8457**: el motor dibuja ahí iconos de objetos.
 - **Excepción UTF-8:** los mensajes de guardar/cargar/Memory Stick (0x2CFB54–0x2D4400, buffers de 0x100) van al diálogo de sistema de la PSP, que usa UTF-8 y su propia fuente. En el JSON tienen `tipo: utf8` y se escriben con acentos reales (no SJIS); `　` (U+3000) se usa para centrar líneas.
+- **Excepción UTF-16:** en ese mismo rango, `Delete game save file %02d?` (0x2D3354) y `Deleted game save file %02d.` (0x2D3054) están en UTF-16LE (buffers de 0x300, terminador `00 00`). Son las únicas cadenas UTF-16 con texto en BOOT y `text_catalog.py` aún no las detecta. Tienen copia en `SLMesDelOne_YN_US_wxt` / `SLMesDelOne_US_wxt` de ff2_data.bin (UTF-16LE + un byte `00`). Ver `specs/01-mensaje-borrar-partida.md`.
 
 ## Diálogos (ff2_data.bin)
 - El juego carga los diálogos desde el **ARCV anidado `font_pack_sac`** (dentro de ff2_data.bin), NO desde los `mesdata_*` sueltos (parchear esos no tiene efecto).
@@ -42,3 +43,6 @@ Traducción al español (romhack) de *Final Fantasy II 20th Anniversary (USA)* p
   - Globos "CLEAR"/"SORCLEAR" de partidas terminadas: `CLEAR_jim` / `SOR_CLEAR_jim` sueltos en ff2_data.bin → "FIN" / "SOR FIN" con `clear_badge.py` (letras pixel art 4x6).
   - `python save_warning.py <png>` / `python clear_badge.py <png>` = vista previa. Si un texto inglés no aparece como cadena en BOOT ni en ff2_data, buscar texturas `*_jim` (también dentro de los ARCV anidados).
 - Nombres propios (personajes, lugares, monstruos, títulos de música) NO se traducen (decisión del usuario).
+
+## Specs
+Las tareas nuevas se definen en `specs/NN-slug.md` (`/spec`) y se implementan con `/spec-impl` en la rama `spec-NN-slug`. Lee la spec activa antes de tocar código.

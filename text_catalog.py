@@ -84,6 +84,46 @@ def is_utf8_dialog_text(s):
     )
 
 
+def read_wstr(data, off):
+    """Cadena UTF-16LE hasta su terminador 00 00 (alineado a 2), sin incluirlo."""
+    end = off
+    while data[end:end + 2] != b"\x00\x00":
+        end += 2
+        if end + 2 > len(data):
+            raise ValueError(f"UTF-16 sin terminar en 0x{off:X}")
+    return bytes(data[off:end])
+
+
+def is_utf16_text(s):
+    """Texto inglés en UTF-16LE: letras latinas, sin kana/kanji ni caracteres de control."""
+    if len(s) < 4 or len(s) % 2:
+        return False
+    try:
+        text = s.decode("utf-16-le")
+    except UnicodeDecodeError:
+        return False
+    return (
+        any(c.isascii() and c.isalpha() for c in text)
+        and all(c in "\n\r" or (c.isascii() and unicodedata.category(c)[0] != "C") for c in text)
+    )
+
+
+def utf16_strings(data, refs):
+    """[(offset, bytes UTF-16LE)] referenciadas por punteros de datos dentro del rango del
+    diálogo de sistema (p. ej. «Delete game save file %02d?», buffers de 0x300)."""
+    out = []
+    for off in sorted(refs):
+        if not in_utf8_dialog(off) or off % 2:
+            continue
+        try:
+            s = read_wstr(data, off)
+        except ValueError:
+            continue
+        if is_utf16_text(s):
+            out.append((off, s))
+    return out
+
+
 def game_strings(data, refs):
     """[(offset, bytes)] de cadenas de juego referenciadas por punteros de datos
     (ASCII, o UTF-8 dentro del rango del diálogo de sistema)."""
