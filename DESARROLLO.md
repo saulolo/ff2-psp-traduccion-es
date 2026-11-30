@@ -1,6 +1,6 @@
 # Desarrollo
 
-Guía para regenerar la traducción y el parcheador. Para jugar no hace falta nada de esto: descarga el `.exe` desde *Releases* (ver [README.md](README.md)).
+Guía para regenerar la traducción y el parcheador. Para jugar no hace falta nada de esto: descarga el `.zip` desde *Releases* (ver [README.md](README.md)).
 
 ## Requisitos
 
@@ -53,12 +53,13 @@ Sustituye en una copia de la ISO `PSP_GAME/SYSDIR/EBOOT.BIN` y `BOOT.BIN` por `B
 ```bash
 python parche/build_patch.py <iso_original>           # → parche/ff2_es.patch (solo deltas + SHA-1)
 python parche/aplicar.py <iso_original> salida.iso    # prueba por línea de comandos
-parche\build_exe.bat                                  # → dist/FF2_Traduccion_ES_v1.0.exe
+parche\build_exe.bat                                  # → dist/FF2_Traduccion_ES_v1.0/ y dist/FF2_Traduccion_ES_v1.0.zip
 ```
 
 - `build_patch.py` necesita `BOOT.BIN`, `BOOT_MOD.BIN`, `ff2_data.bin`, `ff2_data_mod.bin` y `mod_files/`. La ISO solo se usa para leer el `DISC_ID`.
 - `build_exe.bat` regenera antes los iconos e imágenes con `parche/make_icon.py`.
-- Publica el `.exe` en *Releases* de GitHub (no se sube al repositorio: `dist/` está en `.gitignore`).
+- `build_exe.bat` usa PyInstaller `--onedir` (carpeta con el `.exe` + `_internal/`) y la comprime en `.zip`. No uses `--onefile`: Microsoft Defender lo detecta como `Trojan:Win32/Sabsik.TE.A!ml` (falso positivo).
+- Publica el `.zip` en *Releases* de GitHub (no se sube al repositorio: `dist/` está en `.gitignore`).
 
 ## Reglas de la traducción
 

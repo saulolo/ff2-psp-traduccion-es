@@ -1,5 +1,5 @@
 @echo off
-rem Empaqueta el parcheador en dist\FF2_Traduccion_ES_v1.0.exe (SPEC 02).
+rem Empaqueta el parcheador en dist\FF2_Traduccion_ES_v1.0\ y dist\FF2_Traduccion_ES_v1.0.zip (SPEC 02, SPEC 04).
 rem Requisito: haber generado antes parche\ff2_es.patch con
 rem   python parche\build_patch.py <iso_original>
 setlocal
@@ -28,7 +28,12 @@ if errorlevel 1 (
 )
 ".venv\Scripts\python.exe" parche\make_icon.py || exit /b 1
 
-".venv\Scripts\python.exe" -m PyInstaller --noconfirm --clean --onefile --windowed ^
+rem Limpia builds anteriores (onefile .exe suelto, carpeta y .zip).
+if exist "dist\FF2_Traduccion_ES_v1.0.exe" del /q "dist\FF2_Traduccion_ES_v1.0.exe"
+if exist "dist\FF2_Traduccion_ES_v1.0.zip" del /q "dist\FF2_Traduccion_ES_v1.0.zip"
+
+rem --onedir (SPEC 04): el --onefile lo marca Defender como Sabsik.TE.A!ml.
+".venv\Scripts\python.exe" -m PyInstaller --noconfirm --clean --onedir --windowed ^
     --name "FF2_Traduccion_ES_v1.0" ^
     --icon "parche\icono.ico" ^
     --paths parche ^
@@ -41,5 +46,9 @@ if errorlevel 1 (
     --add-data "parche\ff2_sound.mp3;." ^
     parche\gui.py || exit /b 1
 
-echo [+] Listo: dist\FF2_Traduccion_ES_v1.0.exe
+rem tar (incluido en Windows 10/11) crea un .zip estándar con rutas "/".
+tar -a -c -f "dist\FF2_Traduccion_ES_v1.0.zip" -C dist "FF2_Traduccion_ES_v1.0" || exit /b 1
+
+echo [+] Listo: dist\FF2_Traduccion_ES_v1.0\FF2_Traduccion_ES_v1.0.exe
+echo [+] Para publicar: dist\FF2_Traduccion_ES_v1.0.zip
 endlocal
