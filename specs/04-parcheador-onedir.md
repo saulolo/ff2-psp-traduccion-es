@@ -1,6 +1,6 @@
 # SPEC 04 — Parcheador en carpeta (`--onedir`) para evitar el falso positivo del antivirus
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 02, SPEC 03
 > **Date:** 2026-11-29
 > **Objective:** Empaquetar el parcheador con PyInstaller `--onedir` y distribuirlo como `FF2_Traduccion_ES_v1.0.zip`, para que Microsoft Defender deje de borrarlo, y volver a publicar la release `v1.0` con ese `.zip`.
