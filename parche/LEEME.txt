@@ -61,7 +61,7 @@ NOTAS
 CONTACTO
 --------
 - Correo: saulolo@gmail.com
-- Repositorio del parche: <URL del repositorio>
+- Repositorio del parche: https://github.com/saulolo/ff2-psp-traduccion-es
   (novedades, nuevas versiones y reporte de errores)
 
 

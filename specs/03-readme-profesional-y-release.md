@@ -1,6 +1,6 @@
 # SPEC 03 — README profesional con capturas y primera release
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 02
 > **Date:** 2026-11-29
 > **Objective:** Rehacer `README.md` con la estructura visual de la plantilla Shopika (badges, índice, galería de capturas, desarrolladores plegable con el estado, autor y metadatos) y publicar la release `v1.0` en GitHub con el `.exe` para que el enlace «Descargar» funcione.
