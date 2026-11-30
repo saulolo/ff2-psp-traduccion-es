@@ -76,8 +76,9 @@ El español **sustituye al inglés** en el menú de idioma del juego: así se co
 ## Descarga
 
 1. Ve a **[Releases](https://github.com/saulolo/ff2-psp-traduccion-es/releases/latest)** y descarga `FF2_Traduccion_ES_v1.0.zip`.
-2. Descomprímelo (clic derecho → **Extraer todo**). Se crea la carpeta `FF2_Traduccion_ES_v1.0`.
-3. Dentro de esa carpeta está `FF2_Traduccion_ES_v1.0.exe`: no necesita instalación ni Python.
+2. *(Recomendado)* Clic derecho en el `.zip` → **Propiedades** → marca **Desbloquear** → **Aceptar**. Así Windows no mostrará el aviso de SmartScreen al abrir el parcheador.
+3. Descomprímelo (clic derecho → **Extraer todo**). Se crea la carpeta `FF2_Traduccion_ES_v1.0`.
+4. Dentro de esa carpeta está `FF2_Traduccion_ES_v1.0.exe`: no necesita instalación ni Python.
 
 > [!IMPORTANT]
 > No saques el `.exe` de su carpeta: necesita la carpeta `_internal` que lo acompaña para funcionar.
@@ -110,7 +111,7 @@ El parche solo contiene diferencias. No incluye el juego: necesitas tu propia co
 
 - El español sustituye al inglés en el menú de idioma del juego. El modo japonés sigue funcionando. Para jugar en inglés, usa la ISO original.
 - Los nombres propios (personajes, lugares, monstruos y temas musicales) se mantienen como en la versión original.
-- Algunos antivirus pueden marcar el `.exe` como sospechoso, y Windows SmartScreen puede mostrar «Windows protegió su PC» (pulsa **Más información → Ejecutar de todas formas**). Es un falso positivo habitual en programas empaquetados con PyInstaller y sin firma digital.
+- Si Windows muestra «Windows protegió su PC», no es un virus: es SmartScreen, que avisa de cualquier programa sin firma digital y con pocas descargas. Pulsa **Más información → Ejecutar de todas formas**, o evita el aviso desbloqueando el `.zip` antes de descomprimirlo (paso 2 de [Descarga](#descarga)). Si algún antivirus lo marca como sospechoso, es un falso positivo: el código fuente está en este repositorio.
 
 ## ☕ Invítame un Éter
 
