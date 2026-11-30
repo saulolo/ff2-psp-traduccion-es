@@ -75,8 +75,12 @@ El español **sustituye al inglés** en el menú de idioma del juego: así se co
 
 ## Descarga
 
-1. Ve a **[Releases](https://github.com/saulolo/ff2-psp-traduccion-es/releases/latest)** y descarga `FF2_Traduccion_ES_v1.0.exe`.
-2. Ábrelo: no necesita instalación ni Python.
+1. Ve a **[Releases](https://github.com/saulolo/ff2-psp-traduccion-es/releases/latest)** y descarga `FF2_Traduccion_ES_v1.0.zip`.
+2. Descomprímelo (clic derecho → **Extraer todo**). Se crea la carpeta `FF2_Traduccion_ES_v1.0`.
+3. Dentro de esa carpeta está `FF2_Traduccion_ES_v1.0.exe`: no necesita instalación ni Python.
+
+> [!IMPORTANT]
+> No saques el `.exe` de su carpeta: necesita la carpeta `_internal` que lo acompaña para funcionar.
 
 El parche solo contiene diferencias. No incluye el juego: necesitas tu propia copia de la ISO.
 
@@ -93,7 +97,7 @@ El parche solo contiene diferencias. No incluye el juego: necesitas tu propia co
   <img src="docs/capturas/parcheador.png" width="380" alt="Ventana del parcheador con los botones Parchear, Léeme y Salir">
 </p>
 
-1. Abre `FF2_Traduccion_ES_v1.0.exe` y pulsa **Parchear**.
+1. En la carpeta descomprimida, abre `FF2_Traduccion_ES_v1.0.exe` y pulsa **Parchear**.
 2. Elige la ISO original del juego.
 3. Elige dónde guardar la ISO traducida. Por defecto se propone `<nombre original> (Español).iso`.
 4. Espera a que la barra de progreso llegue al final.
@@ -179,7 +183,7 @@ flowchart LR
     BM --> P["build_patch.py"]
     DM --> P
     P --> PATCH["ff2_es.patch"]
-    PATCH --> EXE["build_exe.bat<br>FF2_Traduccion_ES_v1.0.exe"]
+    PATCH --> EXE["build_exe.bat<br>FF2_Traduccion_ES_v1.0.zip"]
     ISO["ISO original"] --> EXE
     EXE --> OUT["ISO traducida"]
 ```

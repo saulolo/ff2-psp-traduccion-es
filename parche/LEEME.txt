@@ -25,6 +25,9 @@ REQUISITOS
 
 CÓMO SE USA
 -----------
+Importante: no saques FF2_Traduccion_ES_v1.0.exe de su carpeta. Necesita la
+carpeta «_internal» que lo acompaña para funcionar.
+
 1. Pulsa «Parchear».
 2. Elige la ISO original del juego.
 3. Elige dónde guardar la ISO traducida. Por defecto se propone
